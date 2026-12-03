@@ -55,7 +55,7 @@ foreach ($document in $logicDocuments) {
     if ($content -notmatch '\.\./02-信息图形类型案例/') { $problems.Add("Missing case link in $($document.Name)") }
     if ($content -notmatch '(?m)^## 文献依据与适用边界\s*$' -or $content -notmatch 'https://') { $problems.Add("Missing literature scope in $($document.Name)") }
 }
-$nestedLogicFiles = @(Get-ChildItem -LiteralPath $logicDirectory -Recurse -File | Where-Object { $_.DirectoryName -ne $logicDirectory })
+$nestedLogicFiles = @(Get-ChildItem -LiteralPath $logicDirectory -Directory | ForEach-Object { Get-ChildItem -LiteralPath $_.FullName -Recurse -File })
 if ($nestedLogicFiles.Count -gt 0) { $problems.Add('01 must not hide extra files in subdirectories.') }
 $rules = @(Get-ChildItem -LiteralPath (Join-Path $rootPath '04-Gestalt视觉组织原则/01-规则定义') -File -Filter '*.md')
 if ($rules.Count -ne 13) { $problems.Add('Gestalt working catalogue must contain 13 entries.') }
