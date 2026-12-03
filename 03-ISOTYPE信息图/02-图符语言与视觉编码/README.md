@@ -30,3 +30,7 @@
 图符字典一行一个 symbol_id，记录含义、资源 ID、所属类别、是否承担单位、适用范围和来源。数量映射另表记录指标、数值、单位 k、完整符号数与余量；多类别关系用关联表，不在一格填写多个 ID。
 
 最终检查同时覆盖语义、数据比例、排列和阅读任务。统一画风只是其中一环，不能替代转译是否准确的判断。
+
+## 文献与执行边界
+
+重复固定单位的依据定位到 [I05 的 Principal rule](https://isotyperevisited.org/2012/08/introduction.php)；转译者的内容分析工作定位到 [I03 馆藏正文](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/)。读取范围与解释区分见 [文献笔记](../01-历史与文献/README.md#本轮文献笔记)。本页矩阵、计算记录格式和复核问题是本稿的设计操作规范，尚无指定案例检验。

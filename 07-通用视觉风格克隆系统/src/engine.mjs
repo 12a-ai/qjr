@@ -10,6 +10,7 @@ export const SYSTEMS = {
   E2: ['视觉锚点', 'Visual anchors'], E3: ['张力关系', 'Visual tension']
 };
 export const CATEGORIES = ['character', 'product', 'space', 'poster', 'typography'];
+export const FORMATS = ['zh_json', 'en_json', 'zh_concise', 'natural_language'];
 const fail = message => { throw new Error(message); };
 const object = x => x && typeof x === 'object' && !Array.isArray(x);
 const nonempty = x => typeof x === 'string' && x.trim().length > 0;
@@ -146,8 +147,11 @@ function natural(st, bridge, theme, lang) {
   return `[P1 ${lang === 'zh' ? '固定风格' : 'LOCKED STYLE'}]\n${p1}\n\n[P2 ${lang === 'zh' ? '可替换主题与适配' : 'REPLACEABLE THEME AND ADAPTATION'}]\n${p2}\n\n[P3 ${lang === 'zh' ? '固定光色空间与禁令' : 'LOCKED COLOR SPACE AND GUARDS'}]\n${p3}`;
 }
 
-export function compile(profile, task) {
+export function compile(profile, task, options = {}) {
   validateProfile(profile); validateTask(task);
+  const formats = options.formats ?? FORMATS;
+  if (!Array.isArray(formats) || !formats.length || formats.some(f => !FORMATS.includes(f)) || new Set(formats).size !== formats.length) fail('formats: choose distinct supported output formats');
+  const warnings = [];
   const original = canonical(profile);
   const styleHash = hash(profile.style);
   const bridge = { category: task.category, color: profile.bridge.color, material: profile.bridge.material, space: profile.bridge.space, focus: profile.bridge.focus[task.category] };
@@ -158,10 +162,14 @@ export function compile(profile, task) {
     const { concise_zh: shortCore, ...publicStyle } = profile.style;
     const common = { meta: { schema_version: '1.0', id: profile.id, name: profile.name, status: profile.status, mode: task.mode, style_hash: styleHash, series_hash: hash(task.series_anchor), excluded_source_elements: profile.excluded_source_elements }, style_dna_locked: publicStyle, adaptation_bridge: bridge, theme_slot: theme };
     const concise = `${frame.subject.zh}，${frame.action.zh}，${frame.environment.zh}，${frame.detail.zh}；${profile.style.concise_zh}；画幅${task.aspect_ratio}。`;
-    if (task.mode !== 'TEMPLATE' && (hanCount(concise) < 90 || hanCount(concise) > 140)) fail(`frame ${i + 1}: concise prompt must contain 90–140 Han characters; got ${hanCount(concise)}. Edit short theme or concise_zh; no silent truncation.`);
-    return {
+    const count = task.mode === 'TEMPLATE' ? null : hanCount(concise);
+    const reason = count !== null && (count < 90 || count > 140)
+      ? `短版需 90—140 汉字，当前 ${count} 字；即用短版不可用，请使用完整 JSON 或自然语言版；未截断主题。`
+      : null;
+    if (formats.includes('zh_concise') && reason) warnings.push({ frame: i + 1, format: 'zh_concise', code: 'CONCISE_LENGTH', message: reason });
+    const result = {
       zh_json: project(common, 'zh'), en_json: project(common, 'en'),
-      zh_concise: { template: conciseTemplate, ready: task.mode === 'TEMPLATE' ? null : concise, han_count: task.mode === 'TEMPLATE' ? null : hanCount(concise), scope: '五锚点摘要；完整规则见 JSON 与自然语言版。含文字或复杂版式时使用自然语言版。' },
+      zh_concise: { template: conciseTemplate, ready: task.mode === 'TEMPLATE' || reason ? null : concise, han_count: count, status: task.mode === 'TEMPLATE' ? 'template_only' : reason ? 'unavailable' : 'ready', reason, scope: '五锚点摘要；完整规则见 JSON 与自然语言版。含文字或复杂版式时使用自然语言版。' },
       natural_language: {
         zh_template: natural(profile.style, bridge, { ...templateSlot, aspect_ratio: '{{比例}}', series_anchor: task.series_anchor }, 'zh'),
         en_template: natural(profile.style, bridge, { ...templateSlot, aspect_ratio: '{{ASPECT_RATIO}}', series_anchor: task.series_anchor }, 'en'),
@@ -169,9 +177,10 @@ export function compile(profile, task) {
         en_ready: task.mode === 'TEMPLATE' ? null : natural(profile.style, bridge, theme, 'en')
       }
     };
+    return Object.fromEntries(FORMATS.filter(f => formats.includes(f)).map(f => [f, result[f]]));
   });
   if (canonical(profile) !== original) fail('compiler mutated profile');
-  return { style_id: profile.id, style_hash: styleHash, mode: task.mode, visual_validation: 'not_run', results };
+  return { style_id: profile.id, style_hash: styleHash, mode: task.mode, formats: FORMATS.filter(f => formats.includes(f)), warnings, visual_validation: 'not_run', results };
 }
 
 export function reviseRule(profile, id, replacement) {

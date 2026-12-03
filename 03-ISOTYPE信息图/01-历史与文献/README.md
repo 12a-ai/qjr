@@ -14,10 +14,22 @@ Marie Neurath 的工作包括分析材料并转为可供绘制的图像组织，
 |---|---|---|---|
 | I01 | [维也纳大学 Isotype 研究项目](https://isotype.univie.ac.at/en/) | 方法的发展与延续有哪些线索 | 官方项目介绍已核查 |
 | I02 | [约 1935 年折页说明](https://isotype.univie.ac.at/en/category/documents/) | 名称与标志如何进入档案 | 档案文字已核查，未逐图分析 |
-| I03 | [Marie Neurath 馆藏介绍](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/) | 转译者的工作及教育图书实践 | 官方馆藏介绍已核查 |
-| I04 | Otto Neurath，1936，[International Picture Language 原著扫描](https://nordisk.pp.ru/on-line/files/%2Bblog/04C76FA2-B66A-4601-BAB0-B6F2319B2C3E/Internationa_Picture_Language._Otto_Neurath.pdf) | 图符组合与数量表达的原始论述 | 原稿参考来源，未完成逐页研读 |
+| I03 | [Marie Neurath 馆藏介绍](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/) | 转译者的工作及教育图书实践 | 正文含 principal transformer 的段落，2026-12-03 复核 |
+| I04 | Otto Neurath，1936，[International Picture Language 原著扫描](https://nordisk.pp.ru/on-line/files/%2Bblog/04C76FA2-B66A-4601-BAB0-B6F2319B2C3E/Internationa_Picture_Language._Otto_Neurath.pdf) | 图符组合与数量表达的原始论述 | 未完成逐页研读；2026-12-03 此入口无法读取，未核定原著页码 |
+| I05 | [Isotype Revisited：Introduction](https://isotyperevisited.org/2012/08/introduction.php) | 重复单位与放大图符有何区别 | 已读开篇与 Principal rule 文字，未将插图建立为 CASE |
+| I06 | [Isotype Revisited：Basic texts](https://isotyperevisited.org/2012/08/basic-texts.php) | 原著与 Basic English 的关系 | 已读 Basic texts 及 1936/1937 著作说明，未声称读完原著 |
 
-核查日期：2026-11-25。资料页提到某件作品，不等于本作业已取得并分析其高清原图。
+首次核查：2026-11-25。本轮增补：2026-12-03。资料页提到某件作品，不等于本作业已取得并分析其高清原图。
+
+## 本轮文献笔记
+
+| 来源与定位 | 来源支持的内容 | 本稿解释或操作建议 | 仍未取得的证据 |
+|---|---|---|---|
+| I03，馆藏正文关于 raw data 与 transformer 的段落 | 转译包含内容分析，工作不限于统计数字 | 先确定对象和问题，再组织视觉关系 | 指定作品的转译草稿和输入资料 |
+| I05，Principal rule | 数量增加以更多同尺寸图符表达 | 先定义单位 k，再核对完整图符与余量 | 用户原图中的实际单位与余量策略 |
+| I06，Basic texts 及著作说明 | 1936 年方法书与 Basic English 的编写背景相关 | 将术语、符号与文字如何配合列为案例问题 | 原著全文逐页研读及用户作品分析 |
+
+以上只补文献证据。图符字典、符号数量映射和读者理解结果仍须依据实际材料记录；未进行新的图像或受众验证。
 
 ## 后续文献笔记格式
 

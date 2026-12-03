@@ -11,7 +11,7 @@ ISOTYPE 全称 International System of Typographic Picture Education，源自 Ot
 5. 对不能整除的数据，选择半符号、标注余量或明确近似，不靠悄悄四舍五入隐藏差异。
 6. 让读者复述图意，检查其理解的是类别、数量还是象征含义。
 
-重复单位而非放大图符的统计规则可参见 Otto Neurath 的 1936 年著作说明。[作者原著扫描](https://nordisk.pp.ru/on-line/files/%2Bblog/04C76FA2-B66A-4601-BAB0-B6F2319B2C3E/Internationa_Picture_Language._Otto_Neurath.pdf)
+重复单位而非放大图符的统计规则，本轮直接核对 [Isotype Revisited 展览的 Introduction](https://isotyperevisited.org/2012/08/introduction.php) 中 “Principal rule” 段。该项目以馆藏研究说明方法，并注明所引用的 1936 年原著。现有原著扫描地址本轮无法读取，不为它补写未经核对的页码。
 
 ## 教学设例与误差
 
@@ -30,3 +30,9 @@ ISOTYPE 不等于所有象形图，不等于 ISO 标准图标。单个图标可�
 ## 专题阅读
 
 [历史与文献](./01-历史与文献/README.md)｜[图符语言与视觉编码](./02-图符语言与视觉编码/README.md)｜[案例研究](./03-案例研究/README.md)｜[设计实践](./04-设计实践/README.md)｜[返回专题目录](./README.md)
+
+## 文献定位与本稿解释
+
+2026-12-03 复核：雷丁大学馆藏正文介绍 Marie 的工作先分析原始材料，再交付绘制，并指出转译工作扩展至历史、技术与科学概念；Isotype Revisited 的 “Introduction / Principal rule” 说明同尺寸图符的数量重复；“Basic texts” 说明 1936 年著作及其与 Basic English 的关系。逐项记录见 [历史文献核验](./01-历史与文献/README.md#本轮文献笔记)。
+
+上述来源支持历史与方法概念。本稿的六步实践、余数处理选项、字段设计与试读方案是操作建议；没有原图及实践记录时不升级为已验证经验。文本资料没有建立新的 CASE，03 仍通过链接引用 02 的唯一案例位置。

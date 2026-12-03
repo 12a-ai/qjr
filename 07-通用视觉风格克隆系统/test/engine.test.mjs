@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile, mkdtemp, access } from 'node:fs/promises';
+import { readFile, writeFile, readdir, mkdtemp, access } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -122,9 +122,47 @@ const invalidTasks = [
 for (const [name, change, expected] of invalidTasks) test(`reject task: ${name}`, () => {
   const t = clone(sw); change(t); assert.throws(() => validateTask(t), expected);
 });
-test('overlong concise output fails without truncating user text', () => {
+test('overlong concise output is unavailable while full outputs preserve the theme', () => {
   const t = clone(sw); t.frames[0].subject.zh = '长'.repeat(150);
-  assert.throws(() => compile(base, t), /90–140/);
+  const output = compile(base, t);
+  const r = output.results[0];
+  assert.equal(r.zh_concise.status, 'unavailable');
+  assert.equal(r.zh_concise.ready, null);
+  assert.ok(r.zh_concise.han_count > 140);
+  assert.equal(output.warnings[0].code, 'CONCISE_LENGTH');
+  assert.equal(r.zh_json['主题可变插槽区']['核心主体'], t.frames[0].subject.zh);
+  assert.ok(r.natural_language.zh_ready.includes(t.frames[0].subject.zh));
+  assert.equal(t.frames[0].subject.zh.length, 150);
+});
+test('underlength concise output reports its count without padding', () => {
+  const p = clone(base); p.style.concise_zh = '字'.repeat(50);
+  const t = clone(sw);
+  for (const k of ['subject', 'action', 'environment', 'detail']) t.frames[0][k].zh = '短';
+  const output = compile(p, t);
+  assert.equal(output.results[0].zh_concise.han_count, 56);
+  assert.equal(output.results[0].zh_concise.status, 'unavailable');
+  assert.equal(output.warnings.length, 1);
+});
+test('full formats can be selected independently of the concise limit', () => {
+  const t = clone(sw); t.frames[0].subject.zh = '长'.repeat(150);
+  const output = compile(base, t, { formats: ['natural_language', 'en_json', 'zh_json'] });
+  assert.deepEqual(Object.keys(output.results[0]), ['zh_json', 'en_json', 'natural_language']);
+  assert.deepEqual(output.warnings, []);
+  assert.deepEqual(output.formats, ['zh_json', 'en_json', 'natural_language']);
+  assert.ok(output.results[0].natural_language.zh_ready.includes(t.frames[0].subject.zh));
+});
+test('one unavailable concise frame does not block the rest of a series', () => {
+  const t = clone(ex); t.frames[1].subject.zh = '长'.repeat(150);
+  const output = compile(base, t);
+  assert.deepEqual(output.results.map(r => r.zh_concise.status), ['ready', 'unavailable', 'ready']);
+  assert.equal(output.warnings[0].frame, 2);
+  assert.equal(output.results.length, 3);
+  assert.equal(new Set(output.results.map(r => r.en_json.meta.style_hash)).size, 1);
+});
+test('format selection rejects empty, duplicate, unknown and non-array selections', () => {
+  for (const formats of [[], ['zh_json', 'zh_json'], ['unknown'], 'en_json']) {
+    assert.throws(() => compile(base, sw, { formats }), /formats/);
+  }
 });
 test('multicolor styles allow multiple colors in each palette role', () => {
   const p = clone(base);
@@ -138,14 +176,39 @@ test('invalid input fails before creating output; CLI exports files and refuses 
   const cli = fileURLToPath(new URL('../src/cli.mjs', import.meta.url));
   const profile = fileURLToPath(new URL('../examples/fixture-profile.json', import.meta.url));
   const task = fileURLToPath(new URL('../examples/task-switch.json', import.meta.url));
-  const target = join(temp, 'out');
+  const target = join(temp, 'new-parent', 'nested', 'out');
   const run = spawnSync(process.execPath, [cli, profile, task, target], {encoding:'utf8'});
   assert.equal(run.status, 0, run.stderr);
   for (const f of ['01-zh.json','02-en.json','03-中文简易.txt','04-自然语言.txt']) await access(join(target,'frame-01',f));
+  const manifestBefore = await readFile(join(target, 'manifest.json'), 'utf8');
   assert.equal(spawnSync(process.execPath, [cli, profile, task, target]).status, 1);
-  const bad = join(temp, 'bad');
+  assert.equal(await readFile(join(target, 'manifest.json'), 'utf8'), manifestBefore);
+  const bad = join(temp, 'invalid-parent', 'bad');
   assert.equal(spawnSync(process.execPath, [cli, join(temp,'missing.json'), task, bad]).status, 1);
-  await assert.rejects(access(bad));
+  await assert.rejects(access(join(temp, 'invalid-parent')));
+});
+test('CLI exports long themes with a warning and supports selected output files', async () => {
+  const temp = await mkdtemp(join(tmpdir(), 'qjr-style-long-'));
+  const cli = fileURLToPath(new URL('../src/cli.mjs', import.meta.url));
+  const profile = fileURLToPath(new URL('../examples/fixture-profile.json', import.meta.url));
+  const t = clone(sw); t.frames[0].subject.zh = '长'.repeat(150);
+  const task = join(temp, 'long-task.json');
+  await writeFile(task, JSON.stringify(t));
+  const all = join(temp, 'all');
+  const run = spawnSync(process.execPath, [cli, profile, task, all], { encoding: 'utf8' });
+  assert.equal(run.status, 0, run.stderr);
+  assert.equal(JSON.parse(run.stdout).warnings[0].code, 'CONCISE_LENGTH');
+  const short = await readFile(join(all, 'frame-01', '03-中文简易.txt'), 'utf8');
+  assert.ok(short.includes('即用短版不可用'));
+  assert.ok(!short.includes('纯母版模式'));
+  const selected = join(temp, 'selected');
+  const subset = spawnSync(process.execPath, [cli, profile, task, selected, '--formats', 'zh_json,natural_language'], { encoding: 'utf8' });
+  assert.equal(subset.status, 0, subset.stderr);
+  assert.deepEqual((await readdir(join(selected, 'frame-01'))).sort(), ['01-zh.json', '04-自然语言.txt']);
+  assert.deepEqual(JSON.parse(subset.stdout).warnings, []);
+  const bad = join(temp, 'invalid-formats-parent', 'out');
+  assert.equal(spawnSync(process.execPath, [cli, profile, task, bad, '--formats', 'unknown']).status, 1);
+  await assert.rejects(access(join(temp, 'invalid-formats-parent')));
 });
 
 test('archived four-version samples exactly match current compiler', async () => {
