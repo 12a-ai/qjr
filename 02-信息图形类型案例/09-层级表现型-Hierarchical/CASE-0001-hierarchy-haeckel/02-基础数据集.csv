@@ -1,0 +1,5 @@
+record_id,node_id,label,location
+"09-CASE-0001-R001","H1","Menschen","顶部"
+"09-CASE-0001-R002","H2","Gorilla","顶部左侧"
+"09-CASE-0001-R003","H3","Orang","顶部右侧"
+"09-CASE-0001-R004","H4","Gibbon","顶部右侧次枝"

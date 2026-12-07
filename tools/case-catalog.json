@@ -1,0 +1,2923 @@
+{
+  "version": 1,
+  "reviewDate": "2026-12-03",
+  "referenceCommit": "013bf1dfa7b057f674afe559116db695df2c7d24",
+  "cases": [
+    {
+      "key": "mixed-minard",
+      "title": "米纳尔俄国战役兵力与气温图",
+      "tag": 1,
+      "logic": "地理型",
+      "author": "Charles Joseph Minard",
+      "year": "1869",
+      "observations": [
+        "黄褐前进带与黑色撤退带叠在地名和河线上，底部另有与路径竖线对应的气温折线。",
+        "图面写出 422000、Moscou 附近 100000、左侧撤退端 10000；这些是图上标注，不是已取得的逐人历史源表。",
+        "图带存在分支与重新汇合，不能把任意两处数值之差直接称为死亡人数。"
+      ],
+      "data": [
+        {
+          "location": "左侧进入端",
+          "phase": "前进",
+          "value": 422000,
+          "unit": "人"
+        },
+        {
+          "location": "Moscou",
+          "phase": "前进",
+          "value": 100000,
+          "unit": "人"
+        },
+        {
+          "location": "左侧撤退端",
+          "phase": "撤退",
+          "value": 10000,
+          "unit": "人"
+        }
+      ],
+      "lesson": "地图与折线共享位置对齐，可联系空间推进与气温；仍需区分相关、分支汇流与因果。",
+      "stats": "流带宽度编码兵力，底部折线编码温度，位置对齐连接两层。撤退端与进入端存在分流口径差，差额不等同死亡。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minard.png",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Minard.png",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Minard.png",
+      "originalDimensions": {
+        "width": 2003,
+        "height": 955
+      },
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "dee99148370250b96abd23cd9c0d0776936558da139e7947ab84e0226f89cc99",
+        "width": 1920,
+        "height": 915,
+        "filename": "mixed-minard.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "01-CASE-0001",
+      "slug": "mixed-minard",
+      "tags": [
+        1
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "位置、方向或空间映射决定关系；任意搬动对象会改变空间解释。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "米纳尔俄国战役兵力与气温图怎样将地理关系转成可辨认的视觉结构？",
+      "readPath": [
+        "黄褐前进带与黑色撤退带叠在地名和河线上，底部另有与路径竖线对应的气温折线。",
+        "图面写出 422000、Moscou 附近 100000、左侧撤退端 10000；这些是图上标注，不是已取得的逐人历史源表。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "黄褐前进带与黑色撤退带叠在地名和河线上，底部另有与路径竖线对应的气温折线。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "图面写出 422000、Moscou 附近 100000、左侧撤退端 10000；这些是图上标注，不是已取得的逐人历史源表。"
+        }
+      ],
+      "typography": "标题和说明具有细笔画与衬线印刷特征，地名较小且局部倾斜；精确字族及字号未核。",
+      "geo": true
+    },
+    {
+      "key": "mixed-dubois",
+      "title": "佐治亚公立学校黑人教师人数",
+      "tag": 6,
+      "logic": "编年型",
+      "author": "1900年巴黎博览会相关馆藏；具体绘制分工未核定",
+      "year": "约1900",
+      "observations": [
+        "四个圆由上而下标 1886、1889、1893、1897；数字为 2512、2500、3206、3316。",
+        "各圆配不同填色，1886 年圆只有细边界；颜色同时服务于区分时点和视觉强调。",
+        "圆看似大小不同，但没有进行像素面积测量，不能声称面积比例已经正确。"
+      ],
+      "data": [
+        {
+          "year": 1886,
+          "value": 2512,
+          "unit": "人"
+        },
+        {
+          "year": 1889,
+          "value": 2500,
+          "unit": "人"
+        },
+        {
+          "year": 1893,
+          "value": 3206,
+          "unit": "人"
+        },
+        {
+          "year": 1897,
+          "value": 3316,
+          "unit": "人"
+        }
+      ],
+      "lesson": "颜色和圆面积可以突出时点，但接近的两期数字应以精确标数校核，不能凭视觉印象判断增减。",
+      "stats": "四期人数为2512、2500、3206、3316。1886至1897增加804人，804/2512×100≈32.01%；未核圆面积比例。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Georgia_Negro_LCCN2013650435.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/The_Georgia_Negro_LCCN2013650435.jpg",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:The Georgia Negro LCCN2013650435.jpg",
+      "originalDimensions": {
+        "width": 2376,
+        "height": 2988
+      },
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "01d0e38aef02da6fdee6a6e3915f0eb6dadfc06ed0bbc1b32eb4c9b215af4176",
+        "width": 1920,
+        "height": 2415,
+        "filename": "mixed-dubois.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "06-CASE-0001",
+      "slug": "mixed-dubois",
+      "tags": [
+        6
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "佐治亚公立学校黑人教师人数怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "四个圆由上而下标 1886、1889、1893、1897；数字为 2512、2500、3206、3316。",
+        "各圆配不同填色，1886 年圆只有细边界；颜色同时服务于区分时点和视觉强调。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "四个圆由上而下标 1886、1889、1893、1897；数字为 2512、2500、3206、3316。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "各圆配不同填色，1886 年圆只有细边界；颜色同时服务于区分时点和视觉强调。"
+        }
+      ],
+      "typography": "大写几何标题与细线数字、年份并用，圆旁数字直接标注；未核具体字体与圆面积。"
+    },
+    {
+      "key": "list",
+      "title": "维基百科五大支柱说明图",
+      "tag": 2,
+      "logic": "编目型",
+      "author": "SSethi (WMF)",
+      "year": "2025-11-07（来源页登记）",
+      "observations": [
+        "五条横向色带依次放百科全书、中立观点、自由内容、礼貌协作和无固定规则五项说明。",
+        "图标交替放左右，每项标题比正文粗大；标题与解释共处一个背景色区。",
+        "图中的 5 是条目数，不是五项原则的权重或统计测量。"
+      ],
+      "data": [
+        {
+          "item_id": "P1",
+          "label": "百科全书",
+          "symbol": "书与地球"
+        },
+        {
+          "item_id": "P2",
+          "label": "中立观点",
+          "symbol": "天平"
+        },
+        {
+          "item_id": "P3",
+          "label": "自由内容",
+          "symbol": "拼图片"
+        },
+        {
+          "item_id": "P4",
+          "label": "礼貌协作",
+          "symbol": "对话框"
+        },
+        {
+          "item_id": "P5",
+          "label": "无固定规则",
+          "symbol": "灯泡"
+        }
+      ],
+      "lesson": "背景区域和标题层级绑定同项内容，图标负责语义提示，不承担定量计数，也不能因此标为规范 ISOTYPE。",
+      "stats": "五项平行原则是类别列表，没有权重、比例或共同统计分母。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Five_Pillars_Wikipedia_v1_EN.svg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Five_Pillars_Wikipedia_v1_EN.svg",
+      "rights": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceTitle": "File:Five Pillars Wikipedia v1 EN.svg",
+      "originalDimensions": {
+        "width": 768,
+        "height": 1152
+      },
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "bd251c55fd2f9734cb573de36f355552ee50ce6dcdeb78f0f4fb595b256bb6b7",
+        "width": 1920,
+        "height": 2880,
+        "filename": "list.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "02-CASE-0001",
+      "slug": "list",
+      "tags": [
+        2
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "并列类别控制查找与比较；调整类别排列仍可保留类别含义，不产生新的因果或从属。",
+      "logicCounterexample": "局部有时间轴或长短对比，不能据此把整页全部条目强行变成时间顺序。",
+      "question": "维基百科五大支柱说明图怎样将编目关系转成可辨认的视觉结构？",
+      "readPath": [
+        "五条横向色带依次放百科全书、中立观点、自由内容、礼貌协作和无固定规则五项说明。",
+        "图标交替放左右，每项标题比正文粗大；标题与解释共处一个背景色区。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "五条横向色带依次放百科全书、中立观点、自由内容、礼貌协作和无固定规则五项说明。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "图标交替放左右，每项标题比正文粗大；标题与解释共处一个背景色区。"
+        }
+      ],
+      "typography": "各条标题粗大，正文较小，采用易分辨的无衬线外观；字族未由源文件核实。"
+    },
+    {
+      "key": "process-rock",
+      "title": "美国国家公园管理局岩石循环图",
+      "tag": 5,
+      "logic": "编年型",
+      "author": "National Park Service",
+      "year": "来源未注明",
+      "observations": [
+        "海洋岩石圈与大陆岩石圈构成空间剖面，岩浆源与三种成岩标签分布在相应区域。",
+        "粗灰箭头形成回环，细黑引线连接名称与部位；两种线各承担过程与标注任务。",
+        "没有实测日期或流量图例，不能从箭头宽度读物质量或从路径长度计算过程时间。"
+      ],
+      "data": [
+        {
+          "node_id": "N1",
+          "label": "岩浆源",
+          "role": "物质来源"
+        },
+        {
+          "node_id": "N2",
+          "label": "火成岩形成",
+          "role": "过程"
+        },
+        {
+          "node_id": "N3",
+          "label": "沉积岩形成",
+          "role": "过程"
+        },
+        {
+          "node_id": "N4",
+          "label": "变质岩形成",
+          "role": "过程"
+        }
+      ],
+      "lesson": "过程是本案主逻辑，地形剖面支持解释；课程编年扩展涵盖循环过程，但不赋予真实时长。",
+      "stats": "循环过程叠在剖面背景上；没有实测过程时长或线宽—流量映射。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rock_cycle_nps.PNG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Rock_cycle_nps.PNG",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Rock cycle nps.PNG",
+      "originalDimensions": {
+        "width": 798,
+        "height": 622
+      },
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "a6f29b6c7b29f7ff9b64a8690b3d66b439d00168a8b8cfb1e29f5538c39b9855",
+        "width": 798,
+        "height": 622,
+        "filename": "process-rock.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "05-CASE-0001",
+      "slug": "process-rock",
+      "tags": [
+        5
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "美国国家公园管理局岩石循环图怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "海洋岩石圈与大陆岩石圈构成空间剖面，岩浆源与三种成岩标签分布在相应区域。",
+        "粗灰箭头形成回环，细黑引线连接名称与部位；两种线各承担过程与标注任务。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "海洋岩石圈与大陆岩石圈构成空间剖面，岩浆源与三种成岩标签分布在相应区域。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "粗灰箭头形成回环，细黑引线连接名称与部位；两种线各承担过程与标注任务。"
+        }
+      ],
+      "typography": "标签为粗细有别的无衬线外观，部位标签与引线配合，左下说明独立；未测字号。"
+    },
+    {
+      "key": "hierarchy",
+      "title": "达尔文1837年生命树手稿",
+      "tag": 14,
+      "logic": "层级型",
+      "author": "Charles Darwin",
+      "year": "1837",
+      "observations": [
+        "页上可见 I think 与树状分叉，A、B、C、D 分别靠近不同枝端，根部另有圈起的 1。",
+        "分叉连通表达共同起点和分化，笔画粗细及纸面位置不能当作物种数、年代或真实进化距离。",
+        "这是历史概念手稿；不可把示意枝干直接升级为现代系统发育数据。"
+      ],
+      "data": [
+        {
+          "node_id": "A",
+          "label": "A",
+          "position": "右下枝端"
+        },
+        {
+          "node_id": "B",
+          "label": "B",
+          "position": "上方枝端"
+        },
+        {
+          "node_id": "C",
+          "label": "C",
+          "position": "右上枝端"
+        },
+        {
+          "node_id": "D",
+          "label": "D",
+          "position": "左上枝端"
+        }
+      ],
+      "lesson": "手绘线能够表达从属与分化，定量解释仍须另有标尺与记录；不整齐不等于缺乏信息结构。",
+      "stats": "分枝为关系结构，未给时间或遗传距离刻度；本案不统计物种总数。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darwin_Tree_1837.png",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Darwin_Tree_1837.png",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Darwin Tree 1837.png",
+      "originalDimensions": {
+        "width": 1390,
+        "height": 2265
+      },
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "1a321c6c0850cd301cf06b0ba64c1290da5722416d815c2d448ea55f7e80265a",
+        "width": 1390,
+        "height": 2265,
+        "filename": "hierarchy.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "14-CASE-0001",
+      "slug": "hierarchy",
+      "tags": [
+        14
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "整体—部件或共同节点—分枝决定关系；删除连接或隶属会失去本案核心结构。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "达尔文1837年生命树手稿怎样将层级关系转成可辨认的视觉结构？",
+      "readPath": [
+        "页上可见 I think 与树状分叉，A、B、C、D 分别靠近不同枝端，根部另有圈起的 1。",
+        "分叉连通表达共同起点和分化，笔画粗细及纸面位置不能当作物种数、年代或真实进化距离。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "页上可见 I think 与树状分叉，A、B、C、D 分别靠近不同枝端，根部另有圈起的 1。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "分叉连通表达共同起点和分化，笔画粗细及纸面位置不能当作物种数、年代或真实进化距离。"
+        }
+      ],
+      "typography": "I think、字母和正文均为手写笔迹，文字没有统一印刷字族；不命名现代字体。"
+    },
+    {
+      "key": "hierarchy-haeckel",
+      "title": "海克尔1874年人类谱系树",
+      "tag": 9,
+      "logic": "层级型",
+      "author": "Ernst Haeckel",
+      "year": "1874",
+      "observations": [
+        "树干从页面底部向上分枝，顶端 Menschen，下方可见 Gorilla、Orang、Gibbon 等标签。",
+        "横向虚线区和右侧括号将树分成较大类群，树状隐喻与分组标注同时出现。",
+        "树顶安排人类体现历史叙事立场；该历史模型不作为现代生物分类和优劣等级的证据。"
+      ],
+      "data": [
+        {
+          "node_id": "H1",
+          "label": "Menschen",
+          "location": "顶部"
+        },
+        {
+          "node_id": "H2",
+          "label": "Gorilla",
+          "location": "顶部左侧"
+        },
+        {
+          "node_id": "H3",
+          "label": "Orang",
+          "location": "顶部右侧"
+        },
+        {
+          "node_id": "H4",
+          "label": "Gibbon",
+          "location": "顶部右侧次枝"
+        }
+      ],
+      "lesson": "连续分枝利于追踪关系，但自然树形也可能引入目的论与高低价值暗示，应将历史观点和可见结构分开。",
+      "stats": "历史谱系树使用分枝与层级区隔；主干粗细没有可用的物种数刻度。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedigree_of_man_(Haeckel_1874).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Pedigree_of_man_%28Haeckel_1874%29.jpg",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Pedigree of man (Haeckel 1874).jpg",
+      "originalDimensions": {
+        "width": 1200,
+        "height": 2077
+      },
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "e50e47ce842776d3575c314b90cc0fb84aafa70e5287e2325b7b0f7235c74bd6",
+        "width": 1200,
+        "height": 2077,
+        "filename": "hierarchy-haeckel.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "09-CASE-0001",
+      "slug": "hierarchy-haeckel",
+      "tags": [
+        9
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "整体—部件或共同节点—分枝决定关系；删除连接或隶属会失去本案核心结构。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "海克尔1874年人类谱系树怎样将层级关系转成可辨认的视觉结构？",
+      "readPath": [
+        "树干从页面底部向上分枝，顶端 Menschen，下方可见 Gorilla、Orang、Gibbon 等标签。",
+        "横向虚线区和右侧括号将树分成较大类群，树状隐喻与分组标注同时出现。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "树干从页面底部向上分枝，顶端 Menschen，下方可见 Gorilla、Orang、Gibbon 等标签。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "横向虚线区和右侧括号将树分成较大类群，树状隐喻与分组标注同时出现。"
+        }
+      ],
+      "typography": "树上类名以历史衬线排字为主，标题和类群名层级不同；未核印刷字库。"
+    },
+    {
+      "key": "single",
+      "title": "普莱费尔对丹麦与挪威进出口图",
+      "tag": 10,
+      "logic": "编年型",
+      "author": "William Playfair",
+      "year": "1786",
+      "observations": [
+        "横轴从 1700 到 1780，每十年有竖向网格；右轴标记金额刻度，图注说明每格为 10000 英镑。",
+        "两条曲线旁直接写入进口与出口，线间粉色及浅褐色区域分别标出贸易差额方向。",
+        "约 1750 年代曲线交叉是视觉可见关系，但没有逐年标数，不从图面估读精确年份或金额。"
+      ],
+      "data": [
+        {
+          "series_id": "S1",
+          "label": "Exports",
+          "role": "出口曲线"
+        },
+        {
+          "series_id": "S2",
+          "label": "Imports",
+          "role": "进口曲线"
+        },
+        {
+          "series_id": "A1",
+          "label": "BALANCE AGAINST",
+          "role": "线间区域注释"
+        },
+        {
+          "series_id": "A2",
+          "label": "BALANCE in FAVOUR",
+          "role": "线间区域注释"
+        }
+      ],
+      "lesson": "线间填色将差额转为叙事对象；直接标注减少图例往返，但历史曲线图不是可无损恢复原始年表的数据库。",
+      "stats": "两条时间曲线和线间差额区域共用坐标。区间差额可见但全年数表未取得，不做插值伪精确。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playfair_TimeSeries-2.png",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Playfair_TimeSeries-2.png",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Playfair TimeSeries-2.png",
+      "originalDimensions": {
+        "width": 2067,
+        "height": 1527
+      },
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "aee7e1ba0482ce218d22c80c12beb8249ed6c0c098e5e9a94f89b2273955f379",
+        "width": 1920,
+        "height": 1418,
+        "filename": "single.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "10-CASE-0001",
+      "slug": "single",
+      "tags": [
+        10
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "普莱费尔对丹麦与挪威进出口图怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "横轴从 1700 到 1780，每十年有竖向网格；右轴标记金额刻度，图注说明每格为 10000 英镑。",
+        "两条曲线旁直接写入进口与出口，线间粉色及浅褐色区域分别标出贸易差额方向。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "横轴从 1700 到 1780，每十年有竖向网格；右轴标记金额刻度，图注说明每格为 10000 英镑。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "两条曲线旁直接写入进口与出口，线间粉色及浅褐色区域分别标出贸易差额方向。"
+        }
+      ],
+      "typography": "标题和轴注为历史衬线字形，线边说明存在倾斜书写风格；不凭外观识别为某个商业字体。"
+    },
+    {
+      "key": "anatomical-rocket",
+      "title": "土星五号运载火箭剖视图",
+      "tag": 12,
+      "logic": "层级型",
+      "author": "NASA",
+      "year": "来源未注明",
+      "observations": [
+        "细长火箭由左下指向右上，外壳开窗暴露内部储箱和部件，红色 A、B、C、D 分段。",
+        "图内没有完整图例说明四个字母对应的正式部件名称，本案只转录字母与相对位置。",
+        "透视和开窗服务于结构解释，不据屏幕长度计算真实尺寸或储箱容量。"
+      ],
+      "data": [
+        {
+          "segment": "A",
+          "location": "左下段"
+        },
+        {
+          "segment": "B",
+          "location": "中下段"
+        },
+        {
+          "segment": "C",
+          "location": "中上段"
+        },
+        {
+          "segment": "D",
+          "location": "右上段"
+        }
+      ],
+      "lesson": "剖切揭示隐藏结构，字母索引需与说明配合；缺图例时保留未知，不用常识替图面填充名称。",
+      "stats": "剖切和字母索引表达整体—部件关系，透视距离和窗口面积不是容量数值。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saturn_V_cutaway-without-labels.png",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Saturn_V_cutaway-without-labels.png",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Saturn V cutaway-without-labels.png",
+      "originalDimensions": {
+        "width": 3459,
+        "height": 2480
+      },
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "f948c2afb0dd678c183955087cfb64328db2d696a1609eec1e1cf9bb5ec4683d",
+        "width": 1920,
+        "height": 1377,
+        "filename": "anatomical-rocket.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "12-CASE-0001",
+      "slug": "anatomical-rocket",
+      "tags": [
+        12
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "整体—部件或共同节点—分枝决定关系；删除连接或隶属会失去本案核心结构。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "土星五号运载火箭剖视图怎样将层级关系转成可辨认的视觉结构？",
+      "readPath": [
+        "细长火箭由左下指向右上，外壳开窗暴露内部储箱和部件，红色 A、B、C、D 分段。",
+        "图内没有完整图例说明四个字母对应的正式部件名称，本案只转录字母与相对位置。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "细长火箭由左下指向右上，外壳开窗暴露内部储箱和部件，红色 A、B、C、D 分段。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "图内没有完整图例说明四个字母对应的正式部件名称，本案只转录字母与相对位置。"
+        }
+      ],
+      "typography": "红色A—D为较醒目字母索引，数量信息极少，不据字母尺寸推算部件重要程度。"
+    },
+    {
+      "key": "anatomical-earth",
+      "title": "地球内部结构三维剖切图",
+      "tag": 16,
+      "logic": "层级型",
+      "author": "Kelvinsong",
+      "year": "来源未注明",
+      "observations": [
+        "球体切去一楔，蓝白表面包围红橙内部，白色文字和引线指出不同层。",
+        "可见 Crust、Asthenosphere、Rigid mantle、Stiffer mantle、Outer core (liquid)、Inner core (solid) 与 Ice cap。",
+        "图上声明 drawn to scale，但本稿未获得其几何输入和误差范围，不能将该声明写为本稿复测结果。"
+      ],
+      "data": [
+        {
+          "layer_id": "L1",
+          "label": "Crust",
+          "state": "未标状态"
+        },
+        {
+          "layer_id": "L2",
+          "label": "Outer core",
+          "state": "liquid"
+        },
+        {
+          "layer_id": "L3",
+          "label": "Inner core",
+          "state": "solid"
+        }
+      ],
+      "lesson": "空间切面和引线支持内外结构定位；三维明暗是结构提示，不能另充当温度或数值色标。",
+      "stats": "分层结构剖切图；作者比例声明与本稿几何复测分开记录，颜色不是定量温度图例。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Earth_poster.svg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Earth_poster.svg",
+      "rights": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceTitle": "File:Earth poster.svg",
+      "originalDimensions": {
+        "width": 512,
+        "height": 317
+      },
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "9a2e92f5fd915523cdbb7e75753e56898e041de8ff54c61296edc01419dd8b61",
+        "width": 1920,
+        "height": 1187,
+        "filename": "anatomical-earth.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "16-CASE-0001",
+      "slug": "anatomical-earth",
+      "tags": [
+        16
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "整体—部件或共同节点—分枝决定关系；删除连接或隶属会失去本案核心结构。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "地球内部结构三维剖切图怎样将层级关系转成可辨认的视觉结构？",
+      "readPath": [
+        "球体切去一楔，蓝白表面包围红橙内部，白色文字和引线指出不同层。",
+        "可见 Crust、Asthenosphere、Rigid mantle、Stiffer mantle、Outer core (liquid)、Inner core (solid) 与 Ice cap。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "球体切去一楔，蓝白表面包围红橙内部，白色文字和引线指出不同层。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "可见 Crust、Asthenosphere、Rigid mantle、Stiffer mantle、Outer core (liquid)、Inner core (solid) 与 Ice cap。"
+        }
+      ],
+      "typography": "层名为无衬线外观，白色标签与暗色剖面相配；具体字族和相对字号未测。"
+    },
+    {
+      "key": "isotype",
+      "title": "Basic by Isotype道路标志配置书页",
+      "tag": 18,
+      "logic": "地理型",
+      "author": "Otto Neurath；图片摄影者及具体分工以来源登记为准",
+      "year": "1937",
+      "observations": [
+        "照片显示印刷页 38 与 39，左页为两车箭头与交叉道路标志，右页题为 Placing of the road signs。",
+        "右页通过道路平行边界、两车方向箭头和两处路侧标志解释符号在情境中的使用。",
+        "符号表达方向和对象，不是重复单位统计；不把两辆车解释为实际交通流量。"
+      ],
+      "data": [
+        {
+          "symbol_id": "S1",
+          "meaning": "车辆",
+          "form": "黑色车身剪影"
+        },
+        {
+          "symbol_id": "S2",
+          "meaning": "行进方向",
+          "form": "红色箭头"
+        },
+        {
+          "symbol_id": "S3",
+          "meaning": "交叉道路提示",
+          "form": "三角框与交叉路径"
+        }
+      ],
+      "lesson": "先抽象对象词汇，再把符号放回空间关系，展示非统计的信息转译；不等同于现行 ISO 交通标准。",
+      "stats": "非统计的交通符号配置说明；车、人、方向等为语义词汇，不数图符推交通流。",
+      "iso": "非统计ISOTYPE转译：真实交通情境→车、道路、方向的抽象词汇→配置组合→读图指示。与当代ISO标准分开；不造图符单位。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basic_by_Isotype.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Basic_by_Isotype.jpg",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Basic by Isotype.jpg",
+      "originalDimensions": {
+        "width": 3495,
+        "height": 2594
+      },
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "51f20b04f03daa721a0d966e41eedf2102d229c6bfbd5fb253549f9858f50505",
+        "width": 1920,
+        "height": 1425,
+        "filename": "isotype.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "18-CASE-0001",
+      "slug": "isotype",
+      "tags": [
+        18
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "位置、方向或空间映射决定关系；任意搬动对象会改变空间解释。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "Basic by Isotype道路标志配置书页怎样将地理关系转成可辨认的视觉结构？",
+      "readPath": [
+        "照片显示印刷页 38 与 39，左页为两车箭头与交叉道路标志，右页题为 Placing of the road signs。",
+        "右页通过道路平行边界、两车方向箭头和两处路侧标志解释符号在情境中的使用。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "照片显示印刷页 38 与 39，左页为两车箭头与交叉道路标志，右页题为 Placing of the road signs。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "右页通过道路平行边界、两车方向箭头和两处路侧标志解释符号在情境中的使用。"
+        }
+      ],
+      "typography": "两页有粗标题、图号、页码和小型正文，历史印刷字形相对克制；未核字族。",
+      "geo": true
+    },
+    {
+      "key": "title-0",
+      "title": "太阳系天体大小比较拼图",
+      "tag": 6,
+      "logic": "编目型",
+      "observations": [
+        "黑色长幅中，左侧只露出太阳的一部分，水星到火星较小，木星和土星明显较大；右端仍有冥王星。",
+        "各天体共享一条横向阅读方向，但没有距离轴和逐个直径标数；这张历史拼图不能用来读轨道距离。",
+        "图面纳入冥王星，研究对象是此版本的视觉比较，不将它当作当前行星分类清单。"
+      ],
+      "data": [
+        {
+          "object": "太阳",
+          "appearance": "左侧局部大圆"
+        },
+        {
+          "object": "木星",
+          "appearance": "中部较大球体"
+        },
+        {
+          "object": "土星",
+          "appearance": "带环球体"
+        },
+        {
+          "object": "冥王星",
+          "appearance": "右端小球"
+        }
+      ],
+      "lesson": "把大小比较和空间距离分开说明；可辨对象不等于已核实物理直径。",
+      "stats": "同一幅中的球体大小承担比较；图面缺数值表，本稿不从缩略图反算真实直径。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_system_scale.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Solar_system_scale.jpg",
+      "author": "Lunar and Planetary Laboratory",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Solar system scale.jpg",
+      "originalDimensions": {
+        "width": 2020,
+        "height": 660
+      },
+      "year": "来源未注明",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "d7e8987ccf6e4bbf7965c7cba99c725f9cab8e59b561f6c4bbc26e9f2a12862c",
+        "width": 1920,
+        "height": 627,
+        "filename": "title-0.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "06-CASE-0002",
+      "slug": "title-0",
+      "tags": [
+        6
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "并列类别控制查找与比较；调整类别排列仍可保留类别含义，不产生新的因果或从属。",
+      "logicCounterexample": "局部有时间轴或长短对比，不能据此把整页全部条目强行变成时间顺序。",
+      "question": "太阳系天体大小比较拼图怎样将编目关系转成可辨认的视觉结构？",
+      "readPath": [
+        "黑色长幅中，左侧只露出太阳的一部分，水星到火星较小，木星和土星明显较大；右端仍有冥王星。",
+        "各天体共享一条横向阅读方向，但没有距离轴和逐个直径标数；这张历史拼图不能用来读轨道距离。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "黑色长幅中，左侧只露出太阳的一部分，水星到火星较小，木星和土星明显较大；右端仍有冥王星。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "各天体共享一条横向阅读方向，但没有距离轴和逐个直径标数；这张历史拼图不能用来读轨道距离。"
+        }
+      ],
+      "typography": "当前查看版本未见天体名称标签、坐标或正文，主要依赖外观辨识；不补造T1—T7字阶。对象名称为本稿对图形的辨识描述，不是图内文字转录。"
+    },
+    {
+      "key": "title-2",
+      "title": "USGS水循环说明图",
+      "tag": 5,
+      "logic": "编年型",
+      "observations": [
+        "海洋在右，陆地和地下剖面在左；上方云层和太阳与蓝色箭头构成水循环。",
+        "图面明确标出蒸发、凝结、降水、地表径流与地下水储存等过程或储库。",
+        "箭头表现方向，不带统一流量单位；粗细、弯曲和剖面高度不能读作流量或时间。"
+      ],
+      "data": [
+        {
+          "label": "Evaporation",
+          "kind": "过程"
+        },
+        {
+          "label": "Condensation",
+          "kind": "过程"
+        },
+        {
+          "label": "Precipitation",
+          "kind": "过程"
+        },
+        {
+          "label": "Ground-water storage",
+          "kind": "储库"
+        }
+      ],
+      "lesson": "先区分过程节点与储库节点，再用箭头解释交换；不要混合存量与流量。",
+      "stats": "这是机制说明图，不是桑基图；没有可相加的水量，也没有定量线宽图例。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_cycle.png",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Water_cycle.png",
+      "author": "John M. Even / USGS",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Water cycle.png",
+      "originalDimensions": {
+        "width": 860,
+        "height": 589
+      },
+      "year": "2005-04-27",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "ccc55013942bcf53eca6928e34f6978685f2df17366df7ef7055e6d73c60fd0f",
+        "width": 860,
+        "height": 589,
+        "filename": "title-2.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "05-CASE-0002",
+      "slug": "title-2",
+      "tags": [
+        5
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "USGS水循环说明图怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "海洋在右，陆地和地下剖面在左；上方云层和太阳与蓝色箭头构成水循环。",
+        "图面明确标出蒸发、凝结、降水、地表径流与地下水储存等过程或储库。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "海洋在右，陆地和地下剖面在左；上方云层和太阳与蓝色箭头构成水循环。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "图面明确标出蒸发、凝结、降水、地表径流与地下水储存等过程或储库。"
+        }
+      ],
+      "typography": "标题粗大且带阴影，过程标签多为粗无衬线，次级过程文字较小；属于角色观察。"
+    },
+    {
+      "key": "title-3",
+      "title": "伦敦地铁一区位置关系图",
+      "tag": 7,
+      "logic": "地理型",
+      "observations": [
+        "泰晤士河蓝色带穿过底部，多色线路交叉，换乘站用空心圆和相接标记。",
+        "黑色边界强调一区，外部线路变淡，左下有1千米与1英里的比例尺。",
+        "线条保留地理弯曲，不能误写为贝克1933年原版；此资源是有版本日期的公开地图。"
+      ],
+      "data": [
+        {
+          "label": "King’s Cross St. Pancras",
+          "kind": "站点标签"
+        },
+        {
+          "label": "Euston",
+          "kind": "站点标签"
+        },
+        {
+          "label": "Thames",
+          "kind": "河流底图"
+        }
+      ],
+      "lesson": "线路拓扑、站点定位与区域边界分层；历史快照不充当实时出行信息。",
+      "stats": "包含位置与线路关系，没有客流值。比例尺只对应本图底图，不得把屏幕缩放后的像素直接当原图单位。",
+      "geo": true,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Underground_Zone_1.svg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/London_Underground_Zone_1.svg",
+      "author": "资源页未明确署名；不推测作者",
+      "rights": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceTitle": "File:London Underground Zone 1.svg",
+      "originalDimensions": {
+        "width": 1000,
+        "height": 570
+      },
+      "year": "来源未注明",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "e7465d81897b780528ed75c839a4d3f06bfe6a229efde6f39c928ef15b2db9b2",
+        "width": 1920,
+        "height": 1095,
+        "filename": "title-3.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "07-CASE-0001",
+      "slug": "title-3",
+      "tags": [
+        7
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "位置、方向或空间映射决定关系；任意搬动对象会改变空间解释。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "伦敦地铁一区位置关系图怎样将地理关系转成可辨认的视觉结构？",
+      "readPath": [
+        "泰晤士河蓝色带穿过底部，多色线路交叉，换乘站用空心圆和相接标记。",
+        "黑色边界强调一区，外部线路变淡，左下有1千米与1英里的比例尺。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "泰晤士河蓝色带穿过底部，多色线路交叉，换乘站用空心圆和相接标记。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "黑色边界强调一区，外部线路变淡，左下有1千米与1英里的比例尺。"
+        }
+      ],
+      "typography": "站名为小型无衬线外观，区域和比例尺文字另设；密集处存在标注避让。"
+    },
+    {
+      "key": "title-5",
+      "title": "南丁格尔军队死亡原因极面积图",
+      "tag": 10,
+      "logic": "编年型",
+      "observations": [
+        "右、左两幅圆图分别覆盖1854年4月至1855年3月、1855年4月至1856年3月。",
+        "月份沿圆周排列，蓝、红、黑区分死亡原因，图下注释要求各色面积从共同中心计算。",
+        "本图不是把三色可见带依次相加的堆积扇形；缩略图不能支持逐月精确死亡率转录。"
+      ],
+      "data": [
+        {
+          "period_label": "1854-04/1855-03",
+          "start_month": "1854-04",
+          "end_month": "1855-03",
+          "panel": "右"
+        },
+        {
+          "period_label": "1855-04/1856-03",
+          "start_month": "1855-04",
+          "end_month": "1856-03",
+          "panel": "左"
+        },
+        {
+          "cause": "可预防疾病",
+          "channel": "蓝色"
+        },
+        {
+          "cause": "战伤",
+          "channel": "红色"
+        },
+        {
+          "cause": "其他",
+          "channel": "黑色"
+        }
+      ],
+      "lesson": "极面积读取以面积为量，固定角度下半径应与值的平方根成比例；需回到图例确定分母。",
+      "stats": "同角度扇区以面积编码死亡率，半径不能线性读成死亡人数。本案只转录时期和类别，原始病例表及逐月分母未取得。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Nightingale-mortality.jpg",
+      "author": "Florence Nightingale",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Nightingale-mortality.jpg",
+      "originalDimensions": {
+        "width": 6996,
+        "height": 3826
+      },
+      "year": "1858",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "e5c7a5fa90bef0fbe334c0e04b09c4d563840eff0ad28781c6646485affef060",
+        "width": 1920,
+        "height": 1050,
+        "filename": "title-5.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "10-CASE-0002",
+      "slug": "title-5",
+      "tags": [
+        10
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "南丁格尔军队死亡原因极面积图怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "右、左两幅圆图分别覆盖1854年4月至1855年3月、1855年4月至1856年3月。",
+        "月份沿圆周排列，蓝、红、黑区分死亡原因，图下注释要求各色面积从共同中心计算。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "右、左两幅圆图分别覆盖1854年4月至1855年3月、1855年4月至1856年3月。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "月份沿圆周排列，蓝、红、黑区分死亡原因，图下注释要求各色面积从共同中心计算。"
+        }
+      ],
+      "typography": "标题大写，月份与图例以历史衬线印刷文字排布；图下注释明显小于主标题。"
+    },
+    {
+      "key": "title-6",
+      "title": "太阳系三维艺术合成示意",
+      "tag": 16,
+      "logic": "地理型",
+      "observations": [
+        "太阳位于画面近中央偏下，行星带明暗球面，蓝色椭圆轨道和小行星带构成斜向空间。",
+        "多个天体同时出现在一个视野，这是图形艺术合成示意，不是一次相机拍摄的现场照片。",
+        "透视、遮挡和大小差用于辨识，画面没有足以复原真实轨道半径的数值标尺。"
+      ],
+      "data": [
+        {
+          "object": "太阳",
+          "role": "中心天体"
+        },
+        {
+          "object": "行星",
+          "role": "沿轨道分布"
+        },
+        {
+          "object": "小行星带",
+          "role": "颗粒状带"
+        }
+      ],
+      "lesson": "三维示意要声明比例限制，避免把透视尺寸当真实空间距离。",
+      "stats": "不从透视图计算直径、轨道半径或同时刻位置；空间关系是示意。",
+      "geo": true,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_sys8.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Solar_sys8.jpg",
+      "author": "Harman Smith and Laura Generosa (nee Berwin), graphic artists and contractors to NASA's Jet Propulsion Laboratory, with Pluto removed by User:Frokor",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Solar sys8.jpg",
+      "originalDimensions": {
+        "width": 1440,
+        "height": 904
+      },
+      "year": "2006-08-31",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "d8eb46625e19430e752c599c5d04bb207a765cb47bbb10462213586c9d8c23cf",
+        "width": 1440,
+        "height": 904,
+        "filename": "title-6.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "16-CASE-0002",
+      "slug": "title-6",
+      "tags": [
+        16
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "位置、方向或空间映射决定关系；任意搬动对象会改变空间解释。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "太阳系三维艺术合成示意怎样将地理关系转成可辨认的视觉结构？",
+      "readPath": [
+        "太阳位于画面近中央偏下，行星带明暗球面，蓝色椭圆轨道和小行星带构成斜向空间。",
+        "多个天体同时出现在一个视野，这是图形艺术合成示意，不是一次相机拍摄的现场照片。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "太阳位于画面近中央偏下，行星带明暗球面，蓝色椭圆轨道和小行星带构成斜向空间。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "多个天体同时出现在一个视野，这是图形艺术合成示意，不是一次相机拍摄的现场照片。"
+        }
+      ],
+      "typography": "图形主体重于文字，本次没有可用于精确查数的完整标签与轴刻度；不补造字阶。"
+    },
+    {
+      "key": "title-7",
+      "title": "斯诺伦敦霍乱街区分布图",
+      "tag": 7,
+      "logic": "地理型",
+      "observations": [
+        "街道线、街名与房屋附近短黑条叠置，水泵用独立标记和文字指出。",
+        "Broad Street附近黑条密集；空间邻近是图上证据，不能单凭这张地图完成因果证明。",
+        "底部比例说明属于历史地图版本，本稿未逐户核对原始死亡记录。"
+      ],
+      "data": [
+        {
+          "label": "Broad Street",
+          "kind": "街道"
+        },
+        {
+          "label": "Pump",
+          "kind": "设施标记"
+        },
+        {
+          "label": "短黑条",
+          "kind": "房屋附近事件符号"
+        }
+      ],
+      "lesson": "事件、设施和底图分别记录，空间聚集用于提出问题而不自动建立因果。",
+      "stats": "本次未数全图黑条，CSV不虚构逐户死亡数；历史事件记号不等于现代地理坐标表。",
+      "geo": true,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Snow-cholera-map-1.jpg",
+      "author": "John Snow",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Snow-cholera-map-1.jpg",
+      "originalDimensions": {
+        "width": 20124,
+        "height": 18877
+      },
+      "year": "1854",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "35a0311b3767922538758f1e594d1c82305213e578f37775999f3450e3dba7c7",
+        "width": 1920,
+        "height": 1801,
+        "filename": "title-7.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "07-CASE-0002",
+      "slug": "title-7",
+      "tags": [
+        7
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "位置、方向或空间映射决定关系；任意搬动对象会改变空间解释。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "斯诺伦敦霍乱街区分布图怎样将地理关系转成可辨认的视觉结构？",
+      "readPath": [
+        "街道线、街名与房屋附近短黑条叠置，水泵用独立标记和文字指出。",
+        "Broad Street附近黑条密集；空间邻近是图上证据，不能单凭这张地图完成因果证明。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "街道线、街名与房屋附近短黑条叠置，水泵用独立标记和文字指出。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "Broad Street附近黑条密集；空间邻近是图上证据，不能单凭这张地图完成因果证明。"
+        }
+      ],
+      "typography": "街名沿街道方向转动，历史衬线排字与泵标签混合；朝向由地图空间组织。"
+    },
+    {
+      "key": "title-8",
+      "title": "普里斯特利人物生平图样张",
+      "tag": 15,
+      "logic": "编年型",
+      "observations": [
+        "题头明确为生平图的样张，页面分为学者与政治人物两个横向类别带。",
+        "人物名旁水平线对应生涯区间，顶端年轴从公元前较早年代向右推进。",
+        "部分线段带点状延伸，不能把所有端点都当作精确无误的出生或死亡年。"
+      ],
+      "data": [
+        {
+          "category": "Men of Learning",
+          "role": "人物分组"
+        },
+        {
+          "category": "Statesmen",
+          "role": "人物分组"
+        },
+        {
+          "label": "Thales",
+          "role": "生涯线标签"
+        },
+        {
+          "label": "Pythagoras",
+          "role": "生涯线标签"
+        }
+      ],
+      "lesson": "类别带决定看谁，时间轴决定何时；复合型仍应选择一条主逻辑并说明辅助关系。",
+      "stats": "生涯区间图以水平位置和长度表达时间；本稿未将模糊端点估读为逐人日期表。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PriestleyChart.gif",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/PriestleyChart.gif",
+      "author": "Joseph Priestley (1733-1804)",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:PriestleyChart.gif",
+      "originalDimensions": {
+        "width": 2463,
+        "height": 1177
+      },
+      "year": "1765",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "6b87f0ce1e1211a88e23a9cc80ee6bbe2ca4731670fcc181dc2126a5a47500c9",
+        "width": 1920,
+        "height": 918,
+        "filename": "title-8.gif",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "15-CASE-0001",
+      "slug": "title-8",
+      "tags": [
+        15
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "普里斯特利人物生平图样张怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "题头明确为生平图的样张，页面分为学者与政治人物两个横向类别带。",
+        "人物名旁水平线对应生涯区间，顶端年轴从公元前较早年代向右推进。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "题头明确为生平图的样张，页面分为学者与政治人物两个横向类别带。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "人物名旁水平线对应生涯区间，顶端年轴从公元前较早年代向右推进。"
+        }
+      ],
+      "typography": "人物名、分类名和年轴为历史衬线字形，名称跟随水平生涯线；未核字库与点大小。"
+    },
+    {
+      "key": "title-9",
+      "title": "眼球结构德文标注剖面图",
+      "tag": 12,
+      "logic": "层级型",
+      "observations": [
+        "眼球剖面以不同填色区分壁层、眼内空间和晶状体，黑色引线连接德文名称。",
+        "可读到Hornhaut、Iris、Pupille、Linse、Sehnerv，标签与引线端点构成对象映射。",
+        "色块不是温度或疾病风险热图；本案研究标注方法，不据示意厚度推断医学测量。"
+      ],
+      "data": [
+        {
+          "label": "Hornhaut",
+          "translation": "角膜"
+        },
+        {
+          "label": "Iris",
+          "translation": "虹膜"
+        },
+        {
+          "label": "Linse",
+          "translation": "晶状体"
+        },
+        {
+          "label": "Sehnerv",
+          "translation": "视神经"
+        }
+      ],
+      "lesson": "部件—整体关系需要可追踪引线；翻译另列，不能把译名冒充原图文字。",
+      "stats": "结构分类而非数值统计；颜色用于部件辨识，没有连续数值色标。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eye_scheme.svg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Eye_scheme.svg",
+      "author": "Talos, colorized by Jakov",
+      "rights": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceTitle": "File:Eye scheme.svg",
+      "originalDimensions": {
+        "width": 632,
+        "height": 522
+      },
+      "year": "2008-01-06",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "6db97ad76fb73b4a7accd52aded6240a9a25f309cb25c3d826805c8b32c04aaa",
+        "width": 1920,
+        "height": 1586,
+        "filename": "title-9.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "12-CASE-0002",
+      "slug": "title-9",
+      "tags": [
+        12
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "整体—部件或共同节点—分枝决定关系；删除连接或隶属会失去本案核心结构。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "眼球结构德文标注剖面图怎样将层级关系转成可辨认的视觉结构？",
+      "readPath": [
+        "眼球剖面以不同填色区分壁层、眼内空间和晶状体，黑色引线连接德文名称。",
+        "可读到Hornhaut、Iris、Pupille、Linse、Sehnerv，标签与引线端点构成对象映射。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "眼球剖面以不同填色区分壁层、眼内空间和晶状体，黑色引线连接德文名称。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "可读到Hornhaut、Iris、Pupille、Linse、Sehnerv，标签与引线端点构成对象映射。"
+        }
+      ],
+      "typography": "德文标签为无衬线外观，长词用换行和外侧引线避让；没有客观医学数值字阶。"
+    },
+    {
+      "key": "title-10",
+      "title": "环形生命树分类图",
+      "tag": 9,
+      "logic": "层级型",
+      "observations": [
+        "细红分支从内向外展开，外圈标签用虚线与端点相连，外围另有宽色带分组。",
+        "Homo sapiens、Mus musculus等名称沿圆周排列，位置服从分枝组织，不是字母排序。",
+        "本次观察未见可据以换算年代的时间轴，不将枝长直接转成演化年数。"
+      ],
+      "data": [
+        {
+          "label": "Homo sapiens",
+          "role": "叶端名称"
+        },
+        {
+          "label": "Mus musculus",
+          "role": "叶端名称"
+        },
+        {
+          "label": "Escherichia coli K12",
+          "role": "叶端名称"
+        }
+      ],
+      "lesson": "径向布局可以容纳较多叶端，保留连接关系比模仿自然树外形更重要。",
+      "stats": "本稿只提取叶端标签和编码角色，不重建完整系统发育拓扑与距离矩阵。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_life_SVG.svg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Tree_of_life_SVG.svg",
+      "author": "Ivica Letunic: Iletunic. Retraced by Mariana Ruiz Villarreal: LadyofHats",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Tree of life SVG.svg",
+      "originalDimensions": {
+        "width": 1355,
+        "height": 1355
+      },
+      "year": "2008-02-29",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "9435bfcd801a197dd5eac99ff364bd0acfaa4ce428434af0d5b2881244229e5b",
+        "width": 1920,
+        "height": 1920,
+        "filename": "title-10.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "09-CASE-0002",
+      "slug": "title-10",
+      "tags": [
+        9
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "整体—部件或共同节点—分枝决定关系；删除连接或隶属会失去本案核心结构。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "环形生命树分类图怎样将层级关系转成可辨认的视觉结构？",
+      "readPath": [
+        "细红分支从内向外展开，外圈标签用虚线与端点相连，外围另有宽色带分组。",
+        "Homo sapiens、Mus musculus等名称沿圆周排列，位置服从分枝组织，不是字母排序。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "细红分支从内向外展开，外圈标签用虚线与端点相连，外围另有宽色带分组。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "Homo sapiens、Mus musculus等名称沿圆周排列，位置服从分枝组织，不是字母排序。"
+        }
+      ],
+      "typography": "拉丁名沿圆周旋转，细小文字由虚线延伸到分枝末端；需检查目标尺寸可读性。"
+    },
+    {
+      "key": "title-11",
+      "title": "月相照片与位置关系组合图",
+      "tag": 8,
+      "logic": "编年型",
+      "observations": [
+        "上部把太阳、地球及月球位置放在空间示意中，下部将照片、明暗示意和相名逐列对应。",
+        "下方从新月、上弦、满月到下弦等阶段推进，最右重复新月以示回环。",
+        "照片与模型承担不同任务；没有逐帧拍摄时间和曝光记录，不能假称这些照片来自同一晚。"
+      ],
+      "data": [
+        {
+          "order": 1,
+          "label": "New Moon"
+        },
+        {
+          "order": 2,
+          "label": "Waxing Crescent"
+        },
+        {
+          "order": 3,
+          "label": "First Quarter"
+        },
+        {
+          "order": 4,
+          "label": "Waxing Gibbous"
+        },
+        {
+          "order": 5,
+          "label": "Full Moon"
+        },
+        {
+          "order": 6,
+          "label": "Waning Gibbous"
+        },
+        {
+          "order": 7,
+          "label": "Last Quarter"
+        },
+        {
+          "order": 8,
+          "label": "Waning Crescent"
+        }
+      ],
+      "lesson": "把实际外观与机制模型分层配对；阶段序列可以说明周期而不假造统一摄影条件。",
+      "stats": "序数阶段不是等时采样表；不从照片亮区面积反算精确日期。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moon_phases_en.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Moon_phases_en.jpg",
+      "author": "Orion 8",
+      "rights": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceTitle": "File:Moon phases en.jpg",
+      "originalDimensions": {
+        "width": 2400,
+        "height": 960
+      },
+      "year": "2010-08-19",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "5c88c6253e2652fe922711e103ee25d600bc69ed69d38adc25cde0ad169374f2",
+        "width": 1920,
+        "height": 768,
+        "filename": "title-11.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "08-CASE-0001",
+      "slug": "title-11",
+      "tags": [
+        8
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "月相照片与位置关系组合图怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "上部把太阳、地球及月球位置放在空间示意中，下部将照片、明暗示意和相名逐列对应。",
+        "下方从新月、上弦、满月到下弦等阶段推进，最右重复新月以示回环。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "上部把太阳、地球及月球位置放在空间示意中，下部将照片、明暗示意和相名逐列对应。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "下方从新月、上弦、满月到下弦等阶段推进，最右重复新月以示回环。"
+        }
+      ],
+      "typography": "相名位于各列下方，标题与标签相对克制，照片、示意和文字依靠对齐而非字色区分。"
+    },
+    {
+      "key": "title-12",
+      "title": "地质时间圆环与事件图",
+      "tag": 3,
+      "logic": "编年型",
+      "observations": [
+        "从顶部起沿圆环顺时针读地质时期，中心浅灰箭头提示方向，晚近时期压在顶部小段。",
+        "外圈事件用引线联系时间，图上出现Ga与Ma两种单位。",
+        "图面有约数和区间，如约540Ma事件；转录保留其近似属性，不把历史制图时标当作最新定年。"
+      ],
+      "data": [
+        {
+          "label": "地球形成",
+          "value": 4550,
+          "unit": "Ma",
+          "precision": "图上标数"
+        },
+        {
+          "label": "月球形成",
+          "value": 4527,
+          "unit": "Ma",
+          "precision": "图上标数"
+        },
+        {
+          "label": "寒武纪爆发",
+          "value": 540,
+          "unit": "Ma",
+          "precision": "约数"
+        },
+        {
+          "label": "非鸟恐龙",
+          "start": 230,
+          "end": 66,
+          "unit": "Ma",
+          "precision": "图上区间"
+        }
+      ],
+      "lesson": "统一时间单位后再比较，圆环首尾相邻不表示地球历史会循环发生。",
+      "stats": "主图是圆形时间轴；以Ga/Ma转换表达跨度，不把扇区当作组成百分比饼图。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geologic_Clock_with_events_and_periods.svg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Geologic_Clock_with_events_and_periods.svg",
+      "author": "Woudloper Derivative work: Hardwigg Simon Villeneuve (French translation)",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Geologic Clock with events and periods.svg",
+      "originalDimensions": {
+        "width": 512,
+        "height": 491
+      },
+      "year": "2010-10-31 06:53",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "a1dccbddf69f7c061be54a98f33d57f9618572c4a273e4ec2025033479f2c9b9",
+        "width": 1920,
+        "height": 1842,
+        "filename": "title-12.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "03-CASE-0001",
+      "slug": "title-12",
+      "tags": [
+        3
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "地质时间圆环与事件图怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "从顶部起沿圆环顺时针读地质时期，中心浅灰箭头提示方向，晚近时期压在顶部小段。",
+        "外圈事件用引线联系时间，图上出现Ga与Ma两种单位。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "从顶部起沿圆环顺时针读地质时期，中心浅灰箭头提示方向，晚近时期压在顶部小段。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "外圈事件用引线联系时间，图上出现Ga与Ma两种单位。"
+        }
+      ],
+      "typography": "无衬线标签配粗体核心事件，圆环内文字随切向转动，外部注释保持水平。"
+    },
+    {
+      "key": "title-13",
+      "title": "Wiki Loves Monuments手绘会议记录",
+      "tag": 14,
+      "logic": "编目型",
+      "observations": [
+        "纸面按理想过程、所需资源、问题与想法三行组织，画面混用手写标题、小图标和箭头。",
+        "中行YOU、PARTNER、BUDGET、COMMUNICATION分别对应人、协作者、经费、传播等资源主题。",
+        "图上还有较小数字，本稿未放大核准其口径，不抄成活动成效统计。"
+      ],
+      "data": [
+        {
+          "label": "YOU",
+          "role": "参与资源"
+        },
+        {
+          "label": "PARTNER",
+          "role": "协作资源"
+        },
+        {
+          "label": "BUDGET",
+          "role": "经费资源"
+        },
+        {
+          "label": "COMMUNICATION",
+          "role": "传播资源"
+        }
+      ],
+      "lesson": "手绘记录的分区和标题仍需要信息层级；随手画的风格不能替代事实核验。",
+      "stats": "本次基础表只收录四个可见资源类目，不录入未辨清的小数字。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiki_loves_monuments.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Wiki_loves_monuments.jpg",
+      "author": "Anna Lena Schiller (http://annalenaschiller.com/)",
+      "rights": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceTitle": "File:Wiki loves monuments.jpg",
+      "originalDimensions": {
+        "width": 3456,
+        "height": 3704
+      },
+      "year": "2011-03-31 17:50:31",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "b3a42b36fdb90a3602370c34dae42d4a6c719d87fb55a50a3cf34b5538b9d01b",
+        "width": 1920,
+        "height": 2058,
+        "filename": "title-13.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "14-CASE-0002",
+      "slug": "title-13",
+      "tags": [
+        14
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "并列类别控制查找与比较；调整类别排列仍可保留类别含义，不产生新的因果或从属。",
+      "logicCounterexample": "局部有时间轴或长短对比，不能据此把整页全部条目强行变成时间顺序。",
+      "question": "Wiki Loves Monuments手绘会议记录怎样将编目关系转成可辨认的视觉结构？",
+      "readPath": [
+        "纸面按理想过程、所需资源、问题与想法三行组织，画面混用手写标题、小图标和箭头。",
+        "中行YOU、PARTNER、BUDGET、COMMUNICATION分别对应人、协作者、经费、传播等资源主题。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "纸面按理想过程、所需资源、问题与想法三行组织，画面混用手写标题、小图标和箭头。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "中行YOU、PARTNER、BUDGET、COMMUNICATION分别对应人、协作者、经费、传播等资源主题。"
+        }
+      ],
+      "typography": "手写标题、箭头和小图标混排；大字分区、短语与数字有明显层级，不等同某款手写字体。"
+    },
+    {
+      "key": "title-14",
+      "title": "2011世界人口加权标签云",
+      "tag": 17,
+      "logic": "编目型",
+      "observations": [
+        "China、India、United States为显眼大词，国家或地区名称以横竖两种方向紧密填充。",
+        "红、深红、黑等颜色与字体大小共同造成显著性，但图面没有可读的逐项人口数和颜色图例。",
+        "来源页说明这是人口权重标签云，并非某篇文章的国家名称词频统计。"
+      ],
+      "data": [
+        {
+          "label": "China",
+          "role": "显眼大词"
+        },
+        {
+          "label": "India",
+          "role": "显眼大词"
+        },
+        {
+          "label": "United States",
+          "role": "较大词"
+        },
+        {
+          "label": "Nigeria",
+          "role": "中部可见词"
+        }
+      ],
+      "lesson": "词云可以用外部权重，必须说明字大映射何种变量；没有标尺时只讨论视觉等级。",
+      "stats": "人口权重与词频是不同数据，缺原始权重表就不从字号反算人口，也不把中心位置当人口排名。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Word_population_tagcloud_2011.png",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Word_population_tagcloud_2011.png",
+      "author": "User:Seb951_seb951",
+      "rights": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceTitle": "File:Word population tagcloud 2011.png",
+      "originalDimensions": {
+        "width": 1920,
+        "height": 1920
+      },
+      "year": "2011-08-05",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "d04699d07e9ad5532c9ce65466b67eeceb3fd265da689aca4d488a482da60046",
+        "width": 1920,
+        "height": 1920,
+        "filename": "title-14.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "17-CASE-0001",
+      "slug": "title-14",
+      "tags": [
+        17
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "并列类别控制查找与比较；调整类别排列仍可保留类别含义，不产生新的因果或从属。",
+      "logicCounterexample": "局部有时间轴或长短对比，不能据此把整页全部条目强行变成时间顺序。",
+      "question": "2011世界人口加权标签云怎样将编目关系转成可辨认的视觉结构？",
+      "readPath": [
+        "China、India、United States为显眼大词，国家或地区名称以横竖两种方向紧密填充。",
+        "红、深红、黑等颜色与字体大小共同造成显著性，但图面没有可读的逐项人口数和颜色图例。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "China、India、United States为显眼大词，国家或地区名称以横竖两种方向紧密填充。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "红、深红、黑等颜色与字体大小共同造成显著性，但图面没有可读的逐项人口数和颜色图例。"
+        }
+      ],
+      "typography": "连笔手写式字形，字号与横竖朝向变化较大；文字形态本身构成视觉权重。"
+    },
+    {
+      "key": "title-15",
+      "title": "普里斯特利新历史图",
+      "tag": 3,
+      "logic": "编年型",
+      "observations": [
+        "上下长年轴贯穿全图，政体带跨越多个纵向年代线，右边另按地理类别分层。",
+        "罗马相关绿色带占据较大片区，英语、法国、西班牙等类别在各带延展。",
+        "矩形高度由分层和版式决定，不能把面积当疆域、人口或政治重要性。"
+      ],
+      "data": [
+        {
+          "label": "Roman Empire",
+          "role": "政体时间带"
+        },
+        {
+          "label": "English",
+          "role": "分层时间带"
+        },
+        {
+          "label": "France",
+          "role": "分层时间带"
+        },
+        {
+          "label": "Spain",
+          "role": "分层时间带"
+        }
+      ],
+      "lesson": "并排时间带可比较并存与先后；位置和面积仍受作者的历史分类立场影响。",
+      "stats": "时间位置是量化轴，分类带高度不是可加数值；不根据大块色区给帝国排实力名次。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_New_Chart_of_History_color.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/A_New_Chart_of_History_color.jpg",
+      "author": "Joseph Priestley",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:A New Chart of History color.jpg",
+      "originalDimensions": {
+        "width": 3400,
+        "height": 2379
+      },
+      "year": "1769",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "5d07b32d6e89863396bdc0e61a907c1f844d251985bcb9ea36bb98c824f38dac",
+        "width": 1920,
+        "height": 1343,
+        "filename": "title-15.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "03-CASE-0002",
+      "slug": "title-15",
+      "tags": [
+        3,
+        15
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "普里斯特利新历史图怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "上下长年轴贯穿全图，政体带跨越多个纵向年代线，右边另按地理类别分层。",
+        "罗马相关绿色带占据较大片区，英语、法国、西班牙等类别在各带延展。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "上下长年轴贯穿全图，政体带跨越多个纵向年代线，右边另按地理类别分层。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "罗马相关绿色带占据较大片区，英语、法国、西班牙等类别在各带延展。"
+        }
+      ],
+      "typography": "大写宽字距标题、政体衬线名与细小年轴并用；密度高但不能据此推断实际阅读速度。"
+    },
+    {
+      "key": "title-17",
+      "title": "知识共享许可开放度列表图",
+      "tag": 2,
+      "logic": "编目型",
+      "observations": [
+        "从上到下依次列出CC0、BY、BY-SA、BY-NC、BY-NC-SA、BY-ND、BY-NC-ND等组合。",
+        "左侧分享、改作、商业使用图标与绿色到黄红色的锥带构成阅读辅助。",
+        "这是许可条件的视觉概览，不是针对某一用途的完整法律判断，也没有可等距运算的开放度分值。"
+      ],
+      "data": [
+        {
+          "label": "CC0",
+          "component": "公共领域贡献工具"
+        },
+        {
+          "label": "BY",
+          "component": "署名"
+        },
+        {
+          "label": "SA",
+          "component": "相同方式共享"
+        },
+        {
+          "label": "NC",
+          "component": "非商业性"
+        },
+        {
+          "label": "ND",
+          "component": "禁止演绎"
+        }
+      ],
+      "lesson": "许可名称与条件图标应共同出现，概览色带不能代替原始许可条文。",
+      "stats": "开放程度是该作者的序列组织，不将锥带宽度或颜色间距当连续测量。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creative_commons_license_spectrum.svg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Creative_commons_license_spectrum.svg",
+      "author": "Shaddim; original CC license symbols by Creative Commons",
+      "rights": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceTitle": "File:Creative commons license spectrum.svg",
+      "originalDimensions": {
+        "width": 492,
+        "height": 796
+      },
+      "year": "2016-02-29",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "f2c2ba5618bbb4c181fe2c470abc5528f3a3011d4f91cdbec7a420e1b4b86825",
+        "width": 1920,
+        "height": 3106,
+        "filename": "title-17.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "02-CASE-0002",
+      "slug": "title-17",
+      "tags": [
+        2
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "并列类别控制查找与比较；调整类别排列仍可保留类别含义，不产生新的因果或从属。",
+      "logicCounterexample": "局部有时间轴或长短对比，不能据此把整页全部条目强行变成时间顺序。",
+      "question": "知识共享许可开放度列表图怎样将编目关系转成可辨认的视觉结构？",
+      "readPath": [
+        "从上到下依次列出CC0、BY、BY-SA、BY-NC、BY-NC-SA、BY-ND、BY-NC-ND等组合。",
+        "左侧分享、改作、商业使用图标与绿色到黄红色的锥带构成阅读辅助。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "从上到下依次列出CC0、BY、BY-SA、BY-NC、BY-NC-SA、BY-ND、BY-NC-ND等组合。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "左侧分享、改作、商业使用图标与绿色到黄红色的锥带构成阅读辅助。"
+        }
+      ],
+      "typography": "许可缩写和说明为粗无衬线外观，短标签与黑色图标成行；角色比字体名更可核对。"
+    },
+    {
+      "key": "title-18",
+      "title": "维基主题文字云",
+      "tag": 17,
+      "logic": "编目型",
+      "observations": [
+        "edit、information、learn、understanding、library、articles等词占据主要位置。",
+        "所有词大体水平排列，用多种颜色和字号密集拼接，没有坐标轴或计数表。",
+        "可见大小不等于已取得的词频：来源未提供可复算的原始语料、分词和停用词配置。"
+      ],
+      "data": [
+        {
+          "label": "edit",
+          "role": "大词"
+        },
+        {
+          "label": "information",
+          "role": "大词"
+        },
+        {
+          "label": "learn",
+          "role": "大词"
+        },
+        {
+          "label": "library",
+          "role": "大词"
+        }
+      ],
+      "lesson": "文字云适合提示主题，不能仅凭视觉排序回答精确词频差或语义关系。",
+      "stats": "本案只做文字与等级观察，词频、统计样本和生成参数均未取得。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wikipedia-word-cloud.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Wikipedia-word-cloud.jpg",
+      "author": "Monikasj",
+      "rights": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceTitle": "File:Wikipedia-word-cloud.jpg",
+      "originalDimensions": {
+        "width": 783,
+        "height": 751
+      },
+      "year": "2017-09-13",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "da3d0a5c33b3203eddc071af35e82655c119bf77b573860485a74030ccfa3295",
+        "width": 783,
+        "height": 751,
+        "filename": "title-18.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "17-CASE-0002",
+      "slug": "title-18",
+      "tags": [
+        17
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "并列类别控制查找与比较；调整类别排列仍可保留类别含义，不产生新的因果或从属。",
+      "logicCounterexample": "局部有时间轴或长短对比，不能据此把整页全部条目强行变成时间顺序。",
+      "question": "维基主题文字云怎样将编目关系转成可辨认的视觉结构？",
+      "readPath": [
+        "edit、information、learn、understanding、library、articles等词占据主要位置。",
+        "所有词大体水平排列，用多种颜色和字号密集拼接，没有坐标轴或计数表。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "edit、information、learn、understanding、library、articles等词占据主要位置。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "所有词大体水平排列，用多种颜色和字号密集拼接，没有坐标轴或计数表。"
+        }
+      ],
+      "typography": "衬线外观的词以多级字号拼接，单词几乎都水平；字号不代表已取得的词频数值。"
+    },
+    {
+      "key": "title-21",
+      "title": "ISOTYPE饮用水指示符号",
+      "tag": 18,
+      "logic": "地理型",
+      "observations": [
+        "黑色水龙头向倾斜玻璃杯出水，杯内以重复波纹表示水，外围有矩形边界。",
+        "底部橙红箭头指向右，物体符号与方向指令分层。",
+        "波纹是材质语义纹样，不能数波纹推断水量；矩形并非统计容器。"
+      ],
+      "data": [
+        {
+          "symbol": "水龙头",
+          "meaning": "供水对象"
+        },
+        {
+          "symbol": "杯",
+          "meaning": "饮用情境"
+        },
+        {
+          "symbol": "右箭头",
+          "meaning": "空间方向"
+        }
+      ],
+      "lesson": "删去写实细节仍应保留对象特征与方向；这是语义转译，不是重复单位统计。",
+      "iso": "非统计图符：对象抽象→龙头与杯的组合→方向箭头→地点指示。无定量图例，不设一图符代表多少升。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:For_drinking_%E2%80%93_Isotype_picture_language.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/For_drinking_%E2%80%93_Isotype_picture_language.jpg",
+      "author": "Otto Neurath",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:For drinking – Isotype picture language.jpg",
+      "originalDimensions": {
+        "width": 607,
+        "height": 851
+      },
+      "year": "1936",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "7f5c9b0882c98a5af01d38f1ef4a1e2a22f0ef7f3be7022d06c43549cd9cf53f",
+        "width": 607,
+        "height": 851,
+        "filename": "title-21.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "18-CASE-0002",
+      "slug": "title-21",
+      "tags": [
+        18
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "位置、方向或空间映射决定关系；任意搬动对象会改变空间解释。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "ISOTYPE饮用水指示符号怎样将地理关系转成可辨认的视觉结构？",
+      "readPath": [
+        "黑色水龙头向倾斜玻璃杯出水，杯内以重复波纹表示水，外围有矩形边界。",
+        "底部橙红箭头指向右，物体符号与方向指令分层。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "黑色水龙头向倾斜玻璃杯出水，杯内以重复波纹表示水，外围有矩形边界。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "底部橙红箭头指向右，物体符号与方向指令分层。"
+        }
+      ],
+      "typography": "符号内没有完整正文，以物体剪影与箭头传意；不为本案补造T1—T7字体参数。",
+      "geo": true,
+      "stats": "饮水指示是对象语义与空间方向的组合；波纹不承担升数，箭头不承担流速，不存在统计计数单位。"
+    },
+    {
+      "key": "extra-0",
+      "title": "迈布里奇运动中的马连续摄影",
+      "tag": 8,
+      "logic": "编年型",
+      "observations": [
+        "十二格照片排成三行四列，每格保留马、骑手、背景网格与小序号。",
+        "姿态在各格变化，粗黑边界固定每格范围；静态序列表达相邻时刻。",
+        "本次没有相机触发日志和标定原件，不根据截图网格重新推算速度。"
+      ],
+      "data": [
+        {
+          "frame": 1,
+          "position": "第一行第一格"
+        },
+        {
+          "frame": 4,
+          "position": "第一行第四格"
+        },
+        {
+          "frame": 8,
+          "position": "第二行第四格"
+        },
+        {
+          "frame": 12,
+          "position": "第三行第四格"
+        }
+      ],
+      "lesson": "固定视角的照片序列让变化可比较；版面顺序不等于已经验证等时间隔。",
+      "stats": "只转录格位与序号，不把照片序列当作完整运动学采样记录。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/The_Horse_in_Motion.jpg",
+      "author": "Eadweard Muybridge",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:The Horse in Motion.jpg",
+      "originalDimensions": {
+        "width": 1536,
+        "height": 952
+      },
+      "year": "1878-06-19",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "3a6a01a7807abdf86e42eccf1f9df6b1c3e8574022bedd70f90197a069dc021e",
+        "width": 1536,
+        "height": 952,
+        "filename": "extra-0.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "08-CASE-0002",
+      "slug": "extra-0",
+      "tags": [
+        8
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "迈布里奇运动中的马连续摄影怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "十二格照片排成三行四列，每格保留马、骑手、背景网格与小序号。",
+        "姿态在各格变化，粗黑边界固定每格范围；静态序列表达相邻时刻。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "十二格照片排成三行四列，每格保留马、骑手、背景网格与小序号。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "姿态在各格变化，粗黑边界固定每格范围；静态序列表达相邻时刻。"
+        }
+      ],
+      "typography": "摄影格内有细小序号，底部标题、署名和说明为历史印刷字形；照片与文字角色分开。"
+    },
+    {
+      "key": "extra-1",
+      "title": "Andrew Hudson传统纸鹤折叠步骤图",
+      "tag": 4,
+      "logic": "编年型",
+      "observations": [
+        "白底图分三行，编号1至17，细实线画边界，虚线画折痕，曲箭头指折叠或翻面。",
+        "第4与第9附近有翻面提示，最后几格由细长纸形逐步展开为纸鹤轮廓。",
+        "图面明确署名Diagram by Andrew Hudson；资源上传者不是自动等同的绘图作者。"
+      ],
+      "data": [
+        {
+          "step": 1,
+          "action": "方纸对角折叠"
+        },
+        {
+          "step": 4,
+          "action": "翻面提示"
+        },
+        {
+          "step": 9,
+          "action": "再次翻面提示"
+        },
+        {
+          "step": 17,
+          "action": "纸鹤末态"
+        }
+      ],
+      "lesson": "步骤编号、操作箭头与状态图须分工明确；图解已发表不代表本稿亲手折叠测试通过。",
+      "author": "Andrew Hudson（图面署名）；Commons上传者Origamidesigner",
+      "stats": "17是步骤数而非熟练度或耗时；没有完成时间实验。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuru_wiki.svg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Tsuru_wiki.svg",
+      "rights": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceTitle": "File:Tsuru wiki.svg",
+      "originalDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "year": "2011-05-16",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "f07877dee52bcff4a613087af5ed5782805a03cdd9a35db6e229776094b9d321",
+        "width": 1920,
+        "height": 1440,
+        "filename": "extra-1.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "04-CASE-0001",
+      "slug": "extra-1",
+      "tags": [
+        4
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "Andrew Hudson传统纸鹤折叠步骤图怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "白底图分三行，编号1至17，细实线画边界，虚线画折痕，曲箭头指折叠或翻面。",
+        "第4与第9附近有翻面提示，最后几格由细长纸形逐步展开为纸鹤轮廓。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "白底图分三行，编号1至17，细实线画边界，虚线画折痕，曲箭头指折叠或翻面。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "第4与第9附近有翻面提示，最后几格由细长纸形逐步展开为纸鹤轮廓。"
+        }
+      ],
+      "typography": "标题有衬线，步骤编号在图下，小型署名与许可文字在顶部；编号1—17连续。"
+    },
+    {
+      "key": "knot",
+      "title": "Hitching Tie绳结三态操作图",
+      "tag": 4,
+      "logic": "编年型",
+      "observations": [
+        "长幅自上而下排列三个绳索状态，蓝色绳体配黑色轮廓，末态局部亮青色。",
+        "交叉处通过轮廓遮挡提示上下关系，绳头与环的位置变化承担操作说明。",
+        "没有编号、拉力值或安全认证，不能仅据图面推荐承重或救援使用。"
+      ],
+      "data": [
+        {
+          "state": 1,
+          "position": "上",
+          "feature": "绳端与松环"
+        },
+        {
+          "state": 2,
+          "position": "中",
+          "feature": "穿环状态"
+        },
+        {
+          "state": 3,
+          "position": "下",
+          "feature": "收紧末态"
+        }
+      ],
+      "lesson": "操作图最关键的是穿越与遮挡关系；配色统一不能弥补动作方向不够明确的问题。",
+      "stats": "三态为图面观察粒度，不补编作者未写的步骤名称与力学值。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hitching_Tie_knot.svg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Hitching_Tie_knot.svg",
+      "author": "No machine-readable author provided. LadyofHats assumed (based on copyright claims).",
+      "rights": "Public domain",
+      "licenseUrl": null,
+      "sourceTitle": "File:Hitching Tie knot.svg",
+      "originalDimensions": {
+        "width": 271,
+        "height": 612
+      },
+      "year": "8 April 2006 (original upload date)",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "3d352513b0593fa4bfb858c5dcbdd05ab19ca33e81b940842bffd1cad8adfe36",
+        "width": 1920,
+        "height": 4328,
+        "filename": "knot.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "04-CASE-0002",
+      "slug": "knot",
+      "tags": [
+        4
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "Hitching Tie绳结三态操作图怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "长幅自上而下排列三个绳索状态，蓝色绳体配黑色轮廓，末态局部亮青色。",
+        "交叉处通过轮廓遮挡提示上下关系，绳头与环的位置变化承担操作说明。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "长幅自上而下排列三个绳索状态，蓝色绳体配黑色轮廓，末态局部亮青色。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "交叉处通过轮廓遮挡提示上下关系，绳头与环的位置变化承担操作说明。"
+        }
+      ],
+      "typography": "大标题为粗无衬线外观，三态图中不见步骤编号；不把标题存在当作完整操作说明。"
+    },
+    {
+      "key": "traces",
+      "title": "Ben Fry物种起源版本修订痕迹",
+      "tag": 11,
+      "logic": "编年型",
+      "observations": [
+        "原站界面把文本缩成十四列细小文字块，上方有章节罗马数字，右上有暂停与速度控件。",
+        "底部图例分六版，年份1859、1860、1861、1866、1869、1872，各版以不同颜色表示。",
+        "已查看初始画面及原站说明，本稿没有逐字核对所有版本，不宣称完成全文差异复算。"
+      ],
+      "data": [
+        {
+          "edition": 1,
+          "year": 1859
+        },
+        {
+          "edition": 2,
+          "year": 1860
+        },
+        {
+          "edition": 3,
+          "year": 1861
+        },
+        {
+          "edition": 4,
+          "year": 1866
+        },
+        {
+          "edition": 5,
+          "year": 1869
+        },
+        {
+          "edition": 6,
+          "year": 1872
+        }
+      ],
+      "lesson": "文字内容、章节位置与版本颜色结合，可研究修改过程；可见界面不等于全文校勘完成。",
+      "author": "Ben Fry",
+      "year": "2009",
+      "sourceUrl": "https://www.benfry.com/traces/",
+      "imageUrl": null,
+      "rights": "作者保留版权；正式档案仅链接原站，不上传研究截图",
+      "stats": "文本位置与版本类别构成可视化，不是普通词云；本稿只转录六版年份，未取得逐字差异表。",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "作者页面或原图的浏览器截图",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "57242c1094731ee6f0ef7c028783bc208c8e472701d9d568a37f4cf07f044d18",
+        "width": 1440,
+        "height": 1100,
+        "filename": "text-traces.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "11-CASE-0001",
+      "slug": "traces",
+      "tags": [
+        11
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "Ben Fry物种起源版本修订痕迹怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "原站界面把文本缩成十四列细小文字块，上方有章节罗马数字，右上有暂停与速度控件。",
+        "底部图例分六版，年份1859、1860、1861、1866、1869、1872，各版以不同颜色表示。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "原站界面把文本缩成十四列细小文字块，上方有章节罗马数字，右上有暂停与速度控件。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "底部图例分六版，年份1859、1860、1861、1866、1869、1872，各版以不同颜色表示。"
+        }
+      ],
+      "typography": "网页标题为粗无衬线，图内章节罗马数字与版次图例较小，文字块本身编码文本位置。"
+    },
+    {
+      "key": "posavec",
+      "title": "Stefanie Posavec文学有机体",
+      "tag": 11,
+      "logic": "层级型",
+      "observations": [
+        "白底海报中，细线从中心向外分枝，末端多色扇瓣聚成花簇，右下有结构与词数图例。",
+        "作者说明以小说部分、章、段、句、词建立分层，并把句长等文本特征转成图形。",
+        "当前查看的是整幅缩放图，图例细字没有全部辨清；不猜填每种颜色对应的主题名与句子词数。"
+      ],
+      "data": [
+        {
+          "level": 1,
+          "unit": "部分"
+        },
+        {
+          "level": 2,
+          "unit": "章"
+        },
+        {
+          "level": 3,
+          "unit": "段"
+        },
+        {
+          "level": 4,
+          "unit": "句"
+        },
+        {
+          "level": 5,
+          "unit": "词"
+        }
+      ],
+      "lesson": "自然形态须由文本结构支持，花朵隐喻不能成为任意分枝的理由。",
+      "author": "Stefanie Posavec",
+      "year": "以作者项目页为准；未将展出年误作创作年",
+      "sourceUrl": "https://www.stefanieposavec.com/archive/writing-without-words",
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/51d3c4b3e4b0276725be466e/1392907528268-FOT48YUZCUHNWA1HGJ34/Prints.jpg",
+      "rights": "作者保留版权；仅链接作者展示图",
+      "stats": "图形依据文本层级和句长等变量；本稿未取得作者手工采集原表，CSV为作者方法层级的转录。",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "作者页面或原图的浏览器截图",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "a7397dd4dac26c9cea89c8d9baf3fe353f655568de74a7537c2008b02d8951d7",
+        "width": 1440,
+        "height": 1100,
+        "filename": "text-posavec-image.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "11-CASE-0002",
+      "slug": "posavec",
+      "tags": [
+        11
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "整体—部件或共同节点—分枝决定关系；删除连接或隶属会失去本案核心结构。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "Stefanie Posavec文学有机体怎样将层级关系转成可辨认的视觉结构？",
+      "readPath": [
+        "白底海报中，细线从中心向外分枝，末端多色扇瓣聚成花簇，右下有结构与词数图例。",
+        "作者说明以小说部分、章、段、句、词建立分层，并把句长等文本特征转成图形。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "白底海报中，细线从中心向外分枝，末端多色扇瓣聚成花簇，右下有结构与词数图例。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "作者说明以小说部分、章、段、句、词建立分层，并把句长等文本特征转成图形。"
+        }
+      ],
+      "typography": "海报主体为分枝图，右下小型大写标题和图例集中；缩放图未逐字核准全部图例。"
+    },
+    {
+      "key": "resume-mino",
+      "title": "Mino Parisi图形简历",
+      "tag": 13,
+      "logic": "编目型",
+      "observations": [
+        "上半页有软件颜色图例和四个环图，中部圆形词组表示设计主题，下半页用DNA状曲线连接教育与经历。",
+        "工具名称和软件色块有对应关系，经历轴标2006、2009、2010、2012、2013与today等节点。",
+        "环图没有比例定义或自评量表，不把扇区角度解释为客观技能水平；页面发布日期与图中2013节点存在版本口径差异。"
+      ],
+      "data": [
+        {
+          "section": "SKILLS",
+          "role": "技能及工具分组"
+        },
+        {
+          "section": "EDUCATION & EXPERIENCE",
+          "role": "经历时间线"
+        },
+        {
+          "section": "ADDITIONAL INFORMATION",
+          "role": "兴趣分类"
+        }
+      ],
+      "lesson": "视觉简历可以展示分类与经历，但自评图形须提供尺度；today需要绑定版本日期。",
+      "author": "Mino Parisi",
+      "year": "Behance页面登记2012-12-04；图面含2013，版本日期待核",
+      "sourceUrl": "https://www.behance.net/gallery/6181989/Infographic-Resume",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/5abb286181989.560e50402ce34.png",
+      "rights": "作者保留版权；仅外链公开作品，不收录联系地址与电话等转录数据",
+      "stats": "环形分区和时间轴并置，但环形份额未定义；不把视觉技能图当作可比较的客观绩效。",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "作者页面或原图的浏览器截图",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "15a0eda7c5ab70ad63bb76b1dc6193ae5ae82473e9bdbc5835b6ed4ed7260250",
+        "width": 1440,
+        "height": 1100,
+        "filename": "resume-mino-image.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 1,
+      "id": "13-CASE-0001",
+      "slug": "resume-mino",
+      "tags": [
+        13,
+        1
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "并列类别控制查找与比较；调整类别排列仍可保留类别含义，不产生新的因果或从属。",
+      "logicCounterexample": "局部有时间轴或长短对比，不能据此把整页全部条目强行变成时间顺序。",
+      "question": "Mino Parisi图形简历怎样将编目关系转成可辨认的视觉结构？",
+      "readPath": [
+        "上半页有软件颜色图例和四个环图，中部圆形词组表示设计主题，下半页用DNA状曲线连接教育与经历。",
+        "工具名称和软件色块有对应关系，经历轴标2006、2009、2010、2012、2013与today等节点。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "上半页有软件颜色图例和四个环图，中部圆形词组表示设计主题，下半页用DNA状曲线连接教育与经历。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "工具名称和软件色块有对应关系，经历轴标2006、2009、2010、2012、2013与today等节点。"
+        }
+      ],
+      "typography": "姓名标题较大，分区英文大写且加横线，正文为轻无衬线外观；未核精确字族。"
+    },
+    {
+      "key": "resume-creosoul",
+      "title": "Martin Suster山峰与环图简历",
+      "tag": 13,
+      "logic": "编目型",
+      "observations": [
+        "左上教育区把2004至2012年轴与山峰形隐喻结合，右上经历区有两组径向环带与引线。",
+        "下部软件、语言、理论与设计技能以水平长条呈现，右下兴趣用小图标和短语。",
+        "条图以自述等级词而非可复核测试单位为标尺，山峰高度不能直接当作学历质量。"
+      ],
+      "data": [
+        {
+          "section": "EDUCATION",
+          "role": "教育时间线"
+        },
+        {
+          "section": "EXPERIENCE",
+          "role": "经历环带"
+        },
+        {
+          "section": "SOFTWARE SKILLS",
+          "role": "自述技能条"
+        },
+        {
+          "section": "THINGS I LOVE",
+          "role": "兴趣图标"
+        }
+      ],
+      "lesson": "隐喻要受数据尺度约束；技能长短可传达自述，却不能冒充统一测评结果。",
+      "author": "Martin Suster；发布账号Studio Creosoul",
+      "year": "2012-02-06（项目页）",
+      "sourceUrl": "https://www.behance.net/gallery/3074793/Infographic-Resume",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/fe1c8d23442059.5604808255656.jpg",
+      "rights": "作者保留版权；仅外链公开作品，不转录个人联系方式",
+      "stats": "两组环带和多条自述技能条缺少共同实测单位；不从长度反推出技能百分数。",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "作者页面或原图的浏览器截图",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "c6f927fe974a1992025ff21635e9e6f07cd88f22ea583829cebe8d244d722420",
+        "width": 1440,
+        "height": 1100,
+        "filename": "resume-creosoul-image.png",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 2,
+      "id": "13-CASE-0002",
+      "slug": "resume-creosoul",
+      "tags": [
+        13
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "并列类别控制查找与比较；调整类别排列仍可保留类别含义，不产生新的因果或从属。",
+      "logicCounterexample": "局部有时间轴或长短对比，不能据此把整页全部条目强行变成时间顺序。",
+      "question": "Martin Suster山峰与环图简历怎样将编目关系转成可辨认的视觉结构？",
+      "readPath": [
+        "左上教育区把2004至2012年轴与山峰形隐喻结合，右上经历区有两组径向环带与引线。",
+        "下部软件、语言、理论与设计技能以水平长条呈现，右下兴趣用小图标和短语。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "左上教育区把2004至2012年轴与山峰形隐喻结合，右上经历区有两组径向环带与引线。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "下部软件、语言、理论与设计技能以水平长条呈现，右下兴趣用小图标和短语。"
+        }
+      ],
+      "typography": "姓名与分区标题狭长、无衬线，深色标题条与细小标签并置；未核字体名。"
+    },
+    {
+      "key": "iso-marriage",
+      "title": "德国年度结婚人数重复图符",
+      "tag": 18,
+      "logic": "编年型",
+      "observations": [
+        "四行时期为1911—14、1915—18、1919—22、1923—26，分别出现5、3、8、5个同大小组合图符。",
+        "底部图例写一图符代表每年100000，标题限定德国一年内结婚的男性人数。",
+        "时期是多年组，图形表达组内年度量；不能乘四就声称得到了精确四年合计。"
+      ],
+      "data": [
+        {
+          "symbols": 5,
+          "unit_per_symbol": 100000,
+          "period_label": "1911-14",
+          "start_year": 1911,
+          "end_year": 1914
+        },
+        {
+          "symbols": 3,
+          "unit_per_symbol": 100000,
+          "period_label": "1915-18",
+          "start_year": 1915,
+          "end_year": 1918
+        },
+        {
+          "symbols": 8,
+          "unit_per_symbol": 100000,
+          "period_label": "1919-22",
+          "start_year": 1919,
+          "end_year": 1922
+        },
+        {
+          "symbols": 5,
+          "unit_per_symbol": 100000,
+          "period_label": "1923-26",
+          "start_year": 1923,
+          "end_year": 1926
+        }
+      ],
+      "lesson": "同一计数单位以同样大小重复，图面复算还要保留年均、约数与原始历史表之间的区别。",
+      "author": "Otto Neurath / ISOTYPE团队；原书International Picture Language",
+      "year": "1936",
+      "sourceUrl": "https://isotyperevisited.org/2012/08/introduction.php",
+      "imageUrl": "https://isotyperevisited.org/Section%201%20Introduction%20Good%20Marriage.jpg",
+      "rights": "Reading大学ISOTYPE研究项目展示；仅外链，未假定取得再分发授权",
+      "iso": "统计图符：对象定义为年度结婚男性；1组合图符=100000人/年；固定大小、按行重复、统一基线。复算得图示近似500000、300000、800000、500000人/年，不作为未取得的原始登记数据。",
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "bbf650bdb61b1a948a587145ae88b0253c36cceb02ca563e2aabb15ac8c9f682",
+        "width": 475,
+        "height": 504,
+        "filename": "iso-marriage.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 3,
+      "id": "18-CASE-0003",
+      "slug": "iso-marriage",
+      "tags": [
+        18
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "顺序或时间关系控制读取；打乱各阶段、时期或版本会破坏本案核心说明。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "德国年度结婚人数重复图符怎样将编年关系转成可辨认的视觉结构？",
+      "readPath": [
+        "四行时期为1911—14、1915—18、1919—22、1923—26，分别出现5、3、8、5个同大小组合图符。",
+        "底部图例写一图符代表每年100000，标题限定德国一年内结婚的男性人数。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "四行时期为1911—14、1915—18、1919—22、1923—26，分别出现5、3、8、5个同大小组合图符。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "底部图例写一图符代表每年100000，标题限定德国一年内结婚的男性人数。"
+        }
+      ],
+      "typography": "主标题、时期和单位为粗笔画无衬线外观，重复图符占主体，图例放底部。",
+      "stats": "固定大小图符按行重复，1枚代表100000人/年；四时期分别5、3、8、5枚。复算为图示约数，不当作L0婚姻登记明细。"
+    },
+    {
+      "key": "iso-projection",
+      "title": "墨卡托投影人体变形说明图",
+      "tag": 18,
+      "logic": "地理型",
+      "observations": [
+        "左侧小型正常人形与红色细网格并置，右侧大人形在上、下端显著横向拉宽。",
+        "红色水平线密集地指示投影变形，标题包含Mercator-Projektion，底部标Tafel XVIII。",
+        "人形放大变形是本案解释投影的对象，不是把人口数量用面积放大。"
+      ],
+      "data": [
+        {
+          "object": "左侧人形",
+          "role": "参照形"
+        },
+        {
+          "object": "右侧变形人形",
+          "role": "投影变形示意"
+        },
+        {
+          "object": "红线",
+          "role": "投影辅助网格"
+        }
+      ],
+      "lesson": "不能把统计图符禁止放大机械套用到投影变形教学；先确定图形是否承担定量单位。",
+      "author": "ISOTYPE团队；资源见Isotype Revisited馆藏说明",
+      "year": "1933（馆藏说明）",
+      "sourceUrl": "https://isotyperevisited.org/isotype-collection/index.html",
+      "imageUrl": "https://isotyperevisited.org/Bildstatistik_Merc_man_main.jpg",
+      "rights": "研究馆藏展示；仅外链，作者具体分工未核定",
+      "iso": "解释型转译：用可识别人形作为受变形对象→映射投影形变→正常形对照。这里允许有目的变形；重复单位统计规则不适用于被解释的几何形变。",
+      "geo": true,
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "e9db49c05230dc1c11e44350a2185009446f7855632f1497feacfe9687a9205d",
+        "width": 475,
+        "height": 324,
+        "filename": "iso-projection.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 4,
+      "id": "18-CASE-0004",
+      "slug": "iso-projection",
+      "tags": [
+        18
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "位置、方向或空间映射决定关系；任意搬动对象会改变空间解释。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "墨卡托投影人体变形说明图怎样将地理关系转成可辨认的视觉结构？",
+      "readPath": [
+        "左侧小型正常人形与红色细网格并置，右侧大人形在上、下端显著横向拉宽。",
+        "红色水平线密集地指示投影变形，标题包含Mercator-Projektion，底部标Tafel XVIII。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "左侧小型正常人形与红色细网格并置，右侧大人形在上、下端显著横向拉宽。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "红色水平线密集地指示投影变形，标题包含Mercator-Projektion，底部标Tafel XVIII。"
+        }
+      ],
+      "typography": "左上短标题和底部图版号为紧凑历史排字，主图不用大量正文解释，字体未核。",
+      "stats": "正常人形与投影后变形人形作对照，变形本身是被解释的几何现象；大小不是人口数量，未给统计重复单位。"
+    },
+    {
+      "key": "iso-world",
+      "title": "向西欧与中欧输入商品的世界图",
+      "tag": 18,
+      "logic": "地理型",
+      "observations": [
+        "椭圆世界底图中有经纬网，各地区填色，并把商品图符分布在相应区域。",
+        "南美、非洲、南亚等地出现不同剪影；底部另有色块与图符说明区域及经济类别。",
+        "已查看475像素宽的馆藏展示图，图例小字未能全部可靠辨识，不能给每个商品符号猜定吨数。"
+      ],
+      "data": [
+        {
+          "object": "世界底图",
+          "role": "空间定位"
+        },
+        {
+          "object": "区域填色",
+          "role": "类别区分"
+        },
+        {
+          "object": "商品图符",
+          "role": "商品分布语义"
+        }
+      ],
+      "lesson": "地理位置和商品类别可以先分析，定量单位与完整图例未读清时暂停数量复原。",
+      "author": "维也纳社会经济博物馆 / ISOTYPE团队",
+      "year": "1930（Gesellschaft und Wirtschaft图版）",
+      "sourceUrl": "https://isotyperevisited.org/isotype-collection/index.html",
+      "imageUrl": "https://www.isotyperevisited.org/GuW-32_main.jpg",
+      "rights": "研究馆藏展示；仅外链，未把公开展示等同于开放授权",
+      "iso": "空间转译：经济资料→区域与商品词汇→地图定位→颜色及图符组合。当前展示图不足以读出全部图例，单位、全表与符号总数均不补猜。",
+      "geo": true,
+      "viewedAt": "2026-12-03",
+      "viewEvidence": {
+        "kind": "已查看的来源图像缩略副本",
+        "scope": "已查看整幅；可辨内容见逐案观察，细字未辨之处单独保留未知",
+        "sha256": "d98b4969ba7ad6b603606e34b93478ff431f725cf87384c22b887f211fbec04f",
+        "width": 475,
+        "height": 314,
+        "filename": "iso-world.jpg",
+        "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
+      },
+      "number": 5,
+      "id": "18-CASE-0005",
+      "slug": "iso-world",
+      "tags": [
+        18
+      ],
+      "datasetLevel": "L1",
+      "dataCompleteness": "局部转录；不代表作者全部基础数据",
+      "logicReason": "位置、方向或空间映射决定关系；任意搬动对象会改变空间解释。",
+      "logicCounterexample": "局部可含并列标签；删去这些标签虽影响辨识，却不使主导关系自动改为编目。",
+      "question": "向西欧与中欧输入商品的世界图怎样将地理关系转成可辨认的视觉结构？",
+      "readPath": [
+        "椭圆世界底图中有经纬网，各地区填色，并把商品图符分布在相应区域。",
+        "南美、非洲、南亚等地出现不同剪影；底部另有色块与图符说明区域及经济类别。"
+      ],
+      "encoding": [
+        {
+          "channel": "位置、连通与分区",
+          "evidence": "椭圆世界底图中有经纬网，各地区填色，并把商品图符分布在相应区域。"
+        },
+        {
+          "channel": "图符、颜色、线与文字",
+          "evidence": "南美、非洲、南亚等地出现不同剪影；底部另有色块与图符说明区域及经济类别。"
+        }
+      ],
+      "typography": "标题位于左上，地区名间距较大，底部图例文字很小；本次没有读清全部小字。",
+      "stats": "商品图符与区域底色叠在地图上；展示图图例小字未全部读清，只分析分布语义和空间配置，不猜吨数、单符号单位或全量合计。"
+    }
+  ]
+}

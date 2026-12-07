@@ -17,3 +17,9 @@ jobs:
       - name: Test document checker failure cases
         shell: pwsh
         run: node --test tools/test-check-documents.mjs
+      - name: Check real cases, CSV consistency and topic coverage
+        shell: pwsh
+        run: node tools/check-cases.mjs
+      - name: Test case evidence and quota failures
+        shell: pwsh
+        run: node --test tools/test-check-cases.mjs

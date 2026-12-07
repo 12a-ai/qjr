@@ -34,3 +34,8 @@
 ## 文献与执行边界
 
 重复固定单位的依据定位到 [I05 的 Principal rule](https://isotyperevisited.org/2012/08/introduction.php)；转译者的内容分析工作定位到 [I03 馆藏正文](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/)。读取范围与解释区分见 [文献笔记](../01-历史与文献/README.md#本轮文献笔记)。本页矩阵、计算记录格式和复核问题是本稿的设计操作规范，尚无指定案例检验。
+
+
+## 2026-12-03案例回写
+
+[五例研究索引](../03-案例研究/README.md)已补。固定单位重复适用于统计表达，不机械套用到解释投影形变；语义图符不强造计数单位。历史作品不是现代ISO标准，实际读图试验仍待实施。

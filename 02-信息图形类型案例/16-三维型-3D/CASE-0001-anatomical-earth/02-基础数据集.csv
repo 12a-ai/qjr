@@ -1,0 +1,4 @@
+record_id,layer_id,label,state
+"16-CASE-0001-R001","L1","Crust","未标状态"
+"16-CASE-0001-R002","L2","Outer core","liquid"
+"16-CASE-0001-R003","L3","Inner core","solid"

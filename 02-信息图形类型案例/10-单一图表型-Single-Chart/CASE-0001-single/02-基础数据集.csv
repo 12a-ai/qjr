@@ -1,0 +1,5 @@
+record_id,series_id,label,role
+"10-CASE-0001-R001","S1","Exports","出口曲线"
+"10-CASE-0001-R002","S2","Imports","进口曲线"
+"10-CASE-0001-R003","A1","BALANCE AGAINST","线间区域注释"
+"10-CASE-0001-R004","A2","BALANCE in FAVOUR","线间区域注释"
