@@ -19,12 +19,12 @@ for(const c of catalog.cases){
  await put(base+'/02-基础数据集.csv',csv(['record_id',...keys],rows));
  const overviewText=`# ${c.id}｜${c.title}
 
-${c.imageUrl?`![${c.title}（原站外链）](${c.imageUrl})`:`动态作品请打开[作者原站](${c.sourceUrl})查看；本仓库不复制研究截图。`}
+${c.imageFile?`![${c.title}（用户提供原图，原样归档）](./${c.imageFile})`:c.imageUrl?`![${c.title}（原站外链）](${c.imageUrl})`:`动态作品请打开[作者原站](${c.sourceUrl})查看；本仓库不复制研究截图。`}
 
 ## 来源与观看记录
 
 ${table(['字段','登记'],[
- ['作者／制作',c.author],['作品或来源登记日期',c.year],['来源页',`[原始来源与版本说明](${c.sourceUrl})`],['资源文件',c.sourceTitle??'作者／馆藏项目展示'],['授权与保存',c.rights+'；本次仅外链，不把第三方图像纳入仓库授权'],['许可链接',c.licenseUrl?`[来源登记许可](${c.licenseUrl})`:'未另核定；遵守来源页说明'],['查看日期',c.viewedAt],['实际查看副本',`${c.viewEvidence.kind}；${c.viewEvidence.width} × ${c.viewEvidence.height}px；${c.viewEvidence.filename}`],['查看副本SHA-256',c.viewEvidence.sha256],['哈希边界',c.viewEvidence.cache],['完整度',c.dataCompleteness]])}
+ ['作者／制作',c.author],['作品或来源登记日期',c.year],['来源页',`[${c.sourceLinkLabel??'原始来源与版本说明'}](${c.sourceUrl})`],['资源文件',c.sourceTitle??'作者／馆藏项目展示'],['授权与保存',c.rights+(c.imageFile?'；用户图像原样归档，版权仍归原权利人':'；本次仅外链，不把第三方图像纳入仓库授权')],['许可链接',c.licenseUrl?`[来源登记许可](${c.licenseUrl})`:'未另核定；遵守来源页说明'],['查看日期',c.viewedAt],['实际查看副本',`${c.viewEvidence.kind}；${c.viewEvidence.width} × ${c.viewEvidence.height}px；${c.viewEvidence.filename}`],['查看副本SHA-256',c.viewEvidence.sha256],['哈希边界',c.viewEvidence.cache],['完整度',c.dataCompleteness]])}
 
 ## 先看图的观察
 
@@ -198,11 +198,15 @@ ${c.iso}
 可迁移规则：${c.lesson}
 
 [唯一原图档案](./00-案例概览与原图来源.md)｜[专题方法](${link(base+'/06-ISOTYPE转译分析.md','03-ISOTYPE信息图/00-ISOTYPE概念与方法.md')})`);
+ for(const [file,content] of Object.entries(c.analysisOverrides??{})){
+  if(!/^(?:0[0-9]-[^/\\]+\.md)$/.test(file))throw new Error('Unsafe case override: '+file);
+  await put(base+'/'+file,content);
+ }
 }
 const indexPath=caseRoot+'/案例索引.md';
 await put(indexPath,`# 真实作品与标签覆盖索引
 
-2026-12-03：**37件独立作品，39个标签引用**。01—17每项2例；18方法标签5例；03专题引用相同5例，不重复存图。跨标签引用为Mino简历（13→01）与新历史图（03→15），它们不增加独立作品计数。所有新增分析均先看图；来源元数据与实际查看副本指纹随档登记。局部转录不冒称完整原始数据。
+${catalog.reviewDate}：**${catalog.cases.length}件独立作品，${catalog.cases.reduce((n,c)=>n+c.tags.length,0)}个标签引用**。01—17每项至少2例；18方法标签${catalog.cases.filter(c=>c.tag===18).length}例；03专题引用相同作品，不重复存图。跨标签引用为Mino简历（13→01）与新历史图（03→15），它们不增加独立作品计数。所有新增分析均先看图；来源元数据与实际查看副本指纹随档登记。局部转录不冒称完整原始数据。
 
 ${table(['全局ID','作品','主逻辑','检索标签'],catalog.cases.map(c=>[c.id,`[${c.title}](${link(indexPath,overview(c))})`,c.logic,c.tags.map(t=>String(t).padStart(2,'0')).join('、')]))}
 

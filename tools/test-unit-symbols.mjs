@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {symbolBounds,aggregateSymbols} from './unit-symbols.mjs';
+import {validateCatalog,parseCsv} from './check-cases.mjs';
+const catalog=JSON.parse(await readFile(new URL('./case-catalog.json',import.meta.url),'utf8'));
+test('10 percent symbols with unknown remainder produce an open interval',()=>assert.deepEqual(symbolBounds(5,1,10),{lower:50,upper:60,exclusive:true,value:null}));
+test('a complete 5 million unit is a population count, not 5 people or 5 percent',()=>assert.deepEqual(symbolBounds(9,0,5000000),{lower:45000000,upper:45000000,exclusive:false,value:45000000}));
+test('three US display groups are summed once into one country total',()=>{const c=catalog.cases.find(c=>c.key==='population-and-live-stock');const a=aggregateSymbols(c.data.filter(r=>r.country_id==='US'&&r.metric==='population'));assert.equal(a.value,135000000);assert.equal(a.complete,27);});
+test('three partial cattle symbols do not become a guessed exact value',()=>{const c=catalog.cases.find(c=>c.key==='population-and-live-stock');const a=aggregateSymbols(c.data.filter(r=>r.country_id==='US'&&r.metric==='cattle'));assert.equal(a.lower,60000000);assert.equal(a.upper,75000000);assert.equal(a.value,null);});
+test('unknown counts, duplicate groups and mixed units are rejected',()=>{assert.throws(()=>symbolBounds(null,1,10));assert.throws(()=>symbolBounds(1,0,-5));const r={group_id:'US-1',complete_symbols:9,partial_symbols:0,unit_value:5000000};assert.throws(()=>aggregateSymbols([r,r]));assert.throws(()=>aggregateSymbols([r,{...r,group_id:'US-2',unit_value:10}]));});
+test('the same uploaded image cannot count as two canonical artworks',async()=>{const c=structuredClone(catalog),g=JSON.parse(await readFile(new URL('./gestalt-catalog.json',import.meta.url),'utf8'));const a=c.cases.filter(x=>x.imageFile);a[1].viewEvidence.sha256=a[0].viewEvidence.sha256;assert.ok(validateCatalog(c,g).some(s=>s.includes('Duplicate canonical artwork')));});
+test('archived derived rows retain unknown partial values and historical period',async()=>{const base=new URL('../02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/CASE-0007-population-and-live-stock/',import.meta.url);const csv=parseCsv(await readFile(new URL('10-图示复算.csv',base),'utf8')),heads=csv.shift(),rows=csv.map(r=>Object.fromEntries(heads.map((k,i)=>[k,r[i]])));assert.equal(rows.length,8);assert.equal(rows.find(r=>r.country_id==='US'&&r.metric==='sheep').exact_diagram_value,'');assert.equal(rows.find(r=>r.country_id==='US'&&r.metric==='pigs').exact_diagram_value,'45000000');const c=catalog.cases.find(c=>c.key==='population-and-live-stock');assert.ok(c.data.every(r=>r.start_year===1935&&r.end_year===1939));});

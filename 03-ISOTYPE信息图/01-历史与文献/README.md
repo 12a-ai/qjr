@@ -41,3 +41,13 @@ Marie Neurath 的工作包括分析材料并转为可供绘制的图像组织，
 ## 2026-12-03案例回写
 
 [五例研究索引](../03-案例研究/README.md)已补。固定单位重复适用于统计表达，不机械套用到解释投影形变；语义图符不强造计数单位。历史作品不是现代ISO标准，实际读图试验仍待实施。
+
+
+## 2026-12-07新图来源与读取边界
+
+用户附件为本次图面证据，原样保存于02；出版物扫描母版和L0源表未取得。
+
+- [维也纳大学研究项目摘要](https://isotype.univie.ac.at/en/abstract/)说明Modley的美国发展路径；Sandner（2021）Rudolf Modley and the Americanization of Isotype的检索摘要／书目提供背景。本轮未声称读完全文或确认Our Jobs Change截图版次。图面Pictograph Corporation署名优先保留。
+- [九州大学研究说明图1](https://www.kyushu-u.ac.jp/en/research/information/design/2017/design20/)登记Population and Live Stock、Gerd Arntz、1943及Only an Ocean Between出处；该说明不等同本附件裁切链已完全追溯。截图1935—1939是统计平均期，不能改写为出版年。
+
+两案例的历史归属与方法比较见[七例索引](../03-案例研究/README.md)。

@@ -1,13 +1,15 @@
 import {readFile,readdir,stat} from 'node:fs/promises';
 import {resolve,dirname} from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
+import {createHash} from 'node:crypto';
 
 export function validateCatalog(catalog,gestalt){
  const errors=[],seenIds=new Set(),seenWorks=new Set(),cases=catalog.cases??[],entries=gestalt.entries??[];
  for(const c of cases){
   const name=c.id??'unknown';
   if(seenIds.has(c.id))errors.push('Duplicate case ID: '+name);seenIds.add(c.id);
-  const work=c.imageUrl??c.sourceUrl;if(seenWorks.has(work))errors.push('Duplicate canonical artwork: '+name);seenWorks.add(work);
+  const work=c.imageFile?'sha256:'+c.viewEvidence?.sha256:c.imageUrl??c.sourceUrl;if(seenWorks.has(work))errors.push('Duplicate canonical artwork: '+name);seenWorks.add(work);
+  if(c.imageFile&&!/^[^/\\]+\.(png|jpg|jpeg|gif|webp)$/i.test(c.imageFile))errors.push(name+': unsafe image filename');
   for(const field of ['title','sourceUrl','author','rights','logic','logicReason','stats','lesson','typography'])if(typeof c[field]!=='string'||!c[field].trim())errors.push(`${name}: missing ${field}`);
   if(!['编年型','层级型','编目型','字母表型','地理型'].includes(c.logic))errors.push(name+': invalid primary logic');
   if(c.datasetLevel!=='L1')errors.push(name+': image transcription must be L1');
@@ -55,6 +57,10 @@ export async function checkRepository(root){
    catch{errors.push(c.id+': missing '+file);}
   }
   if((await readdir(base,{withFileTypes:true})).some(d=>d.isDirectory()))errors.push(c.id+': CASE files must be flat');
+  if(c.imageFile){
+   try{const bytes=await readFile(resolve(base,c.imageFile));if(createHash('sha256').update(bytes).digest('hex')!==c.viewEvidence.sha256)errors.push(c.id+': archived image hash differs from viewed attachment');}
+   catch{errors.push(c.id+': missing archived user image');}
+  }
   const csv=parseCsv(await readFile(resolve(base,'02-基础数据集.csv'),'utf8')),header=csv.shift(),keys=[...new Set(c.data.flatMap(Object.keys))];
   if(JSON.stringify(header)!==JSON.stringify(['record_id',...keys])||csv.length!==c.data.length)errors.push(c.id+': CSV schema/row count differs from catalog');
   else for(let i=0;i<csv.length;i++){

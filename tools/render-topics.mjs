@@ -44,10 +44,11 @@ await put(p,text+'\n[概念总览](../00-概念与规则总览.md)｜[机器登�
 for(let n=1;n<=13;n++){
  const es=gs.filter(e=>e.rule===n),f='04-Gestalt视觉组织原则/01-规则定义/'+es[0].ruleFile;
  const old=await readFile(f,'utf8'),marker='\n## 2026-12-03真实案例回写';
- await put(f,old.split(marker)[0]+marker+'\n\n'+es.map(e=>`- [${e.id} ${e.title}](../02-案例分析/${e.id}-${e.key}.md)：${e.limit}`).join('\n')+'\n\n这些是图面观察和有条件解释；对照方案尚未实施，不将个案结构写成普遍因果结论。');
+ const at=old.indexOf(marker),rest=at<0?'':old.slice(at+marker.length),next=rest.search(/\n## /),suffix=next<0?'':rest.slice(next);
+ await put(f,(at<0?old:old.slice(0,at))+marker+'\n\n'+es.map(e=>`- [${e.id} ${e.title}](../02-案例分析/${e.id}-${e.key}.md)：${e.limit}`).join('\n')+'\n\n这些是图面观察和有条件解释；对照方案尚未实施，不将个案结构写成普遍因果结论。'+suffix);
 }
 const iso=cs.filter(c=>c.tag===18),isoIndex='03-ISOTYPE信息图/03-案例研究/README.md';
-await put(isoIndex,'# ISOTYPE真实案例研究｜5例\n\n五件作品均已查看原图，图像和基础数据只在02唯一CASE登记；本专题研究转译，不复制存图。\n\n| ID | 作品与转译入口 | 研究重点 |\n|---|---|---|\n'+iso.map((c,i)=>`| ISO-${String(i+1).padStart(2,'0')} | [${c.title}](./ISO-${String(i+1).padStart(2,'0')}-${c.key}.md) | ${c.iso} |`).join('\n')+'\n\n其中婚姻图为固定单位统计；道路和饮水图研究非统计语义；人体投影图讨论规则边界；世界贸易图保留未读清的图例缺口。不得把五例都称为已完整恢复原始数表。');
+await put(isoIndex,`# ISOTYPE真实案例研究｜${iso.length}例\n\n${iso.length}件作品均已查看原图，图像和基础数据只在02唯一CASE登记；本专题研究转译，不复制存图。用户新提供的《Our Jobs Change》和《Population and Live Stock》分别为ISO-06与ISO-07。\n\n| ID | 作品与转译入口 | 研究重点 |\n|---|---|---|\n`+iso.map((c,i)=>`| ISO-${String(i+1).padStart(2,'0')} | [${c.title}](./ISO-${String(i+1).padStart(2,'0')}-${c.key}.md) | ${c.iso} |`).join('\n')+'\n\n婚姻图、就业结构图及人口牲畜图使用明确单位；就业结构为百分比，人口牲畜为绝对数量。道路和饮水图研究非统计语义；人体投影图讨论规则边界；世界贸易图保留未读清的图例缺口。残缺图符无明确分数时仅给区间，不将任何图示复算冒称L0历史原始表。');
 for(const [i,c] of iso.entries()){
  const p=`03-ISOTYPE信息图/03-案例研究/ISO-${String(i+1).padStart(2,'0')}-${c.key}.md`;
  await put(p,`# ISO-${String(i+1).padStart(2,'0')}｜${c.title}
@@ -68,4 +69,4 @@ ${c.lesson}
 
 统计表达先查单位与近似；非统计表达先查对象词汇与配置；特定历史作品的图符形状不能自动提升为现行ISO标准。实际理解测试尚未实施。[返回索引](./README.md)`);
 }
-console.log('Rendered 26 Gestalt analyses and 5 ISOTYPE method studies.');
+console.log(`Rendered ${gs.length} Gestalt analyses and ${iso.length} ISOTYPE method studies.`);
