@@ -5332,6 +5332,735 @@
         "05-视觉叙事分析.md": "# 01-CASE-0004｜视觉叙事分析\n\n## 入口、主体与细节\n\n1. 由狗和片名进入，用两张编号文字卡理解叙事主题。\n2. 沿场景路线、季节卡和人物图例查询细节；购物车与集合图再补充库存及关系隐喻。\n\n三层阅读：彩犬与片名先给氛围；大地图、两张编号卡及季节表提供中层；场景属性和人物图例用于近读。时间推进与游走式查询并存，购物车及情绪色块带有隐喻表达；这些主观层不应伪装为实测时长和频数。\n\n## 文字与图形怎样分工\n\n图形让对象关系可见；文字负责定义单位、样本、编码规则与出处。作者自述把项目描述为对电影剧本的转译，并包含难以量化的主观氛围；这支持“叙事数据设计”的定位，不能证明完整原始统计表已公开。图面主创栏仅在Dirección下写Laura Citarella；影片资料另列Laura Citarella与Verónica Llinás共同导演，分别保留，不悄改图面转录。\n\n## 可执行的修订建议\n\n将不同模块的图例、口径和来源贴近对应图表；为不易追踪的条目提供稳定ID及查表入口。对模糊刻度或缺失源表给出明确状态。读者可先回答对象与关系，再尝试数量问题，不能设计无证据的标准数值答案。\n\n本次未开展四问理解、5分钟或2周记忆测试，未报告正确率。正式轮盘评分见[待实测表](./08-信息轮盘测定.md)。\n",
         "07-Gestalt视觉组织分析.md": "# 01-CASE-0004｜Gestalt图面观察\n\n| 原则 | 图面证据 | 解释与限制 |\n|---|---|---|\n| G04元素连接 | 细线把场景属性卡连到主图位置 | 连线建立显式对应，但不自动表示因果、方向或强度 |\n| G03共同区域 | 人物表、季节表和两张文字卡有边框 | 区域使读者区分信息类型；多个色彩词表仍需明确作用域 |\n| G06良好连续 | 场景路线在密集区域延展 | 追踪可保持路径身份，重叠也会造成歧义；未测阅读准确率 |\n\n以上为针对附件的组织分析；未做受众实验，不增加04专题的26份分析计数。元素连接与一致连接分开：有细引线只足以支持对应关系；不能自动断言封闭、融合或所有同色对象属于同一统计量。\n\n[原图](./00-案例概览与原图来源.md)｜[十三研究条目](../../../04-Gestalt视觉组织原则/README.md)\n"
       }
+    },
+    {
+      "tag": 11,
+      "number": 3,
+      "key": "scientific-diagrams-alphabet",
+      "title": "The Beauty of Scientific Diagrams｜科学人物首字母图解",
+      "author": "Khyati Trehan（作者原站及IDA记录）",
+      "year": "作者原站标November 2013；本附件为600×848总览副本，具体导出日未知",
+      "sourceUrl": "https://khyatitrehan.com/The-Beauty-of-Scientific-Diagrams",
+      "sourceLinkLabel": "作者原站：项目说明、日期与P／Q／X缺席原因",
+      "tags": [
+        11
+      ],
+      "observations": [
+        "白底上按五行排出A—O、R—W、Y—Z共23个主字母，行内从左向右、逐行向下；P、Q、X没有出现。最后一行只有W、Y、Z。",
+        "每项由大写字形、橙色科学装置线描、下方“字母 FOR 人物名”短标签及旁侧字体名称组成。A旁标ITC Caslon，B标Info；大字母同时承担入口和形态容器。",
+        "字形高度和器件细节没有数量图例；图中未展示拼音键、年代轴或完整人名索引。作者原站明确说明P、Q、X未找到适合且不破坏图解意义的组合，不能替作者补造三项。"
+      ],
+      "question": "如何将人物名首字母、科学图解和字体字形组合成可按字母浏览的视觉词典？",
+      "logicReason": "按拉丁大写字母递增的条目序列提供稳定入口，“字母 FOR 人物名”建立键与条目对应。若打乱字母，读者将失去可预期位置；科学主题归类是辅助关系。",
+      "logicCounterexample": "这是选编式字母图解，不是科学家全集或中文拼音表。O项用O. Lawrence，键不保证是姓氏首字母；不能未经说明把所有键重算为surname[0]。",
+      "stats": "非定量索引／说明图。可对已出现的字母做覆盖核对：23个唯一字母，26个拉丁大写字母中缺P、Q、X；字母大小、点密度和机械部件数量不编码人物贡献或统计频次。",
+      "lesson": "把实际使用的字母键与人物显示名分别保存；有意留缺的键公开说明，图解的可识别性、科学解释有效性与检索效率分别核验。",
+      "typography": "图面直接标出ITC Caslon、Info、Archer等字体名称，本次转录的是印刷标签，并未识别或取得对应字体文件。大字形与小号人物／字体说明形成层级；600像素副本的小字拼写需保留规范名与来源的边界。",
+      "readPath": [
+        "先按A—Z的约定顺序定位已出现的字母，再读人物短名与相关科学图解。",
+        "近看旁侧字体标签，比较字形骨架怎样容纳装置；找不到P、Q、X时转查缺席说明。"
+      ],
+      "encoding": [
+        {
+          "channel": "顺序与位置",
+          "evidence": "主字母按A—O、R—W、Y—Z排列；跳过缺项但不逆序。"
+        },
+        {
+          "channel": "轮廓与语义融合",
+          "evidence": "A的斜杆接入螺旋结构，H的球体／弯管夹在双柱中；字母识别与图解解释同处一项。"
+        },
+        {
+          "channel": "颜色与文字层级",
+          "evidence": "橙色结构线覆盖浅灰字形，橙色短标签与深灰字体注释分工；无类别色或数量色标。"
+        }
+      ],
+      "data": [
+        {
+          "letter": "A",
+          "sort_key": "A",
+          "display_order": 1,
+          "item_id": "SCI-A",
+          "index_subject": "Archimedes",
+          "printed_typeface": "ITC Caslon",
+          "panel_hint": "第一行第1项：字母斜杆嵌入螺旋形结构",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "B",
+          "sort_key": "B",
+          "display_order": 2,
+          "item_id": "SCI-B",
+          "index_subject": "Boyle",
+          "printed_typeface": "Info",
+          "panel_hint": "第一行第2项：上下双腔、管路和点状纹理",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "C",
+          "sort_key": "C",
+          "display_order": 3,
+          "item_id": "SCI-C",
+          "index_subject": "Curie",
+          "printed_typeface": "Archer",
+          "panel_hint": "第一行第3项：开口弧线和两处橙色密集点",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "D",
+          "sort_key": "D",
+          "display_order": 4,
+          "item_id": "SCI-D",
+          "index_subject": "Doppler",
+          "printed_typeface": "Bauhaus",
+          "panel_hint": "第一行第4项：多道嵌套弧线",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "E",
+          "sort_key": "E",
+          "display_order": 5,
+          "item_id": "SCI-E",
+          "index_subject": "Edison",
+          "printed_typeface": "Times",
+          "panel_hint": "第一行第5项：喇叭口、轴和横向圆筒",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "F",
+          "sort_key": "F",
+          "display_order": 6,
+          "item_id": "SCI-F",
+          "index_subject": "Faraday",
+          "printed_typeface": "Bodoni XT",
+          "panel_hint": "第二行第1项：横杆、竖管与悬挂部件",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "G",
+          "sort_key": "G",
+          "display_order": 7,
+          "item_id": "SCI-G",
+          "index_subject": "Gutenberg",
+          "printed_typeface": "Centennial",
+          "panel_hint": "第二行第2项：弧形支架和右侧承台",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "H",
+          "sort_key": "H",
+          "display_order": 8,
+          "item_id": "SCI-H",
+          "index_subject": "Hero",
+          "printed_typeface": "Optima",
+          "panel_hint": "第二行第3项：双立柱与中部球形／弯管",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "I",
+          "sort_key": "I",
+          "display_order": 9,
+          "item_id": "SCI-I",
+          "index_subject": "Iijima",
+          "printed_typeface": "Interstate",
+          "panel_hint": "第二行第4项：细长竖条与规则网纹",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "J",
+          "sort_key": "J",
+          "display_order": 10,
+          "item_id": "SCI-J",
+          "index_subject": "Joule",
+          "printed_typeface": "Aller",
+          "panel_hint": "第二行第5项：竖向容器和内部结构",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "K",
+          "sort_key": "K",
+          "display_order": 11,
+          "item_id": "SCI-K",
+          "index_subject": "Kirchhoff",
+          "printed_typeface": "Bree",
+          "panel_hint": "第三行第1项：分叉杆件和矩形端部",
+          "subject_status": "规范检索名Kirchhoff；600px图面小字拼写待高清逐字核",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "L",
+          "sort_key": "L",
+          "display_order": 12,
+          "item_id": "SCI-L",
+          "index_subject": "Leeuwenhoek",
+          "printed_typeface": "Verlag",
+          "panel_hint": "第三行第2项：竖杆、侧向小部件和底座",
+          "subject_status": "规范检索名Leeuwenhoek；图面小字据字形及原项目线索核对",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "M",
+          "sort_key": "M",
+          "display_order": 13,
+          "item_id": "SCI-M",
+          "index_subject": "Morse",
+          "printed_typeface": "Futura",
+          "panel_hint": "第三行第3项：三角支架与顶部机械部件",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "N",
+          "sort_key": "N",
+          "display_order": 14,
+          "item_id": "SCI-N",
+          "index_subject": "Newton",
+          "printed_typeface": "Myriad",
+          "panel_hint": "第三行第4项：立柱、斜梁与两道弧线",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "O",
+          "sort_key": "O",
+          "display_order": 15,
+          "item_id": "SCI-O",
+          "index_subject": "O. Lawrence",
+          "printed_typeface": "Gotham",
+          "panel_hint": "第三行第5项：同心圆和左侧连接",
+          "subject_status": "按图面O. Lawrence登记；完整姓名未补",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "R",
+          "sort_key": "R",
+          "display_order": 16,
+          "item_id": "SCI-R",
+          "index_subject": "Rutherford",
+          "printed_typeface": "Letter Gothic Std",
+          "panel_hint": "第四行第1项：竖杆和回折弧形",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "S",
+          "sort_key": "S",
+          "display_order": 17,
+          "item_id": "SCI-S",
+          "index_subject": "Shockley",
+          "printed_typeface": "Menlo",
+          "panel_hint": "第四行第2项：折返通道与中心部件",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "T",
+          "sort_key": "T",
+          "display_order": 18,
+          "item_id": "SCI-T",
+          "index_subject": "Tesla",
+          "printed_typeface": "Akzidenz Grotesk",
+          "panel_hint": "第四行第3项：横梁与竖向环形节点",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "U",
+          "sort_key": "U",
+          "display_order": 19,
+          "item_id": "SCI-U",
+          "index_subject": "Urey",
+          "printed_typeface": "Rotis Sans",
+          "panel_hint": "第四行第4项：外壳与中央细长轮廓",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "V",
+          "sort_key": "V",
+          "display_order": 20,
+          "item_id": "SCI-V",
+          "index_subject": "Volta",
+          "printed_typeface": "Didot",
+          "panel_hint": "第四行第5项：倾斜双杆与横向连接",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "W",
+          "sort_key": "W",
+          "display_order": 21,
+          "item_id": "SCI-W",
+          "index_subject": "Whitney",
+          "printed_typeface": "Frutiger",
+          "panel_hint": "第五行第1项：交叉机械杆和中心结构",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "Y",
+          "sort_key": "Y",
+          "display_order": 22,
+          "item_id": "SCI-Y",
+          "index_subject": "Young",
+          "printed_typeface": "Dax",
+          "panel_hint": "第五行第2项：收束的多道曲线",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        },
+        {
+          "letter": "Z",
+          "sort_key": "Z",
+          "display_order": 23,
+          "item_id": "SCI-Z",
+          "index_subject": "Zworykin",
+          "printed_typeface": "Myriad Pro",
+          "panel_hint": "第五行第3项：斜向器件与顶端弧形",
+          "subject_status": "按可辨人物短名登记；未自动补全姓名",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "字体为图面印刷名称，非字库鉴定；主键不据人物姓氏自动重算"
+        }
+      ],
+      "id": "11-CASE-0003",
+      "slug": "scientific-diagrams-alphabet",
+      "logic": "字母表型",
+      "imageFile": "09-用户原图.png",
+      "sourceTitle": "用户附件：codex-clipboard-82b099ed-21b7-4732-8407-d808bf2ce759.png",
+      "viewedAt": "2026-12-07",
+      "datasetLevel": "L1",
+      "rights": "用户明确指定公开入库的研究附件；原作品版权归原权利人，未核定开放许可",
+      "dataCompleteness": "整幅图已查看并原样归档，23个可辨主字母条目已登记；未取得源矢量、字体文件或作者原始研究全表",
+      "viewEvidence": {
+        "kind": "实际查看完整用户附件，并放大各视觉带的字母、标签与结构",
+        "scope": "整幅及局部；按主字母核对唯一键与缺项，不把分离面或可选形态计为新字母",
+        "sha256": "e8e32b1360e74dbdb336fe90aef7f5fdf253626ca22e4e08ca3d631fad4c1afa",
+        "width": 600,
+        "height": 848,
+        "filename": "09-用户原图.png",
+        "cache": "SHA对应入库的原样用户附件；检查放大仅存忽略缓存，原图未修改"
+      },
+      "analysisOverrides": {
+        "01-基础逻辑分析.md": "# 11-CASE-0003｜字母表型的判型与检索边界\n\n## 依据\n\n本次按用户指定归入**字母表／拼音检索型**研究，实际采用的是其中的**拉丁字母组织**。按拉丁大写字母递增的条目序列提供稳定入口，“字母 FOR 人物名”建立键与条目对应。若打乱字母，读者将失去可预期位置；科学主题归类是辅助关系。\n\n这是选编式字母图解，不是科学家全集或中文拼音表。O项用O. Lawrence，键不保证是姓氏首字母；不能未经说明把所有键重算为surname[0]。\n\n## 入口到细节\n\n已知字母 → 在近似网格中定位 → 查看人物短名 → 阅读装置形态及字体标签。已知人物名时，还需先知道作者选用的名称成分；O. Lawrence说明单凭姓氏首字母可能找错位置。\n\n同一作品的内部逻辑可叠加：科学装置结构是说明层，人物与字体是条目属性；其检索入口仍由字母顺序承担。若打乱主字母，形态欣赏仍可进行，但可预期定位会减弱，这是本稿反事实判断，未以真人任务验证。\n\n## 迁移到拼音检索需要什么\n\n建立原始名称、display_name、稳定item_id、语言／文字系统、sort_key、别名和入口组；拼音需要词级多音字校正与拼写规范，不能把A—Z图形直接宣称为拼音索引。缺项、重名与无结果必须可见。\n\n[数据与缺项](./02-基础数据集.md)｜[字母表型定义](../../../01-信息图形数据逻辑/04-字母表型信息图形概念定义.md)\n",
+        "02-基础数据集.md": "# 11-CASE-0003｜基础数据集与索引键\n\n## 数据身份与粒度\n\n这是**L1图面条目转录**，一行一个不同的主字母；共23行。人物、字体与形态观察分别记录，不把分离图层、螺钉或可选A重复计为条目。未取得L0源研究、矢量或字体文件。已读作者原站标题、2013年11月、项目说明及P／Q／X缺席段落；另核IDA官方记录。作者追求科学图解的意义与可工作性是创作目标，本仓库未搭建模型或独立验证每项科学史归属。图中有课堂来源的真实发表作品，不把其混同为本稿自创教学设例。\n\n| dataset_id | data_level | source_dataset_id | record_grain | transformation | evidence_status | source_reference |\n|---|---|---|---|---|---|---|\n| 11-CASE-0003-L0 | L0 | — | 作者原始研究／源文件 | 未取得，不以CSV替代 | 未取得 | https://khyatitrehan.com/The-Beauty-of-Scientific-Diagrams |\n| 11-CASE-0003-L1 | L1 | 11-CASE-0003-SOURCE | 一个可辨主字母条目 | 查看整图与局部，人工转录；检索规范名保留说明 | 23行；非数量测量 | 09-用户原图.png |\n| 11-CASE-0003-L2-COVERAGE | L2 | 11-CASE-0003-L1 | 一个参考字母的出现状态 | 对照拉丁大写26字母作集合差；逐字母去重 | 本次复核，不是频率或受众结果 | 10-字母覆盖核对.csv |\n| 11-CASE-0003-L3 | L3 | 11-CASE-0003-SOURCE | 附件文件 | 读取尺寸与SHA-256 | 已登记；未测颜色、面积或字号 | 00-案例概览与原图来源.md |\n\n## 字段字典\n\n| 字段 | 含义与边界 |\n|---|---|\n| record_id | CSV行ID；由全局CASE ID与行号生成 |\n| item_id | 本稿字母条目稳定键，SCI-或EXP-前缀；不是原作印刷编号 |\n| letter／sort_key | 同一拉丁大写主字母；不自动转作中文拼音键 |\n| display_order | 本稿按主字母阅读顺序编号；不是原作数值刻度 |\n| index_subject | 第一图为人物短名；第二图为字母本身 |\n| printed_typeface | 第一图的字体标签转录，非字库鉴定；第二图未提供，留空 |\n| panel_hint | 本稿定位／形态描述，不是原作图例 |\n| subject_status／notes | 原图可辨程度、规范检索名与计数边界 |\n| data_identity | 明确L1身份，含分析者辅助编号 |\n\n[条目CSV](./02-基础数据集.csv)。空值为未提供，不能当0；显示名与键分开。人物短名的规范检索拼写仅作查找辅助，K／L小字需高清逐字核对；O. Lawrence沿用图面前缀，不补全姓名。第一项不是严格统一的“姓氏首字母”算法；C的Curie也不擅自确定具体个人。\n\n| 字母键 | 条目对象 | 图面字体标签 | 定位与形态 | 核验说明 |\n|---|---|---|---|---|\n| A | Archimedes | ITC Caslon | 第一行第1项：字母斜杆嵌入螺旋形结构 | 按可辨人物短名登记；未自动补全姓名 |\n| B | Boyle | Info | 第一行第2项：上下双腔、管路和点状纹理 | 按可辨人物短名登记；未自动补全姓名 |\n| C | Curie | Archer | 第一行第3项：开口弧线和两处橙色密集点 | 按可辨人物短名登记；未自动补全姓名 |\n| D | Doppler | Bauhaus | 第一行第4项：多道嵌套弧线 | 按可辨人物短名登记；未自动补全姓名 |\n| E | Edison | Times | 第一行第5项：喇叭口、轴和横向圆筒 | 按可辨人物短名登记；未自动补全姓名 |\n| F | Faraday | Bodoni XT | 第二行第1项：横杆、竖管与悬挂部件 | 按可辨人物短名登记；未自动补全姓名 |\n| G | Gutenberg | Centennial | 第二行第2项：弧形支架和右侧承台 | 按可辨人物短名登记；未自动补全姓名 |\n| H | Hero | Optima | 第二行第3项：双立柱与中部球形／弯管 | 按可辨人物短名登记；未自动补全姓名 |\n| I | Iijima | Interstate | 第二行第4项：细长竖条与规则网纹 | 按可辨人物短名登记；未自动补全姓名 |\n| J | Joule | Aller | 第二行第5项：竖向容器和内部结构 | 按可辨人物短名登记；未自动补全姓名 |\n| K | Kirchhoff | Bree | 第三行第1项：分叉杆件和矩形端部 | 规范检索名Kirchhoff；600px图面小字拼写待高清逐字核 |\n| L | Leeuwenhoek | Verlag | 第三行第2项：竖杆、侧向小部件和底座 | 规范检索名Leeuwenhoek；图面小字据字形及原项目线索核对 |\n| M | Morse | Futura | 第三行第3项：三角支架与顶部机械部件 | 按可辨人物短名登记；未自动补全姓名 |\n| N | Newton | Myriad | 第三行第4项：立柱、斜梁与两道弧线 | 按可辨人物短名登记；未自动补全姓名 |\n| O | O. Lawrence | Gotham | 第三行第5项：同心圆和左侧连接 | 按图面O. Lawrence登记；完整姓名未补 |\n| R | Rutherford | Letter Gothic Std | 第四行第1项：竖杆和回折弧形 | 按可辨人物短名登记；未自动补全姓名 |\n| S | Shockley | Menlo | 第四行第2项：折返通道与中心部件 | 按可辨人物短名登记；未自动补全姓名 |\n| T | Tesla | Akzidenz Grotesk | 第四行第3项：横梁与竖向环形节点 | 按可辨人物短名登记；未自动补全姓名 |\n| U | Urey | Rotis Sans | 第四行第4项：外壳与中央细长轮廓 | 按可辨人物短名登记；未自动补全姓名 |\n| V | Volta | Didot | 第四行第5项：倾斜双杆与横向连接 | 按可辨人物短名登记；未自动补全姓名 |\n| W | Whitney | Frutiger | 第五行第1项：交叉机械杆和中心结构 | 按可辨人物短名登记；未自动补全姓名 |\n| Y | Young | Dax | 第五行第2项：收束的多道曲线 | 按可辨人物短名登记；未自动补全姓名 |\n| Z | Zworykin | Myriad Pro | 第五行第3项：斜向器件与顶端弧形 | 按可辨人物短名登记；未自动补全姓名 |\n\n## 字母覆盖复算（L2）\n\n参考集合为A—Z共26字母，实见集合为A、B、C、D、E、F、G、H、I、J、K、L、M、N、O、R、S、T、U、V、W、Y、Z；去重后23项；集合差为P、Q、X。计算26−23=3，只说明当前图版的字母键覆盖，不代表作品质量、科学影响力或语言使用比例。[26行覆盖CSV](./10-字母覆盖核对.csv)与L1分开保存，未把缺项造成人物或字形条目。\n\nP、Q、X的缺席同时有图面和作者说明支持；因此保留“无该项”，不做自动补齐。\n\n## 待补证据\n\n高清总览、原始专利／科学文献逐项来源、人物与发现的分工界定、字体版本与可编辑源图仍待取得。作者表示追求图解有效性，不等于本稿完成结构验证。 两案均无汉语拼音字段、多音字校正或实际查找实验，不补造拼音数据和秒数。\n\n[原图](./00-案例概览与原图来源.md)｜[字母表型定义](../../../01-信息图形数据逻辑/04-字母表型信息图形概念定义.md)\n",
+        "03-统计图形分析.md": "# 11-CASE-0003｜统计与计数边界\n\n非定量索引／说明图。可对已出现的字母做覆盖核对：23个唯一字母，26个拉丁大写字母中缺P、Q、X；字母大小、点密度和机械部件数量不编码人物贡献或统计频次。\n\n可复算项仅为唯一字母键与参考集合的差：实见23，未见3。完整转录和覆盖表分别为L1与L2，不把52行覆盖检查当52个实见图符。\n\n横向或纵向并列不表示年代、贡献或重要性排名；C的点纹、D的弧线、Y的密集线条均无计数单位，不能统计其像素密度来推出科学影响。没有抽样总体或完整科学人物名录，不进行科学家数量的总体推断。\n\n## 检索任务的可测方案\n\n可预先规定若干目标字母及人物查找题（含O的命名边界）与P／Q／X无结果题，记录准确率、定位时间、误认与“无该项”回答。测试者、图像尺寸、距离、顺序与受众背景都应另记。本次未执行，因此没有平均秒数、正确率或提高百分比。\n\n[本次覆盖复算](./02-基础数据集.md)｜[轮盘待实测](./08-信息轮盘测定.md)\n",
+        "04-视觉编码分析.md": "# 11-CASE-0003｜视觉编码与排版\n\n| 通道 | 实际查看的证据 |\n|---|---|\n| 顺序与位置 | 主字母按A—O、R—W、Y—Z排列；跳过缺项但不逆序。 |\n| 轮廓与语义融合 | A的斜杆接入螺旋结构，H的球体／弯管夹在双柱中；字母识别与图解解释同处一项。 |\n| 颜色与文字层级 | 橙色结构线覆盖浅灰字形，橙色短标签与深灰字体注释分工；无类别色或数量色标。 |\n\n## 色彩职能与文字角色\n\nC1近白底；C2浅灰字形轮廓；C3橙色科学结构；C4未见数量或类别色标；C5深灰小字、细箭头和引线。主字母的身份与装置结构共享外轮廓，颜色区分两层，但不构成两套统计量。 C1—C5是颜色职能，与数据L0—L3分开。\n\n图面直接标出ITC Caslon、Info、Archer等字体名称，本次转录的是印刷标签，并未识别或取得对应字体文件。大字形与小号人物／字体说明形成层级；600像素副本的小字拼写需保留规范名与来源的边界。\n\nT1整幅标题未出现在当前附件；大字母充当条目主入口，不能无依据补出原稿标题。T5人物／字母标签、T6短说明和T7字体或变体注释按实际出现登记；第二图大部分单项没有外部名称文字。未测HEX、真实字号、字重、印刷尺寸或像素面积。\n\n## 设计改进\n\n保留字母—科学结构双重语义，在可读尺寸另加人物规范名和缺项说明；提供实际键的显式索引，避免O项被姓氏搜索漏掉。 把实际使用的字母键与人物显示名分别保存；有意留缺的键公开说明，图解的可识别性、科学解释有效性与检索效率分别核验。\n\n这些是建议；未重绘原图或生成新图，也未声称风格视觉还原已通过。\n",
+        "05-视觉叙事分析.md": "# 11-CASE-0003｜检索路径与视觉叙事\n\n1. 先按A—Z的约定顺序定位已出现的字母，再读人物短名与相关科学图解。\n2. 近看旁侧字体标签，比较字形骨架怎样容纳装置；找不到P、Q、X时转查缺席说明。\n\n整幅采用“字母序列＋可独立阅读的小项”。远观识别A、B、C等锚点，中层读人物短名与装置形态，近读字体注释。序列说明怎样查找，不表示科学史按A—Z发展；创作的视觉隐喻与装置实际机理须分开验证。\n\n文字负责说明人物身份和字体，图形负责组合字母与科学图解。P、Q、X没有条目，需让无结果状态可见。\n\n本次没有理解、5分钟或2周记忆测验，也没有检索速度比较；信息轮盘十二极继续留为待实测。\n\n[检索逻辑](./01-基础逻辑分析.md)｜[实际数据](./02-基础数据集.md)｜[视觉叙事系统](../../../09-视觉叙事系统/README.md)\n",
+        "07-Gestalt视觉组织分析.md": "# 11-CASE-0003｜Gestalt图面观察\n\n| 原则 | 图面依据 | 解释及限制 |\n|---|---|---|\n| G02相似律 | 橙线、浅灰字形、人物标签与字体注释的重复结构 | 将23项识别成同一系列；相似外观不等于统一科学单位 |\n| G01接近律 | 字体名称及短引线紧邻对应字形，人物名置于下方 | 辅助绑定字母、人物和字体，实际识别效果未测 |\n| G06良好连续 | 器件线条延续字形的竖画、弧线和斜画 | 形式融合保持双重识别，但不能据此宣称实体模型已验证 |\n\n这是实际附件的观察与方法分析，未做知觉实验，不改动04专题26份分析的计数。静态引线和错层不证明共同命运或同步运动；元素连接也不自动等于融合的一致连接。\n\n[原图](./00-案例概览与原图来源.md)｜[Gestalt方法](../../../04-Gestalt视觉组织原则/README.md)\n"
+      }
+    },
+    {
+      "tag": 16,
+      "number": 3,
+      "key": "exploded-alphabet",
+      "title": "The Exploded Alphabet｜A—Z字形爆炸图",
+      "author": "Matt Stevens（作者Behance项目与Dribbble发布记录）",
+      "year": "作者Series 1在Behance登记2013-04-03；本26字母总览附件的具体合辑版次未核",
+      "sourceUrl": "https://www.behance.net/gallery/7957591/The-Exploded-Alphabet-Series-1",
+      "sourceLinkLabel": "作者Behance项目记录；直开受限，可检索项目文字及发布日期",
+      "tags": [
+        16,
+        11
+      ],
+      "observations": [
+        "主字母按A—Z的约定次序组织成高低错落的视觉带；26个不同字母均可辨。A附近还有STANDARD和OPTIONAL字样及附加轮廓，不能把它们计成新的字母键。",
+        "各字母用厚度、分离的前后板、透明轮廓、螺钉和细引线表现“可拆装”外观。O以圆盘和环形层拆分，K有分离斜画与连接件，Y旁引线对应多个分离面。",
+        "画面以黑、白和浅蓝灰建立实心、轮廓与表面层次，没有材料单位、尺寸标尺或拆装时间。附件未列出每个字母的字体名、现实零件表或字母对应的外部名词。"
+      ],
+      "question": "怎样以A—Z作为稳定浏览入口，将字形结构转译成类似机械手册的分层拆解图？",
+      "logicReason": "整幅以字母身份与约定次序组织系列，读者可从已知字母定位字形图；结构分层是每项内部的解释方式。整体归字母表型，单项可另研究部件关系。",
+      "logicCounterexample": "它的条目就是字母本身，检索作用较第一图的字母—人物对应更弱；没有外部对象名称或页码索引。按用户分类研究字母浏览，不据此宣称中文拼音检索或已测得查找速度。",
+      "stats": "非定量字形索引与结构插画；A—Z共26个唯一键。A的可选样式及同一字母多层轮廓属于表现变体，不增加字母数；三维体块大小和螺钉数不表示词频、价格或字母重要性。",
+      "lesson": "为字母、字形变体与示意部件分别设ID；用字母顺序支持查阅，以爆炸关系说明构形，不把透视、引线或紧固件当真实工程参数。",
+      "typography": "同一系列包含不同字形骨架，几何块体、细线轮廓、衬线外观与狭长字形并置；作者文字提及喜爱的字体和汽车手册。附件没有逐项字体名，未凭外形猜字库、字号或字重。",
+      "readPath": [
+        "远看识别A—Z系列及蓝灰／黑白的统一工艺，再按字母顺序找到目标。",
+        "近看实心字形、分离面、引线及连接件如何对应，区分主字母与同项附加层。"
+      ],
+      "encoding": [
+        {
+          "channel": "字母身份与相对顺序",
+          "evidence": "A—Z按视觉带依次展开；错落不是数值排名。"
+        },
+        {
+          "channel": "体块、线框与拆分方向",
+          "evidence": "实心面、透明外框、螺钉和引线显示构形关系；不代表有尺寸约束的CAD模型。"
+        },
+        {
+          "channel": "色彩与表面纹理",
+          "evidence": "浅蓝灰、黑、白及点状渐变区分面与厚度；无量值或统计类别图例。"
+        }
+      ],
+      "data": [
+        {
+          "letter": "A",
+          "sort_key": "A",
+          "display_order": 1,
+          "item_id": "EXP-A",
+          "index_subject": "A",
+          "printed_typeface": null,
+          "panel_hint": "顶部左端；含STANDARD／OPTIONAL两种展示",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "STANDARD／OPTIONAL属于同一字母的表现变体，不新增键"
+        },
+        {
+          "letter": "B",
+          "sort_key": "B",
+          "display_order": 2,
+          "item_id": "EXP-B",
+          "index_subject": "B",
+          "printed_typeface": null,
+          "panel_hint": "顶部第2组；面板、螺钉和分离的字形面",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "C",
+          "sort_key": "C",
+          "display_order": 3,
+          "item_id": "EXP-C",
+          "index_subject": "C",
+          "printed_typeface": null,
+          "panel_hint": "顶部第3组；弧形厚度与线框",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "D",
+          "sort_key": "D",
+          "display_order": 4,
+          "item_id": "EXP-D",
+          "index_subject": "D",
+          "printed_typeface": null,
+          "panel_hint": "顶部第4组；字腔、外壳与引线",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "E",
+          "sort_key": "E",
+          "display_order": 5,
+          "item_id": "EXP-E",
+          "index_subject": "E",
+          "printed_typeface": null,
+          "panel_hint": "顶部右端；阶梯状横画与侧面",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "F",
+          "sort_key": "F",
+          "display_order": 6,
+          "item_id": "EXP-F",
+          "index_subject": "F",
+          "printed_typeface": null,
+          "panel_hint": "第二视觉带左部；水平分离的横画",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "G",
+          "sort_key": "G",
+          "display_order": 7,
+          "item_id": "EXP-G",
+          "index_subject": "G",
+          "printed_typeface": null,
+          "panel_hint": "第二视觉带中左；实心与细线轮廓",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "H",
+          "sort_key": "H",
+          "display_order": 8,
+          "item_id": "EXP-H",
+          "index_subject": "H",
+          "printed_typeface": null,
+          "panel_hint": "第二视觉带中右；分离块体和连接杆",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "I",
+          "sort_key": "I",
+          "display_order": 9,
+          "item_id": "EXP-I",
+          "index_subject": "I",
+          "printed_typeface": null,
+          "panel_hint": "第二视觉带右端；竖向壳体、盖板和连接件",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "J",
+          "sort_key": "J",
+          "display_order": 10,
+          "item_id": "EXP-J",
+          "index_subject": "J",
+          "printed_typeface": null,
+          "panel_hint": "中上左侧；弯曲底部与剥离面",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "K",
+          "sort_key": "K",
+          "display_order": 11,
+          "item_id": "EXP-K",
+          "index_subject": "K",
+          "printed_typeface": null,
+          "panel_hint": "中部偏左；斜画、立板和螺钉",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "L",
+          "sort_key": "L",
+          "display_order": 12,
+          "item_id": "EXP-L",
+          "index_subject": "L",
+          "printed_typeface": null,
+          "panel_hint": "中部；竖画、底横画和侧板",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "M",
+          "sort_key": "M",
+          "display_order": 13,
+          "item_id": "EXP-M",
+          "index_subject": "M",
+          "printed_typeface": null,
+          "panel_hint": "中部偏右；横向拉开的黑色与浅色层",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "N",
+          "sort_key": "N",
+          "display_order": 14,
+          "item_id": "EXP-N",
+          "index_subject": "N",
+          "printed_typeface": null,
+          "panel_hint": "中下左侧；双立柱、斜向构件和螺钉",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "O",
+          "sort_key": "O",
+          "display_order": 15,
+          "item_id": "EXP-O",
+          "index_subject": "O",
+          "printed_typeface": null,
+          "panel_hint": "中下偏左；圆环、盘面与轴向拆分",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "P",
+          "sort_key": "P",
+          "display_order": 16,
+          "item_id": "EXP-P",
+          "index_subject": "P",
+          "printed_typeface": null,
+          "panel_hint": "中下部；竖画与上部字腔",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "Q",
+          "sort_key": "Q",
+          "display_order": 17,
+          "item_id": "EXP-Q",
+          "index_subject": "Q",
+          "printed_typeface": null,
+          "panel_hint": "中下偏右；环形字身和斜向尾部",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "R",
+          "sort_key": "R",
+          "display_order": 18,
+          "item_id": "EXP-R",
+          "index_subject": "R",
+          "printed_typeface": null,
+          "panel_hint": "中下右侧；细长主字形与多层轮廓",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "S",
+          "sort_key": "S",
+          "display_order": 19,
+          "item_id": "EXP-S",
+          "index_subject": "S",
+          "printed_typeface": null,
+          "panel_hint": "下部左侧；曲面外壳与分离黑色端片",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "T",
+          "sort_key": "T",
+          "display_order": 20,
+          "item_id": "EXP-T",
+          "index_subject": "T",
+          "printed_typeface": null,
+          "panel_hint": "下部偏左；竖画和上横画的分层",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "U",
+          "sort_key": "U",
+          "display_order": 21,
+          "item_id": "EXP-U",
+          "index_subject": "U",
+          "printed_typeface": null,
+          "panel_hint": "下部中央；U形体块、顶板和引线",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "V",
+          "sort_key": "V",
+          "display_order": 22,
+          "item_id": "EXP-V",
+          "index_subject": "V",
+          "printed_typeface": null,
+          "panel_hint": "下部偏右；斜面与外框",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "W",
+          "sort_key": "W",
+          "display_order": 23,
+          "item_id": "EXP-W",
+          "index_subject": "W",
+          "printed_typeface": null,
+          "panel_hint": "右下；多个折面和前后轮廓",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "X",
+          "sort_key": "X",
+          "display_order": 24,
+          "item_id": "EXP-X",
+          "index_subject": "X",
+          "printed_typeface": null,
+          "panel_hint": "底部左侧；交叉斜画与后移层",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "Y",
+          "sort_key": "Y",
+          "display_order": 25,
+          "item_id": "EXP-Y",
+          "index_subject": "Y",
+          "printed_typeface": null,
+          "panel_hint": "底部中央；分叉体块、盖板及左向引线",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        },
+        {
+          "letter": "Z",
+          "sort_key": "Z",
+          "display_order": 26,
+          "item_id": "EXP-Z",
+          "index_subject": "Z",
+          "printed_typeface": null,
+          "panel_hint": "底部中右；斜画、上下横画和分层面",
+          "subject_status": "主字母可辨；原作未给外部名词对应",
+          "data_identity": "L1图面条目；display_order为本稿配列编号",
+          "notes": "多层轮廓属于同一字母，不逐层累加；字体名未提供，不猜填"
+        }
+      ],
+      "id": "16-CASE-0003",
+      "slug": "exploded-alphabet",
+      "logic": "字母表型",
+      "imageFile": "09-用户原图.png",
+      "sourceTitle": "用户附件：codex-clipboard-bd818a1d-61dd-4d78-a0b3-82939f6d6329.png",
+      "viewedAt": "2026-12-07",
+      "datasetLevel": "L1",
+      "rights": "用户明确指定公开入库的研究附件；原作品版权归原权利人，未核定开放许可",
+      "dataCompleteness": "整幅图已查看并原样归档，26个可辨主字母条目已登记；未取得源矢量、字体文件或作者原始研究全表",
+      "viewEvidence": {
+        "kind": "实际查看完整用户附件，并放大各视觉带的字母、标签与结构",
+        "scope": "整幅及局部；按主字母核对唯一键与缺项，不把分离面或可选形态计为新字母",
+        "sha256": "a6d827620607810c5113a7ab02b1c55883f1fc82ff01a663509e5f1e709918c4",
+        "width": 1039,
+        "height": 1306,
+        "filename": "09-用户原图.png",
+        "cache": "SHA对应入库的原样用户附件；检查放大仅存忽略缓存，原图未修改"
+      },
+      "analysisOverrides": {
+        "01-基础逻辑分析.md": "# 16-CASE-0003｜字母表型的判型与检索边界\n\n## 依据\n\n本次按用户指定归入**字母表／拼音检索型**研究，实际采用的是其中的**拉丁字母组织**。整幅以字母身份与约定次序组织系列，读者可从已知字母定位字形图；结构分层是每项内部的解释方式。整体归字母表型，单项可另研究部件关系。\n\n它的条目就是字母本身，检索作用较第一图的字母—人物对应更弱；没有外部对象名称或页码索引。按用户分类研究字母浏览，不据此宣称中文拼音检索或已测得查找速度。\n\n## 入口到细节\n\n已知字母 → 沿A—Z视觉带定位 → 分清主字形与可选／线框层 → 查看拆解关系。没有独立外部名词索引，因此这是字母本身的浏览与形态比较，不能夸大为完整知识条目的检索系统。\n\n同一作品的内部逻辑可叠加：分层部件是结构说明层，三维爆炸图是表现手法；其检索入口仍由字母顺序承担。若打乱主字母，形态欣赏仍可进行，但可预期定位会减弱，这是本稿反事实判断，未以真人任务验证。\n\n## 迁移到拼音检索需要什么\n\n建立原始名称、display_name、稳定item_id、语言／文字系统、sort_key、别名和入口组；拼音需要词级多音字校正与拼写规范，不能把A—Z图形直接宣称为拼音索引。缺项、重名与无结果必须可见。\n\n[数据与缺项](./02-基础数据集.md)｜[字母表型定义](../../../01-信息图形数据逻辑/04-字母表型信息图形概念定义.md)\n",
+        "02-基础数据集.md": "# 16-CASE-0003｜基础数据集与索引键\n\n## 数据身份与粒度\n\n这是**L1图面条目转录**，一行一个不同的主字母；共26行。人物、字体与形态观察分别记录，不把分离图层、螺钉或可选A重复计为条目。未取得L0源研究、矢量或字体文件。已检索到作者Behance的项目标题、2013-04-03日期及字体／旧汽车手册的创作说明，直开页面未成功；作者Dribbble的A发布记录提供同名系列线索。当前附件视为26字母合辑，未把Series 1早期发布日认定为此合辑的精确制作日。\n\n| dataset_id | data_level | source_dataset_id | record_grain | transformation | evidence_status | source_reference |\n|---|---|---|---|---|---|---|\n| 16-CASE-0003-L0 | L0 | — | 作者原始研究／源文件 | 未取得，不以CSV替代 | 未取得 | https://www.behance.net/gallery/7957591/The-Exploded-Alphabet-Series-1 |\n| 16-CASE-0003-L1 | L1 | 16-CASE-0003-SOURCE | 一个可辨主字母条目 | 查看整图与局部，人工转录；检索规范名保留说明 | 26行；非数量测量 | 09-用户原图.png |\n| 16-CASE-0003-L2-COVERAGE | L2 | 16-CASE-0003-L1 | 一个参考字母的出现状态 | 对照拉丁大写26字母作集合差；逐字母去重 | 本次复核，不是频率或受众结果 | 10-字母覆盖核对.csv |\n| 16-CASE-0003-L3 | L3 | 16-CASE-0003-SOURCE | 附件文件 | 读取尺寸与SHA-256 | 已登记；未测颜色、面积或字号 | 00-案例概览与原图来源.md |\n\n## 字段字典\n\n| 字段 | 含义与边界 |\n|---|---|\n| record_id | CSV行ID；由全局CASE ID与行号生成 |\n| item_id | 本稿字母条目稳定键，SCI-或EXP-前缀；不是原作印刷编号 |\n| letter／sort_key | 同一拉丁大写主字母；不自动转作中文拼音键 |\n| display_order | 本稿按主字母阅读顺序编号；不是原作数值刻度 |\n| index_subject | 第一图为人物短名；第二图为字母本身 |\n| printed_typeface | 第一图的字体标签转录，非字库鉴定；第二图未提供，留空 |\n| panel_hint | 本稿定位／形态描述，不是原作图例 |\n| subject_status／notes | 原图可辨程度、规范检索名与计数边界 |\n| data_identity | 明确L1身份，含分析者辅助编号 |\n\n[条目CSV](./02-基础数据集.csv)。空值为未提供，不能当0；显示名与键分开。A的STANDARD／OPTIONAL、O的多个同心部件与Y的分离面均保持在单个字母项内；没有逐项字体名或零件真实尺寸，不凭视觉猜填。\n\n| 字母键 | 条目对象 | 图面字体标签 | 定位与形态 | 核验说明 |\n|---|---|---|---|---|\n| A | A | 待核 | 顶部左端；含STANDARD／OPTIONAL两种展示 | 主字母可辨；原作未给外部名词对应 |\n| B | B | 待核 | 顶部第2组；面板、螺钉和分离的字形面 | 主字母可辨；原作未给外部名词对应 |\n| C | C | 待核 | 顶部第3组；弧形厚度与线框 | 主字母可辨；原作未给外部名词对应 |\n| D | D | 待核 | 顶部第4组；字腔、外壳与引线 | 主字母可辨；原作未给外部名词对应 |\n| E | E | 待核 | 顶部右端；阶梯状横画与侧面 | 主字母可辨；原作未给外部名词对应 |\n| F | F | 待核 | 第二视觉带左部；水平分离的横画 | 主字母可辨；原作未给外部名词对应 |\n| G | G | 待核 | 第二视觉带中左；实心与细线轮廓 | 主字母可辨；原作未给外部名词对应 |\n| H | H | 待核 | 第二视觉带中右；分离块体和连接杆 | 主字母可辨；原作未给外部名词对应 |\n| I | I | 待核 | 第二视觉带右端；竖向壳体、盖板和连接件 | 主字母可辨；原作未给外部名词对应 |\n| J | J | 待核 | 中上左侧；弯曲底部与剥离面 | 主字母可辨；原作未给外部名词对应 |\n| K | K | 待核 | 中部偏左；斜画、立板和螺钉 | 主字母可辨；原作未给外部名词对应 |\n| L | L | 待核 | 中部；竖画、底横画和侧板 | 主字母可辨；原作未给外部名词对应 |\n| M | M | 待核 | 中部偏右；横向拉开的黑色与浅色层 | 主字母可辨；原作未给外部名词对应 |\n| N | N | 待核 | 中下左侧；双立柱、斜向构件和螺钉 | 主字母可辨；原作未给外部名词对应 |\n| O | O | 待核 | 中下偏左；圆环、盘面与轴向拆分 | 主字母可辨；原作未给外部名词对应 |\n| P | P | 待核 | 中下部；竖画与上部字腔 | 主字母可辨；原作未给外部名词对应 |\n| Q | Q | 待核 | 中下偏右；环形字身和斜向尾部 | 主字母可辨；原作未给外部名词对应 |\n| R | R | 待核 | 中下右侧；细长主字形与多层轮廓 | 主字母可辨；原作未给外部名词对应 |\n| S | S | 待核 | 下部左侧；曲面外壳与分离黑色端片 | 主字母可辨；原作未给外部名词对应 |\n| T | T | 待核 | 下部偏左；竖画和上横画的分层 | 主字母可辨；原作未给外部名词对应 |\n| U | U | 待核 | 下部中央；U形体块、顶板和引线 | 主字母可辨；原作未给外部名词对应 |\n| V | V | 待核 | 下部偏右；斜面与外框 | 主字母可辨；原作未给外部名词对应 |\n| W | W | 待核 | 右下；多个折面和前后轮廓 | 主字母可辨；原作未给外部名词对应 |\n| X | X | 待核 | 底部左侧；交叉斜画与后移层 | 主字母可辨；原作未给外部名词对应 |\n| Y | Y | 待核 | 底部中央；分叉体块、盖板及左向引线 | 主字母可辨；原作未给外部名词对应 |\n| Z | Z | 待核 | 底部中右；斜画、上下横画和分层面 | 主字母可辨；原作未给外部名词对应 |\n\n## 字母覆盖复算（L2）\n\n参考集合为A—Z共26字母，实见集合为A、B、C、D、E、F、G、H、I、J、K、L、M、N、O、P、Q、R、S、T、U、V、W、X、Y、Z；去重后26项；集合差为空集。计算26−26=0，只说明当前图版的字母键覆盖，不代表作品质量、科学影响力或语言使用比例。[26行覆盖CSV](./10-字母覆盖核对.csv)与L1分开保存，未把缺项造成人物或字形条目。\n\n26个主字母齐全，不能因此声称作品包含26套实测工程模型、26个字体文件或所有语言字符。\n\n## 待补证据\n\n26字母合辑的作者原始版本、每字字体／变体名称、分离层规则、真实尺寸及可编辑源图仍待取得。系列已发表的身份线索与本附件的具体版次分别登记。 两案均无汉语拼音字段、多音字校正或实际查找实验，不补造拼音数据和秒数。\n\n[原图](./00-案例概览与原图来源.md)｜[字母表型定义](../../../01-信息图形数据逻辑/04-字母表型信息图形概念定义.md)\n",
+        "03-统计图形分析.md": "# 16-CASE-0003｜统计与计数边界\n\n非定量字形索引与结构插画；A—Z共26个唯一键。A的可选样式及同一字母多层轮廓属于表现变体，不增加字母数；三维体块大小和螺钉数不表示词频、价格或字母重要性。\n\n可复算项仅为唯一字母键与参考集合的差：实见26，未见0。完整转录和覆盖表分别为L1与L2，不把52行覆盖检查当52个实见图符。\n\n实心字母与被移开的面板属于一个字母的不同表征；表面点纹不是误差分布，螺钉不是观察样本。投影、厚度和分离间距均无共同数值尺度，不能计算体积比、装配时间或字母频率。\n\n## 检索任务的可测方案\n\n可预先规定若干目标字母及主字母识别题、可选A归组题与“引线是否表示装配顺序”判断题，记录准确率、定位时间、误认与“无该项”回答。测试者、图像尺寸、距离、顺序与受众背景都应另记。本次未执行，因此没有平均秒数、正确率或提高百分比。\n\n[本次覆盖复算](./02-基础数据集.md)｜[轮盘待实测](./08-信息轮盘测定.md)\n",
+        "04-视觉编码分析.md": "# 16-CASE-0003｜视觉编码与排版\n\n| 通道 | 实际查看的证据 |\n|---|---|\n| 字母身份与相对顺序 | A—Z按视觉带依次展开；错落不是数值排名。 |\n| 体块、线框与拆分方向 | 实心面、透明外框、螺钉和引线显示构形关系；不代表有尺寸约束的CAD模型。 |\n| 色彩与表面纹理 | 浅蓝灰、黑、白及点状渐变区分面与厚度；无量值或统计类别图例。 |\n\n## 色彩职能与文字角色\n\nC1近白底；C2浅线框；C3黑色实体面与浅蓝灰主面形成视觉重心；C4未见数量／类别色标；C5引线、虚线、紧固件和零星说明字。蓝灰、黑、白用于表面分层和系列一致性，不擅自赋予真实材质。 C1—C5是颜色职能，与数据L0—L3分开。\n\n同一系列包含不同字形骨架，几何块体、细线轮廓、衬线外观与狭长字形并置；作者文字提及喜爱的字体和汽车手册。附件没有逐项字体名，未凭外形猜字库、字号或字重。\n\nT1整幅标题未出现在当前附件；大字母充当条目主入口，不能无依据补出原稿标题。T5人物／字母标签、T6短说明和T7字体或变体注释按实际出现登记；第二图大部分单项没有外部名称文字。未测HEX、真实字号、字重、印刷尺寸或像素面积。\n\n## 设计改进\n\n以轻量字母标签或行入口支持扫读，保留主轮廓并降低分离层对识别的干扰；如要说明构形步骤，需另给步骤序号，不能让读者猜引线方向。 为字母、字形变体与示意部件分别设ID；用字母顺序支持查阅，以爆炸关系说明构形，不把透视、引线或紧固件当真实工程参数。\n\n这些是建议；未重绘原图或生成新图，也未声称风格视觉还原已通过。\n",
+        "05-视觉叙事分析.md": "# 16-CASE-0003｜检索路径与视觉叙事\n\n1. 远看识别A—Z系列及蓝灰／黑白的统一工艺，再按字母顺序找到目标。\n2. 近看实心字形、分离面、引线及连接件如何对应，区分主字母与同项附加层。\n\n整幅采用“字母序列＋可独立阅读的小项”。远观辨识26字母系列，中层比较实体与线框，近读螺钉、引线和少量变体标签。阅读的“先找字母—再看拆解”是注意顺序，不等于真实装配顺序。\n\n形态主要承担字形身份与分层说明，字母次序支持浏览；缺少外部名词和长注释使它更接近字形标本集。可补说明，但不能给现有插画编造工程数据。\n\n本次没有理解、5分钟或2周记忆测验，也没有检索速度比较；信息轮盘十二极继续留为待实测。\n\n[检索逻辑](./01-基础逻辑分析.md)｜[实际数据](./02-基础数据集.md)｜[视觉叙事系统](../../../09-视觉叙事系统/README.md)\n",
+        "07-Gestalt视觉组织分析.md": "# 16-CASE-0003｜Gestalt图面观察\n\n| 原则 | 图面依据 | 解释及限制 |\n|---|---|---|\n| G07闭合律 | A、O、X、Y等主轮廓在分离面之间仍可被补成字母 | 可作为闭合补全的观察材料；本次没有识别率实验 |\n| G06良好连续 | 细引线和轴线将分离层、盖板及螺钉对齐 | 有助理解对应位置，不自动给出装配先后或运动轨迹 |\n| G02相似律 | 各项重复蓝灰实体面、黑色侧面、线框与点纹 | 形成系列语法，不能从同色判定真实材质完全相同 |\n\n这是实际附件的观察与方法分析，未做知觉实验，不改动04专题26份分析的计数。静态引线和错层不证明共同命运或同步运动；元素连接也不自动等于融合的一致连接。\n\n[原图](./00-案例概览与原图来源.md)｜[Gestalt方法](../../../04-Gestalt视觉组织原则/README.md)\n"
+      }
     }
   ]
 }

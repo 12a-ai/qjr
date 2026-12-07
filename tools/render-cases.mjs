@@ -206,7 +206,7 @@ ${c.iso}
 const indexPath=caseRoot+'/案例索引.md';
 await put(indexPath,`# 真实作品与标签覆盖索引
 
-${catalog.reviewDate}：**${catalog.cases.length}件独立作品，${catalog.cases.reduce((n,c)=>n+c.tags.length,0)}个标签引用**。01—17每项至少2例；18方法标签${catalog.cases.filter(c=>c.tag===18).length}例；03专题引用相同作品，不重复存图。跨标签引用为Mino简历（13→01）与新历史图（03→15），它们不增加独立作品计数。所有新增分析均先看图；来源元数据与实际查看副本指纹随档登记。局部转录不冒称完整原始数据。
+${catalog.reviewDate}：**${catalog.cases.length}件独立作品，${catalog.cases.reduce((n,c)=>n+c.tags.length,0)}个标签引用**。01—17每项至少2例；18方法标签${catalog.cases.filter(c=>c.tag===18).length}例；03专题引用相同作品，不重复存图。${catalog.cases.filter(c=>c.tags.length>1).length}件作品设有跨标签入口，全部引用唯一CASE，不增加独立作品计数。所有新增分析均先看图；来源元数据与实际查看副本指纹随档登记。局部转录不冒称完整原始数据。
 
 ${table(['全局ID','作品','主逻辑','检索标签'],catalog.cases.map(c=>[c.id,`[${c.title}](${link(indexPath,overview(c))})`,c.logic,c.tags.map(t=>String(t).padStart(2,'0')).join('、')]))}
 
