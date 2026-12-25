@@ -1,0 +1,34 @@
+[P1 固定风格]
+风格本体与立场: 扁平图解式参考页，以标题、分类和微型图释组织信息；不推定物理媒介、年代、软件或作者立场。。造型与线质: 几何简化轮廓、细描边与少量平涂，直线、折线和平滑曲线并用，箭头常为开放折角形；字体接近Arial／Helvetica，粗直立主标签配轻斜体次标签，确切字库未鉴定。。边缘控制: 形状边界总体明确，栅格抗锯齿略软，没有显著丢失边；避免水彩渗边和烟雾式消散。。完成度分配: 标题、图标和文字均完整呈现，差别主要是尺度与复杂度，不采用中心精绘、外围草稿化。。媒介与肌理: 高明度哑光数字表面，只有轻微像素与色面起伏；未见可辨纸纤维、网点或套印错位证据。。通用主体融入规则: 物象压缩为独立简化小图，多数正向呈现；保留识别轮廓，不补真实环境、景深或人物情节。
+
+[P2 可替换主题与适配]
+核心主体: {{核心主体}}；状态动作: {{状态动作}}；环境场域: {{环境场域}}；焦点细节: {{焦点细节}}；准确文案: {{准确文案}}；目标版式: {{目标版式}}；画幅比例: {{比例}}；系列内容锚点: 当前只生成通用母版，没有指定新的主题或系列身份。按给定类别与状态分配颜色；参考色提供形式约束，不把局部强调色强制为全图统一数据语义。。新内容仍用细描边和简化平涂表示，不因主体材质添加照片反光或厚重纹理。。保留窄侧栏和宽矩阵的关系；密度受准确文案与可读性约束，不补未知量值。。突出给定内容的辨识轮廓和准确标签，保持细线与简化填色；不声称跨题材迁移已经验证。
+
+[P3 固定光色空间与禁令]
+色彩语法: 暖白底#FBF8F3、深蓝标题#194164，浅彩面承担分类，少量较饱和色用于编号和局部图示；净色占比未测定。。光线逻辑: 近乎平光，无明确统一的场景光源或投影方向，局部色面只有轻微明暗起伏。。构图与空间: 窄分类侧栏配宽内容矩阵；参考图为六个横模块和五列小图标签，换题时行列数由独立版式内容决定。。尺度关系: 主标题与微型图释形成显著尺度差，没有中央主角插画；不把图形大小自动当作量值。。信息密度: 高密度目录阵列，小图与双层标签重复，单元之间保留间隔和细分隔线；浅底面积不等于负空间。。视觉锚点: 深蓝反白大标题是首眼锚点候选，其次为左侧彩色编号；这是版面推断，不是眼动实测。。张力关系: 深色横条对浅色大底，大标题对微型标签，规则网格对弯曲箭头，淡色面对饱和小色块。。调色板：dominant #FBF8F3 净色占比未测定, secondary #194164 净色占比未测定, accent #EEF1DC 净色占比未测定, accent #FEE9CC 净色占比未测定, accent #D3E3F0 净色占比未测定, accent #EEE1EA 净色占比未测定, accent #CDDDDD 净色占比未测定, accent #FADBE1 净色占比未测定, accent #4A9331 净色占比未测定, accent #E28908 净色占比未测定, accent #11538C 净色占比未测定, accent #865892 净色占比未测定, accent #0F9291 净色占比未测定, accent #E56178 净色占比未测定, accent #5FA347 净色占比未测定, accent #DA4B3E 净色占比未测定, accent #FAA93D 净色占比未测定, accent #6DA8D9 净色占比未测定, accent #8275AD 净色占比未测定, secondary #BCBBB6 净色占比未测定, secondary #13120E 净色占比未测定, secondary #F5FAFC 净色占比未测定, secondary #253B5F 净色占比未测定, accent #FDD67E 净色占比未测定, accent #FAD678 净色占比未测定。留白面积：未测定，不推测；主体面积：未测定，不推测；色温：未测定 K。。禁止：写实摄影、3D渲染、塑料光泽、强戏剧照明、投影、霓虹；厚重纸纤维、旧纸污渍、水彩渗边、套印错位；装饰衬线、书法、词云、放射版式、巨大中心插画；不一致线宽、立体渐变、过量装饰、虚构数值单位、乱码与扭曲图表
+
+[P1 LOCKED STYLE]
+Identity and stance: A flat diagrammatic reference page organized by headings, categories and miniature explanations; do not infer physical medium, period, software or authorial intent.
+Shape and stroke: Simplified geometric contours, thin outlines and sparse flat fills combine straight, angular and smoothly curved lines with open angled arrowheads; Arial/Helvetica-like sans serif pairs bold upright primary labels with lighter italic secondary labels, without identifying an exact font file.
+Edge hierarchy: Mostly definite shape boundaries with mildly softened raster antialiasing and no prominent lost edges; avoid watercolor bleeding or smoky dissolution.
+Finish allocation: Headings, glyphs and labels are consistently finished; differences concern scale and complexity rather than a polished center and sketch-like periphery.
+Medium and texture: A high-key matte digital surface with slight pixel and tonal variation; no identifiable paper fibers, halftone dots or print misregistration are established.
+Subject integration: Objects become isolated simplified glyphs, mostly shown frontally; retain identifying contours without adding realistic environments, depth of field or character narratives.
+
+[P2 REPLACEABLE THEME AND ADAPTATION]
+subject: {{SUBJECT}}; action: {{ACTION}}; environment: {{ENVIRONMENT}}; detail: {{DETAIL}}; text: {{TEXT}}; layout: {{LAYOUT}}; aspect_ratio: {{ASPECT_RATIO}}; series_anchor: A reusable template only; no new theme or series identity is specified
+Assign colors using supplied categories and states; reference colors constrain form without forcing local accents into a universal data meaning.
+Render supplied content with thin outlines and simplified flat fills rather than adding photographic reflections or heavy textures for its material.
+Preserve the narrow-sidebar and wide-matrix relationship; exact wording and legibility constrain density, without filling unknown values.
+Prioritize the supplied content’s identifying contours and exact labels using thin outlines and simplified fills; do not claim that cross-topic transfer has been verified.
+
+[P3 LOCKED COLOR SPACE AND GUARDS]
+Color grammar: Warm off-white ground #FBF8F3 and a deep navy header #194164, with pale category panels and small saturated index or glyph accents; net color shares are unmeasured.
+Lighting logic: Nearly flat lighting, without a clear unified scene light or cast-shadow direction, with only slight tonal variation within color fields.
+Composition and space: Narrow category sidebars beside wide content matrices; the reference uses six horizontal modules and five glyph-label columns, while adapted row and column counts belong to the separate content layout.
+Scale relations: A strong scale difference separates the headline from miniature explanations, without a central hero illustration; glyph size is not automatically a quantitative value.
+Information density: A dense reference grid repeats glyphs and paired label tiers, preserving cell gaps and thin separators; light-ground area is not equivalent to negative space.
+Visual anchors: The reversed headline on navy is the candidate first anchor, followed by colored sidebar indices; this is a layout inference, not an eye-tracking result.
+Visual tension: Dark header versus light ground, large headline versus micro labels, rigid grid versus curved arrows, and pale panels versus small saturated accents.
+Palette: dominant #FBF8F3 net color share unmeasured, secondary #194164 net color share unmeasured, accent #EEF1DC net color share unmeasured, accent #FEE9CC net color share unmeasured, accent #D3E3F0 net color share unmeasured, accent #EEE1EA net color share unmeasured, accent #CDDDDD net color share unmeasured, accent #FADBE1 net color share unmeasured, accent #4A9331 net color share unmeasured, accent #E28908 net color share unmeasured, accent #11538C net color share unmeasured, accent #865892 net color share unmeasured, accent #0F9291 net color share unmeasured, accent #E56178 net color share unmeasured, accent #5FA347 net color share unmeasured, accent #DA4B3E net color share unmeasured, accent #FAA93D net color share unmeasured, accent #6DA8D9 net color share unmeasured, accent #8275AD net color share unmeasured, secondary #BCBBB6 net color share unmeasured, secondary #13120E net color share unmeasured, secondary #F5FAFC net color share unmeasured, secondary #253B5F net color share unmeasured, accent #FDD67E net color share unmeasured, accent #FAD678 net color share unmeasured. Negative space: unmeasured; do not invent; subject area: unmeasured; do not invent; temperature: unmeasured K.
+Avoid: photorealism, 3D rendering, glossy plastic, dramatic lighting, cast shadows, neon glow; heavy paper fibers, grunge stains, watercolor bleeding, print misregistration; ornate serif lettering, calligraphy, word clouds, radial layouts, giant central illustrations; inconsistent stroke weights, volumetric gradients, excessive decoration, invented values or units, garbled text, distorted charts

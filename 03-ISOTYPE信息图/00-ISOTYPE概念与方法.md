@@ -43,3 +43,8 @@ ISOTYPE 不等于所有象形图，不等于 ISO 标准图标。单个图标可�
 [ISO-06](./03-案例研究/ISO-06-our-jobs-change.md)每枚代表10个百分点，不能按固定人数读；[ISO-07](./03-案例研究/ISO-07-population-and-live-stock.md)每枚500万，每一美国展示组只计一次。未注明分数的残缺符号只给区间，完整单位复算仍不是L0原始记录。
 
 方法相似与作者谱系分别判断：Our Jobs Change图面署名Pictograph Corporation，不改署纽拉特；Population and Live Stock归属按九州大学研究图注登记。统计期、出版年和收到图像日期分列。
+
+
+## 2026-12-08｜IELTS词汇参考页
+
+[02-CASE-0003](../02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0003-writing-task-1-vocabulary-ielts/00-案例概览与原图来源.md)的重复人形没有单位说明，且The most改变尺寸；只记ISOTYPE-inspired形式边界，不能补每枚代表人数。本次不新增第八件历史／方法级ISOTYPE研究案例，不重复存图。

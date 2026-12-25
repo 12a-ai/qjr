@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewDate": "2026-12-03",
+  "reviewDate": "2026-12-08",
   "counting": "13原则×2例；正例与边界反例均可登记。同一教材的两个条件标明同源，不称两项独立实验。",
   "entries": [
     {
@@ -714,6 +714,79 @@
         "filename": "title-12.png",
         "cache": "本地研究缓存不入库；哈希指上述实际查看副本，不冒充原始文件哈希"
       }
+    }
+  ],
+  "crossCaseReferences": [
+    {
+      "canonicalCaseId": "02-CASE-0003",
+      "analysisFile": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0003-writing-task-1-vocabulary-ielts/07-Gestalt分析.md",
+      "viewedAt": "2026-12-08",
+      "viewEvidence": {
+        "kind": "已实际查看整幅用户附件并逐区放大",
+        "scope": "整幅及局部；原文、图形、测量与推断分别登记",
+        "sha256": "77cd0a8afb326336cefff5b07aaf272b2845227bf55d61be88ead4665da1c6c8",
+        "width": 1024,
+        "height": 1536,
+        "filename": "WRITING-TASK-1-VOCABULARY-IELTS.png",
+        "cache": "SHA对应本案原样附件；放大观察副本不重复存档"
+      },
+      "ruleReferences": [
+        {
+          "rule": 1,
+          "ruleFile": "G01-接近律.md",
+          "observation": "图标与双语标签的邻近配对；第5区长句与末列换行的串读候选",
+          "status": "支持线索＋风险候选"
+        },
+        {
+          "rule": 2,
+          "ruleFile": "G02-相似律.md",
+          "observation": "徽章、字形和小图模板重复；相似蓝色不能跨小图认作统一状态",
+          "status": "支持线索＋边界"
+        },
+        {
+          "rule": 3,
+          "ruleFile": "G03-共同区域.md",
+          "observation": "完整圆角模块将六类成员分区，行线继续分隔",
+          "status": "支持线索"
+        },
+        {
+          "rule": 4,
+          "ruleFile": "G04-元素连接.md",
+          "observation": "折线节点和Process内部连线；没有跨六区的流程关系",
+          "status": "局部支持＋边界"
+        },
+        {
+          "rule": 5,
+          "ruleFile": "G05-一致连接.md",
+          "observation": "连通标题底和侧栏色面形成单位；分离同色人形不等于一致连接",
+          "status": "支持线索＋边界"
+        },
+        {
+          "rule": 6,
+          "ruleFile": "G06-良好连续.md",
+          "observation": "小图内曲线和折线连续，不据此制造全图连续故事",
+          "status": "局部支持＋边界"
+        },
+        {
+          "rule": 7,
+          "ruleFile": "G07-闭合律.md",
+          "observation": "大多数边界本已完整，不能把框当成残缺补全；无缺口串联六区",
+          "status": "不适用／误套边界"
+        },
+        {
+          "rule": 8,
+          "ruleFile": "G08-对称性.md",
+          "observation": "图形体量与色彩重量作非镜像分配；不是几何镜像证明",
+          "status": "重量分析；非受众实测"
+        },
+        {
+          "rule": 12,
+          "ruleFile": "G12-图底组织.md",
+          "observation": "深字浅底、白标题深蓝底、弱灰结构线",
+          "status": "支持线索；实际可读性未实测"
+        }
+      ],
+      "counting": "一件已存在作品的跨库专题链接；不新增独立作品，不冒称九项实验，原26份样本口径不变"
     }
   ]
 }

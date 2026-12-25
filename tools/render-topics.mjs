@@ -2,9 +2,10 @@ import {readFile,writeFile,mkdir,readdir} from 'node:fs/promises';
 import {dirname,relative,resolve} from 'node:path';
 const root=resolve('.');
 const cs=JSON.parse(await readFile('tools/case-catalog.json','utf8')).cases;
-const gs=JSON.parse(await readFile('tools/gestalt-catalog.json','utf8')).entries;
+const gestaltCatalog=JSON.parse(await readFile('tools/gestalt-catalog.json','utf8'));
+const gs=gestaltCatalog.entries,crossRefs=gestaltCatalog.crossCaseReferences??[];
 const tags=(await readdir('02-信息图形类型案例',{withFileTypes:true})).filter(d=>d.isDirectory()).map(d=>d.name).sort();
-const overview=c=>`02-信息图形类型案例/${tags[c.tag-1]}/CASE-${String(c.number).padStart(4,'0')}-${c.slug}/00-案例概览与原图来源.md`;
+const overview=c=>`${c.caseDirectory??`02-信息图形类型案例/${tags[c.tag-1]}/CASE-${String(c.number).padStart(4,'0')}-${c.slug}`}/00-案例概览与原图来源.md`;
 const rel=(from,to)=>{let p=relative(dirname(resolve(root,from)),resolve(root,to)).replaceAll('\\','/');return p.startsWith('.')?p:'./'+p;};
 const put=async(p,s)=>{await mkdir(dirname(p),{recursive:true});await writeFile(p,s.trimEnd()+'\n');};
 for(const e of gs){
@@ -40,6 +41,7 @@ ${e.change}
 const p='04-Gestalt视觉组织原则/02-案例分析/README.md';
 let text='# Gestalt案例分析｜13项各2例\n\n2026-12-03收录26份先看图再分析的档案。真实作品引用02唯一CASE；纯知觉示例直接在本专题登记。出版社演示的两个条件分别标明正例或边界反例，不称两项独立研究；动画保留原GIF外链和帧信息。没有受众实验结果。\n\n| 原则 | 例1 | 例2 |\n|---|---|---|\n';
 for(let n=1;n<=13;n++){const es=gs.filter(e=>e.rule===n);text+=`| G${String(n).padStart(2,'0')} ${es[0].ruleName} | ${es.map(e=>`[${e.title}](./${e.id}-${e.key}.md)`).join(' | ')} |\n`;}
+if(crossRefs.length)text+='\n## 已确认的跨库补充案例\n\n| 案例ID | 对应本地原则 | 专题入口 | 计数与证据边界 |\n|---|---|---|---|\n'+crossRefs.map(e=>`| ${e.canonicalCaseId} | ${e.ruleReferences.map(r=>'G'+String(r.rule).padStart(2,'0')).join('、')} | [唯一专题分析](${rel(p,e.analysisFile)}) | ${e.counting} |`).join('\n')+'\n';
 await put(p,text+'\n[概念总览](../00-概念与规则总览.md)｜[机器登记](../../tools/gestalt-catalog.json)');
 for(let n=1;n<=13;n++){
  const es=gs.filter(e=>e.rule===n),f='04-Gestalt视觉组织原则/01-规则定义/'+es[0].ruleFile;
@@ -49,6 +51,8 @@ for(let n=1;n<=13;n++){
 }
 const iso=cs.filter(c=>c.tag===18),isoIndex='03-ISOTYPE信息图/03-案例研究/README.md';
 await put(isoIndex,`# ISOTYPE真实案例研究｜${iso.length}例\n\n${iso.length}件作品均已查看原图，图像和基础数据只在02唯一CASE登记；本专题研究转译，不复制存图。用户新提供的《Our Jobs Change》和《Population and Live Stock》分别为ISO-06与ISO-07。\n\n| ID | 作品与转译入口 | 研究重点 |\n|---|---|---|\n`+iso.map((c,i)=>`| ISO-${String(i+1).padStart(2,'0')} | [${c.title}](./ISO-${String(i+1).padStart(2,'0')}-${c.key}.md) | ${c.iso} |`).join('\n')+'\n\n婚姻图、就业结构图及人口牲畜图使用明确单位；就业结构为百分比，人口牲畜为绝对数量。道路和饮水图研究非统计语义；人体投影图讨论规则边界；世界贸易图保留未读清的图例缺口。残缺图符无明确分数时仅给区间，不将任何图示复算冒称L0历史原始表。');
+const inspired=cs.filter(c=>c.relatedStudies?.isotype?.kind==='inspired');
+if(inspired.length){const previous=await readFile(isoIndex,'utf8');await put(isoIndex,previous+'\n## 形式借鉴边界索引\n\n| 关联CASE | 类别 | 分析入口 | 边界 |\n|---|---|---|---|\n'+inspired.map(c=>`| ${c.id} | ISOTYPE-inspired | [图符分析](${rel(isoIndex,dirname(overview(c))+'/'+c.relatedStudies.isotype.analysisFile)}) | 不计为新增历史／方法级案例；原图只存02 |`).join('\n'));}
 for(const [i,c] of iso.entries()){
  const p=`03-ISOTYPE信息图/03-案例研究/ISO-${String(i+1).padStart(2,'0')}-${c.key}.md`;
  await put(p,`# ISO-${String(i+1).padStart(2,'0')}｜${c.title}

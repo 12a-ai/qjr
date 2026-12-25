@@ -3,6 +3,23 @@ import {resolve,dirname} from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {createHash} from 'node:crypto';
 
+const wheelAxes=[['抽象','模拟'],['实用','修饰'],['致密','稀疏'],['多维','一维'],['创新','通用'],['简洁','冗余']];
+export function validateHumanWheel(wheel){
+ const errors=[];
+ if(!wheel?.source?.trim()||!/^\d{4}-\d{2}-\d{2}$/.test(wheel?.confirmedDate??''))errors.push('human wheel requires explicit source and confirmation date');
+ if(!/^[^/\\]+\.csv$/.test(wheel?.csvFile??''))errors.push('human wheel requires safe CSV filename');
+ const rows=wheel?.ratings??[];
+ if(rows.length!==12)errors.push('human wheel requires 12 independent endpoints');
+ const seen=new Set();
+ for(const r of rows){
+  const key=`${r.axis}-${r.side}`,side=['左端','右端'].indexOf(r.side);
+  if(seen.has(key))errors.push('human wheel duplicate endpoint');seen.add(key);
+  if(!Number.isInteger(r.axis)||r.axis<1||r.axis>6||side<0||wheelAxes[r.axis-1]?.[side]!==r.endpoint)errors.push('human wheel invalid endpoint identity');
+  if(!Number.isInteger(r.score)||r.score<1||r.score>5)errors.push('human wheel score outside 1–5');
+ }
+ return errors;
+}
+
 export function validateCatalog(catalog,gestalt){
  const errors=[],seenIds=new Set(),seenWorks=new Set(),cases=catalog.cases??[],entries=gestalt.entries??[];
  for(const c of cases){
@@ -15,6 +32,8 @@ export function validateCatalog(catalog,gestalt){
   if(c.datasetLevel!=='L1')errors.push(name+': image transcription must be L1');
   if(!/^\d{2}-CASE-\d{4}$/.test(c.id)||c.id!==String(c.tag).padStart(2,'0')+'-CASE-'+String(c.number).padStart(4,'0'))errors.push(name+': malformed global ID');
   if(!/^[a-z0-9-]+$/.test(c.slug))errors.push(name+': unsafe slug');
+  if(c.caseDirectory&&(!c.caseDirectory.startsWith(`02-信息图形类型案例/${String(c.tag).padStart(2,'0')}-`)||c.caseDirectory.split('/').length!==4||!c.caseDirectory.endsWith(`/案例/CASE-${String(c.number).padStart(4,'0')}-${c.slug}`)||c.caseDirectory.includes('..')||c.caseDirectory.includes('\\')))errors.push(name+': unsafe case directory');
+  if(c.humanWheel)errors.push(...validateHumanWheel(c.humanWheel).map(s=>name+': '+s));
   if(!Array.isArray(c.tags)||!c.tags.includes(c.tag)||new Set(c.tags).size!==c.tags.length||c.tags.some(t=>!Number.isInteger(t)||t<1||t>18))errors.push(name+': invalid tags');
   if(!Array.isArray(c.data)||!c.data.length)errors.push(name+': missing transcription');
   if(!Array.isArray(c.observations)||c.observations.length<3||c.observations.some(s=>typeof s!=='string'||!s.trim()))errors.push(name+': missing actual observations');
@@ -51,7 +70,7 @@ export async function checkRepository(root){
  const errors=validateCatalog(cat,g),tags=(await readdir(resolve(root,'02-信息图形类型案例'),{withFileTypes:true})).filter(d=>d.isDirectory()).map(d=>d.name).sort();
  let csvRows=0;
  for(const c of cat.cases){
-  const base=resolve(root,'02-信息图形类型案例',tags[c.tag-1],`CASE-${String(c.number).padStart(4,'0')}-${c.slug}`);
+  const base=c.caseDirectory?resolve(root,c.caseDirectory):resolve(root,'02-信息图形类型案例',tags[c.tag-1],`CASE-${String(c.number).padStart(4,'0')}-${c.slug}`);
   for(const file of ['00-案例概览与原图来源.md','01-基础逻辑分析.md','02-基础数据集.md','02-基础数据集.csv','03-统计图形分析.md','04-视觉编码分析.md','05-视觉叙事分析.md','08-信息轮盘测定.md',...(c.iso?['06-ISOTYPE转译分析.md']:[])]){
    try{const s=await readFile(resolve(base,file),'utf8');if(/undefined|\[object Object\]/.test(s))errors.push(c.id+': unresolved value in '+file);}
    catch{errors.push(c.id+': missing '+file);}
@@ -69,7 +88,18 @@ export async function checkRepository(root){
   }
   csvRows+=csv.length;
   const wheel=await readFile(resolve(base,'08-信息轮盘测定.md'),'utf8');
-  if((wheel.match(/\| 待实测 \|/g)??[]).length!==12)errors.push(c.id+': wheel must retain 12 unperformed human ratings');
+  if(c.humanWheel){
+   try{
+    const csv=parseCsv(await readFile(resolve(base,c.humanWheel.csvFile),'utf8')),heads=csv.shift();
+    const rows=csv.map(r=>Object.fromEntries(heads.map((h,i)=>[h,r[i]])));
+    if(rows.length!==12)errors.push(c.id+': human wheel CSV needs 12 rows');
+    for(const r of c.humanWheel.ratings){
+     const matches=rows.filter(x=>Number(x.axis_no)===r.axis&&x.side===r.side);
+     if(matches.length!==1||matches[0].endpoint!==r.endpoint||Number(matches[0].score)!==r.score||Number(matches[0].scale_min)!==1||Number(matches[0].scale_max)!==5||matches[0].confirmed_date!==c.humanWheel.confirmedDate||!matches[0].source_text?.trim()||!matches[0].source_type?.includes('用户'))errors.push(c.id+': human wheel CSV mismatch '+r.axis+r.side);
+     if(!wheel.includes(`| ${r.axis} | ${r.side}：${r.endpoint} | ${r.score} |`))errors.push(c.id+': human wheel Markdown mismatch '+r.axis+r.side);
+    }
+   }catch{errors.push(c.id+': missing or invalid human wheel CSV');}
+  }else if((wheel.match(/\| 待实测 \|/g)??[]).length!==12)errors.push(c.id+': wheel must retain 12 unperformed human ratings');
  }
  const isoDir=resolve(root,'03-ISOTYPE信息图/03-案例研究');
  if((await readdir(isoDir)).filter(f=>/^ISO-\d+/.test(f)).length<5)errors.push('ISOTYPE topic lacks 5 studies');

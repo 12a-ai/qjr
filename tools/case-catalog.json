@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewDate": "2026-12-07",
+  "reviewDate": "2026-12-08",
   "referenceCommit": "013bf1dfa7b057f674afe559116db695df2c7d24",
   "cases": [
     {
@@ -6060,6 +6060,753 @@
         "04-视觉编码分析.md": "# 16-CASE-0003｜视觉编码与排版\n\n| 通道 | 实际查看的证据 |\n|---|---|\n| 字母身份与相对顺序 | A—Z按视觉带依次展开；错落不是数值排名。 |\n| 体块、线框与拆分方向 | 实心面、透明外框、螺钉和引线显示构形关系；不代表有尺寸约束的CAD模型。 |\n| 色彩与表面纹理 | 浅蓝灰、黑、白及点状渐变区分面与厚度；无量值或统计类别图例。 |\n\n## 色彩职能与文字角色\n\nC1近白底；C2浅线框；C3黑色实体面与浅蓝灰主面形成视觉重心；C4未见数量／类别色标；C5引线、虚线、紧固件和零星说明字。蓝灰、黑、白用于表面分层和系列一致性，不擅自赋予真实材质。 C1—C5是颜色职能，与数据L0—L3分开。\n\n同一系列包含不同字形骨架，几何块体、细线轮廓、衬线外观与狭长字形并置；作者文字提及喜爱的字体和汽车手册。附件没有逐项字体名，未凭外形猜字库、字号或字重。\n\nT1整幅标题未出现在当前附件；大字母充当条目主入口，不能无依据补出原稿标题。T5人物／字母标签、T6短说明和T7字体或变体注释按实际出现登记；第二图大部分单项没有外部名称文字。未测HEX、真实字号、字重、印刷尺寸或像素面积。\n\n## 设计改进\n\n以轻量字母标签或行入口支持扫读，保留主轮廓并降低分离层对识别的干扰；如要说明构形步骤，需另给步骤序号，不能让读者猜引线方向。 为字母、字形变体与示意部件分别设ID；用字母顺序支持查阅，以爆炸关系说明构形，不把透视、引线或紧固件当真实工程参数。\n\n这些是建议；未重绘原图或生成新图，也未声称风格视觉还原已通过。\n",
         "05-视觉叙事分析.md": "# 16-CASE-0003｜检索路径与视觉叙事\n\n1. 远看识别A—Z系列及蓝灰／黑白的统一工艺，再按字母顺序找到目标。\n2. 近看实心字形、分离面、引线及连接件如何对应，区分主字母与同项附加层。\n\n整幅采用“字母序列＋可独立阅读的小项”。远观辨识26字母系列，中层比较实体与线框，近读螺钉、引线和少量变体标签。阅读的“先找字母—再看拆解”是注意顺序，不等于真实装配顺序。\n\n形态主要承担字形身份与分层说明，字母次序支持浏览；缺少外部名词和长注释使它更接近字形标本集。可补说明，但不能给现有插画编造工程数据。\n\n本次没有理解、5分钟或2周记忆测验，也没有检索速度比较；信息轮盘十二极继续留为待实测。\n\n[检索逻辑](./01-基础逻辑分析.md)｜[实际数据](./02-基础数据集.md)｜[视觉叙事系统](../../../09-视觉叙事系统/README.md)\n",
         "07-Gestalt视觉组织分析.md": "# 16-CASE-0003｜Gestalt图面观察\n\n| 原则 | 图面依据 | 解释及限制 |\n|---|---|---|\n| G07闭合律 | A、O、X、Y等主轮廓在分离面之间仍可被补成字母 | 可作为闭合补全的观察材料；本次没有识别率实验 |\n| G06良好连续 | 细引线和轴线将分离层、盖板及螺钉对齐 | 有助理解对应位置，不自动给出装配先后或运动轨迹 |\n| G02相似律 | 各项重复蓝灰实体面、黑色侧面、线框与点纹 | 形成系列语法，不能从同色判定真实材质完全相同 |\n\n这是实际附件的观察与方法分析，未做知觉实验，不改动04专题26份分析的计数。静态引线和错层不证明共同命运或同步运动；元素连接也不自动等于融合的一致连接。\n\n[原图](./00-案例概览与原图来源.md)｜[Gestalt方法](../../../04-Gestalt视觉组织原则/README.md)\n"
+      }
+    },
+    {
+      "key": "writing-task-1-vocabulary-ielts",
+      "title": "WRITING TASK 1 VOCABULARY (IELTS)",
+      "tag": 2,
+      "number": 3,
+      "id": "02-CASE-0003",
+      "slug": "writing-task-1-vocabulary-ielts",
+      "caseDirectory": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0003-writing-task-1-vocabulary-ielts",
+      "tags": [
+        2,
+        6
+      ],
+      "logic": "编目型",
+      "author": "图面未提供",
+      "year": "图面未提供",
+      "sourceUrl": "图面未提供；用户原始附件见本案00",
+      "sourceTitle": "用户附件：codex-clipboard-6d542637-a8a4-4697-8086-9856b42cf42d.png",
+      "rights": "用户提供并要求本地整理的研究附件；作者和公开转载许可未核实，不声称开放许可",
+      "imageFile": "WRITING-TASK-1-VOCABULARY-IELTS.png",
+      "viewedAt": "2026-12-08",
+      "datasetLevel": "L1",
+      "observations": [
+        "六个内容类目各自收录双语词条，第1区15组，其余各10组，共65组。",
+        "图表形态为词义或类型示意，未给可核验统计量值与比例尺。",
+        "重复人形缺单位说明；颜色与尺寸的局部歧义保留，不从图形反算统计值。"
+      ],
+      "data": [
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Increase",
+          "entry_vi": "Tăng",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Rise",
+          "entry_vi": "Tăng lên",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Grow",
+          "entry_vi": "Tăng trưởng",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Go up",
+          "entry_vi": "Tăng",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Climb",
+          "entry_vi": "Tăng nhanh",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Decrease",
+          "entry_vi": "Giảm",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Fall",
+          "entry_vi": "Giảm xuống",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Decline",
+          "entry_vi": "Suy giảm",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Go down",
+          "entry_vi": "Giảm",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Drop",
+          "entry_vi": "Giảm mạnh",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Stabilize",
+          "entry_vi": "Ổn định",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Remain stable",
+          "entry_vi": "Giữ ổn định",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Fluctuate",
+          "entry_vi": "Dao động",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Vary",
+          "entry_vi": "Thay đổi",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 1,
+          "section_en": "TRENDS",
+          "entry_en": "Level off",
+          "entry_vi": "Ổn định ở mức",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 2,
+          "section_en": "COMPARISON",
+          "entry_en": "Higher than",
+          "entry_vi": "Cao hơn",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": ">"
+        },
+        {
+          "section_no": 2,
+          "section_en": "COMPARISON",
+          "entry_en": "Lower than",
+          "entry_vi": "Thấp hơn",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "<"
+        },
+        {
+          "section_no": 2,
+          "section_en": "COMPARISON",
+          "entry_en": "The same as",
+          "entry_vi": "Bằng với",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "="
+        },
+        {
+          "section_no": 2,
+          "section_en": "COMPARISON",
+          "entry_en": "Similar to",
+          "entry_vi": "Tương tự",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 2,
+          "section_en": "COMPARISON",
+          "entry_en": "Different from",
+          "entry_vi": "Khác với",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 2,
+          "section_en": "COMPARISON",
+          "entry_en": "More than",
+          "entry_vi": "Nhiều hơn",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": ">"
+        },
+        {
+          "section_no": 2,
+          "section_en": "COMPARISON",
+          "entry_en": "Less than",
+          "entry_vi": "Ít hơn",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "<"
+        },
+        {
+          "section_no": 2,
+          "section_en": "COMPARISON",
+          "entry_en": "Equal to",
+          "entry_vi": "Bằng",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "="
+        },
+        {
+          "section_no": 2,
+          "section_en": "COMPARISON",
+          "entry_en": "A ... compared to B",
+          "entry_vi": "A ... so với B",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "vs"
+        },
+        {
+          "section_no": 2,
+          "section_en": "COMPARISON",
+          "entry_en": "Compared with",
+          "entry_vi": "So với",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 3,
+          "section_en": "KEY FEATURES",
+          "entry_en": "The highest",
+          "entry_vi": "Cao nhất",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 3,
+          "section_en": "KEY FEATURES",
+          "entry_en": "The lowest",
+          "entry_vi": "Thấp nhất",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 3,
+          "section_en": "KEY FEATURES",
+          "entry_en": "The largest",
+          "entry_vi": "Lớn nhất",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 3,
+          "section_en": "KEY FEATURES",
+          "entry_en": "The smallest",
+          "entry_vi": "Nhỏ nhất",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 3,
+          "section_en": "KEY FEATURES",
+          "entry_en": "The most",
+          "entry_vi": "Nhiều nhất",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 3,
+          "section_en": "KEY FEATURES",
+          "entry_en": "The least",
+          "entry_vi": "Ít nhất",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 3,
+          "section_en": "KEY FEATURES",
+          "entry_en": "The majority",
+          "entry_vi": "Phần lớn",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 3,
+          "section_en": "KEY FEATURES",
+          "entry_en": "A majority of",
+          "entry_vi": "Phần lớn",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 3,
+          "section_en": "KEY FEATURES",
+          "entry_en": "Account for",
+          "entry_vi": "Chiếm, chiếm tỷ lệ",
+          "numeric_value": "图面未提供",
+          "unit_text": "%",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 3,
+          "section_en": "KEY FEATURES",
+          "entry_en": "Make up",
+          "entry_vi": "Chiếm, tạo thành",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 4,
+          "section_en": "QUANTIFIERS",
+          "entry_en": "Slightly",
+          "entry_vi": "Một chút",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 4,
+          "section_en": "QUANTIFIERS",
+          "entry_en": "Gradually",
+          "entry_vi": "Dần dần",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 4,
+          "section_en": "QUANTIFIERS",
+          "entry_en": "Steadily",
+          "entry_vi": "Ổn định, đều đặn",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 4,
+          "section_en": "QUANTIFIERS",
+          "entry_en": "Significantly",
+          "entry_vi": "Đáng kể",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 4,
+          "section_en": "QUANTIFIERS",
+          "entry_en": "Sharply",
+          "entry_vi": "Tăng/giảm mạnh",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 4,
+          "section_en": "QUANTIFIERS",
+          "entry_en": "Nearly",
+          "entry_vi": "Gần như",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "≈"
+        },
+        {
+          "section_no": 4,
+          "section_en": "QUANTIFIERS",
+          "entry_en": "Almost",
+          "entry_vi": "Gần như",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "≈"
+        },
+        {
+          "section_no": 4,
+          "section_en": "QUANTIFIERS",
+          "entry_en": "Just over",
+          "entry_vi": "Hơn một chút",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "1+"
+        },
+        {
+          "section_no": 4,
+          "section_en": "QUANTIFIERS",
+          "entry_en": "Just under",
+          "entry_vi": "Dưới một chút",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "1−"
+        },
+        {
+          "section_no": 4,
+          "section_en": "QUANTIFIERS",
+          "entry_en": "Around",
+          "entry_vi": "Khoảng",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 5,
+          "section_en": "USEFUL PHRASES",
+          "entry_en": "It can be seen that...",
+          "entry_vi": "Có thể thấy rằng...",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 5,
+          "section_en": "USEFUL PHRASES",
+          "entry_en": "It is clear that...",
+          "entry_vi": "Rõ ràng là...",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 5,
+          "section_en": "USEFUL PHRASES",
+          "entry_en": "Overall,...",
+          "entry_vi": "Nhìn chung,...",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 5,
+          "section_en": "USEFUL PHRASES",
+          "entry_en": "In general,...",
+          "entry_vi": "Nhìn chung,...",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 5,
+          "section_en": "USEFUL PHRASES",
+          "entry_en": "As can be seen...",
+          "entry_vi": "Như có thể thấy...",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 5,
+          "section_en": "USEFUL PHRASES",
+          "entry_en": "This chart shows...",
+          "entry_vi": "Biểu đồ này cho thấy...",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 5,
+          "section_en": "USEFUL PHRASES",
+          "entry_en": "The graph illustrates...",
+          "entry_vi": "Biểu đồ minh họa...",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 5,
+          "section_en": "USEFUL PHRASES",
+          "entry_en": "There is a clear trend of...",
+          "entry_vi": "Có xu hướng rõ ràng về...",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 5,
+          "section_en": "USEFUL PHRASES",
+          "entry_en": "Figure(s) show(s) that...",
+          "entry_vi": "Số liệu cho thấy rằng...",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 5,
+          "section_en": "USEFUL PHRASES",
+          "entry_en": "Over the period shown,...",
+          "entry_vi": "Trong giai đoạn được hiển thị,...",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 6,
+          "section_en": "TYPES OF CHARTS",
+          "entry_en": "Line graph",
+          "entry_vi": "Biểu đồ đường",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 6,
+          "section_en": "TYPES OF CHARTS",
+          "entry_en": "Bar chart",
+          "entry_vi": "Biểu đồ cột",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 6,
+          "section_en": "TYPES OF CHARTS",
+          "entry_en": "Pie chart",
+          "entry_vi": "Biểu đồ tròn",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 6,
+          "section_en": "TYPES OF CHARTS",
+          "entry_en": "Table",
+          "entry_vi": "Bảng biểu",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 6,
+          "section_en": "TYPES OF CHARTS",
+          "entry_en": "Map",
+          "entry_vi": "Bản đồ",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 6,
+          "section_en": "TYPES OF CHARTS",
+          "entry_en": "Process",
+          "entry_vi": "Quy trình",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 6,
+          "section_en": "TYPES OF CHARTS",
+          "entry_en": "Diagram",
+          "entry_vi": "Sơ đồ",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 6,
+          "section_en": "TYPES OF CHARTS",
+          "entry_en": "Mixed chart",
+          "entry_vi": "Biểu đồ kết hợp",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 6,
+          "section_en": "TYPES OF CHARTS",
+          "entry_en": "Area chart",
+          "entry_vi": "Biểu đồ miền",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        },
+        {
+          "section_no": 6,
+          "section_en": "TYPES OF CHARTS",
+          "entry_en": "Scatter plot",
+          "entry_vi": "Biểu đồ phân tán",
+          "numeric_value": "图面未提供",
+          "unit_text": "图面未提供",
+          "symbol_text": "图面未提供"
+        }
+      ],
+      "stats": "无可核验定量统计图形；借用柱、折、饼、散点等形式；不从几何大小反算数值。",
+      "lesson": "内容类目决定编目归属；图表外形不等于量化统计，双语和图释不自动等于多维分析。",
+      "typography": "视觉近似Arial／Helvetica系；字族未鉴定。字高、HEX、区域估算与对比作为L3单独保存。",
+      "logicReason": "按表达功能或内容主题组织六类成员，取消语义类目会失去检索骨架。",
+      "logicCounterexample": "1—6是导航；无A—Z顺序，无全图地理定位或刚性层级。",
+      "dataCompleteness": "65条词条L1；未知量值显式写图面未提供；作者原始L0源表未取得；用户人工评分另源登记。",
+      "viewEvidence": {
+        "kind": "已实际查看整幅用户附件并逐区放大",
+        "scope": "整幅及局部；原文、图形、测量与推断分别登记",
+        "sha256": "77cd0a8afb326336cefff5b07aaf272b2845227bf55d61be88ead4665da1c6c8",
+        "width": 1024,
+        "height": 1536,
+        "filename": "WRITING-TASK-1-VOCABULARY-IELTS.png",
+        "cache": "SHA对应本案原样附件；放大观察副本不重复存档"
+      },
+      "humanWheel": {
+        "source": "用户明确答复：是，十二个端点全部各3分",
+        "confirmedDate": "2026-12-08",
+        "csvFile": "08-人工轮盘结果.csv",
+        "ratings": [
+          {
+            "axis": 1,
+            "side": "左端",
+            "endpoint": "抽象",
+            "score": 3
+          },
+          {
+            "axis": 1,
+            "side": "右端",
+            "endpoint": "模拟",
+            "score": 3
+          },
+          {
+            "axis": 2,
+            "side": "左端",
+            "endpoint": "实用",
+            "score": 3
+          },
+          {
+            "axis": 2,
+            "side": "右端",
+            "endpoint": "修饰",
+            "score": 3
+          },
+          {
+            "axis": 3,
+            "side": "左端",
+            "endpoint": "致密",
+            "score": 3
+          },
+          {
+            "axis": 3,
+            "side": "右端",
+            "endpoint": "稀疏",
+            "score": 3
+          },
+          {
+            "axis": 4,
+            "side": "左端",
+            "endpoint": "多维",
+            "score": 3
+          },
+          {
+            "axis": 4,
+            "side": "右端",
+            "endpoint": "一维",
+            "score": 3
+          },
+          {
+            "axis": 5,
+            "side": "左端",
+            "endpoint": "创新",
+            "score": 3
+          },
+          {
+            "axis": 5,
+            "side": "右端",
+            "endpoint": "通用",
+            "score": 3
+          },
+          {
+            "axis": 6,
+            "side": "左端",
+            "endpoint": "简洁",
+            "score": 3
+          },
+          {
+            "axis": 6,
+            "side": "右端",
+            "endpoint": "冗余",
+            "score": 3
+          }
+        ],
+        "comment": "用户未提供人工逐项备注"
+      },
+      "analysisOverrides": {
+        "00-案例概览与原图来源.md": "# 02-CASE-0003｜WRITING TASK 1 VOCABULARY (IELTS)\n\n![WRITING TASK 1 VOCABULARY (IELTS)](./WRITING-TASK-1-VOCABULARY-IELTS.png)\n\n## 整理状态与范围\n\n本案汇编本对话前七轮已确认的图面盘点、分类、数据、统计与图符、设计系统、Gestalt与叙事、轮盘证据，并按用户本轮明确确认录入十二端点全部各3分。没有新增作者、来源、统计量、字体鉴定、设计意图或实验结论。独立撰写于qjr，不复制其他作业案例。\n\n人工备注、整体轮盘价值判断尚未提供；不得从“全部3分”自动推导“双端平衡”或“质量中等”。\n\n## 来源与文件登记\n\n| 字段 | 记录 |\n|---|---|\n| 全局ID | 02-CASE-0003 |\n| 作品名 | WRITING TASK 1 VOCABULARY (IELTS) |\n| 中文题名 | 雅思写作任务1词汇 |\n| 作者／机构 | 图面未提供 |\n| 刊物／创作年份 | 图面未提供 |\n| 原始公开链接 | 图面未提供 |\n| 附件接入日期 | 2026-12-08 |\n| 原附件名 | codex-clipboard-6d542637-a8a4-4697-8086-9856b42cf42d.png |\n| 本地原样附件 | WRITING-TASK-1-VOCABULARY-IELTS.png |\n| 尺寸 | 1024×1536px；2:3竖幅 |\n| PNG色彩模式 | RGB；每通道位深8bit（PNG文件头）；不推定作者色彩管理流程 |\n| SHA-256 | 77cd0a8afb326336cefff5b07aaf272b2845227bf55d61be88ead4665da1c6c8 |\n| 授权边界 | 用户提供并要求整理的研究附件；原作品作者与公开转载许可未核实，不声称开放许可；本次本地归档与打包不等于公开发布 |\n| 主基础逻辑 | 编目型 |\n| 主表现标签 | 02—文本／列表型（本地目录名为文字型列表型） |\n| 辅助表现标签 | 06—比较型，仅局部比较示意 |\n| ISOTYPE边界 | ISOTYPE-inspired形式借鉴；不认定规范ISOTYPE统计图 |\n| 叙事骨架 | NAR-05，用户主导的非线性跳读导航 |\n\n\n## 标题与页底原文\n\n- 主标题：**WRITING TASK 1 VOCABULARY (IELTS)**。\n- 副标题：**Useful words & phrases to describe data in charts, graphs & diagrams**。\n- 中文：用于描述图表、曲线图和示意图中数据的实用词语与短语。\n- 顶部为深蓝圆角横条、白色大写主标题，右端有纸笔图标；副标题位于下方。\n- 英文页底：**Tip: Always paraphrase the question and use a variety of vocabulary to describe the key features clearly and accurately.**\n- 越文页底：**Mẹo: Luôn paraphrase đề bài và sử dụng đa dạng từ vựng để mô tả đặc điểm chính một cách rõ ràng và chính xác.**\n- 中文：提示，始终改写题目，并使用多样词汇，清晰、准确地描述主要特征。越文原句保留英文paraphrase。\n- 页底左侧有黄色星形，右侧有黄色灯泡；未见明确署名、数据来源标注。\n\n## 六个板块\n\n| 编号 | 英文 | 越南文 | 中文 |\n|---|---|---|---|\n| 1 | TRENDS | Xu hướng | 趋势 |\n| 2 | COMPARISON | So sánh | 比较 |\n| 3 | KEY FEATURES | Đặc điểm nổi bật | 主要特征／突出特点 |\n| 4 | QUANTIFIERS | Từ chỉ mức độ/số lượng | 量词／表示程度、数量的词 |\n| 5 | USEFUL PHRASES | Cụm từ hữu ích | 实用短语 |\n| 6 | TYPES OF CHARTS | Các dạng biểu đồ thường gặp | 图表类型／常见图表形式 |\n\n\n浅米白底；六个圆角横向模块，左侧为浅彩类目栏及深色编号徽章，右侧排列小图和双语词条。第1区三行五列，其余各两行五列，共65组。逐条原文、翻译与图形观察见[基础数据说明](./02-基础数据集.md)。\n\n## 可读性与未知事项\n\n第5区和页底字最小，前轮放大后可辨；第5区句末省略号具体点数、少数标点不作逐点保证。本档统一保留省略形式，不补写句子。Around图标中心细小曲线不能确定为具体数字或字母。作者、制作年代、数据来源、真实量值、分母和字体文件均未取得。\n\n## 证据分层\n\n| 类型 | 本案内容 | 限制 |\n|---|---|---|\n| O／T 图面观察与原文转录 | 六区、图标、标签、双语文字 | 翻译另列，不冒充原图中文 |\n| C／L3 像素测量与计算 | 附件指纹、尺寸、采样HEX、字高、参考对比度 | 不是作者色卡、字体元数据或业务统计 |\n| I 解释与设计推断 | 编目判型、NAR-05、注意力候选、隐喻与串读风险 | 不冒称作者意图或真实受众行为 |\n| U 未知 | 出处、许可、确切字族、统计量、受众结果 | 缺失不补0、不编造 |\n| 人工原始输入 | 十二端点全部各3分 | 来自用户本轮明确答复；没有额外人工备注 |\n\n\n## 文件导航\n\n[01逻辑](./01-基础逻辑分析.md)｜[02数据说明](./02-基础数据集.md)｜[02主CSV](./02-基础数据集.csv)｜[03统计](./03-统计图形分析.md)｜[04编码与风格](./04-视觉编码分析.md)｜[05叙事](./05-视觉叙事分析.md)｜[06图符](./06-ISOTYPE分析.md)｜[07 Gestalt](./07-Gestalt分析.md)｜[08轮盘](./08-信息轮盘测定.md)｜[人工结果CSV](./08-人工轮盘结果.csv)\n\n## 采用规范与本地编号\n\n按老师[案例分析模板](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/02-信息图形类型案例/案例分析模板.md)的00—08平铺结构整理；老师03 ISOTYPE对应本地03，老师04统计对应本地05，老师05 Gestalt对应本地04，老师06风格对应本地07，老师08／09对应本地08／09，老师07轮盘对应本地10。本次不改动既有目录编号。\n\n\n## 知识回写入口\n\n[逐项落实清单](./知识回写记录.md)；风格登记与实际视觉验收分开，人工轮盘原值保持不变。\n",
+        "01-基础逻辑分析.md": "# 02-CASE-0003｜基础逻辑分析\n\n## 唯一主归属：编目型\n\n对象是词语、短句和图表名称，组织键是表达功能或内容主题。六个平行类目分别收录相应成员；决定性关系是“属于哪个内容类目”，而不是有列表外观或编号。纯名录允许不做数值统计。\n\n作为结构上的反事实判断：交换六区位置，词条类别归属仍成立；取消类目及成员分组，会丢失按内容用途查找表达的主要结构。这不是实际受众试验。\n\n| 候选 | 图面证据与排除理由 |\n|---|---|\n| 编年型 | 1—6只标内容板块，未表达事件或工序依赖；趋势箭头没有串起全图时间进程 |\n| 层级型 | 六区并列，没有全图统一等级梯度或严格上下级；标题排版层次和局部领奖台不足以改变主归属 |\n| 字母表型 | 未按A—Z、拼音或标准编码；Increase、Rise、Grow、Go up、Climb不是字母顺序；编号不是规范词条索引 |\n| 地理图型 | Map仅为图表类型词条，其他内容未按位置、区域、距离组织 |\n\n\n## 局部辅助与地理拆解边界\n\n局部含顺序方向、比较、序位、整体—部分示意；不能据此新增复合主逻辑。主归属非地理，不触发地理四类数据集拆解。六个板块也不直接等于六组独立统计数据集。\n\n## 表现标签\n\n主标签02—文本／列表型：标题、分组、编号、双语条目、短句和图标形成结构化知识清单。辅助06—比较型仅限第2区的柱形对照、>／<／=和A vs B，不把全图认定为真实对象的统计比较。\n\n不选01混合型：多种小图外形不证明存在共同统计记录与口径。不选11文字可视化：文字承担标题和释义，没有主要以笔画轮廓或字号比例作图形编码。也不因Process、Map词条而选流程或地标主标签。\n\n规范：[五类决策树](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/01-信息图形数据逻辑/00-五类数据逻辑判型决策树.md)｜[编目定义](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/01-信息图形数据逻辑/03-编目型信息图形概念定义.md)｜[层级定义](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/01-信息图形数据逻辑/02-层级型信息图形概念定义.md)。\n\n[返回案例概览](./00-案例概览与原图来源.md)\n",
+        "02-基础数据集.md": "# 02-CASE-0003｜基础数据集与字典\n\n## 数据层级与血缘总表\n\n| dataset_id | data_level | source_dataset_id | record_grain | transformation | evidence_status | source_reference |\n|---|---|---|---|---|---|---|\n| IELTS-L1 | L1 | IELTS-IMAGE | 某板块内一条词条 | 直接转录、分列、不反算量值 | 65条；非作者L0源表 | 02-基础数据集.csv |\n| IELTS-GLYPH | L3 | IELTS-IMAGE | 一项词条对应的小图形态观察 | 从已确认图面观察整理，图元数量不是现实统计量 | 65条；不推导数量单位 | 02-图形观察.csv |\n| IELTS-COLOR | L3 | IELTS-IMAGE | 一处色彩采样 | 汇编前轮已执行的像素采样 | 25条近似色；不是源色卡 | 02-色彩采样.csv |\n| IELTS-MEASURE | L3 | IELTS-IMAGE | 一项视觉参数 | 汇编前轮文件读取、字高测量、区域估算和对比计算 | 23条；估算和实测在method区分 | 02-视觉测量.csv |\n| IELTS-WHEEL-HUMAN | L0 | 无上游；用户原始口述输入 | 一个人工端点评分 | 原样登记十二端点各3分的明确答复 | 12条人工输入；不是图片推算 | 08-人工轮盘结果.csv；本轮用户确认 |\n\n\n作品的原始文献、业务或观测L0未取得；没有L2统计派生表。本次人工评分是另一来源的原始人工输入，不是作品作者的L0，也不改变图中量值缺失的事实。技术数据集ID是整理生成的键。\n\n## 粒度、原子化与缺失\n\n主表一行代表某板块内一条双语词条，一列一个属性，数值与单位分列。65行按从上到下、从左到右整理。标点点数不作逐点保证，尤其第5区的省略号。\n\n1+、1−存入非单位字符列，+和−不是单位，不能把它们变成真实测量值1。领奖台1／2／3、板块1—6是示意序位或导航，不写入numeric_value。圆、柱、人形大小不反算数据。\n\nChiếm, chiếm tỷ lệ是一个词条的完整文本释义，内部逗号保留，不是把多个数值塞入一格；如研究独立释义，应另建一行一释义的子表。图形描述为单条形态观察文本，不作为可计算业务量。\n\n## 主表数据字典\n\n| 字段 | 类型 | 含义 | 取值／单位规则 | 来源口径 |\n|---|---|---|---|---|\n| record_id | 文本 | 整理生成的唯一主键 | 按当前正式CASE阅读序编号，不是图面数值 | 技术键 |\n| section_no | 名义编号 | 图面1—6板块编号 | 不是数量或排名 | 图面转录 |\n| section_en | 文本 | 板块英文名称 | 一格一个类名；越文类名见本页词表 | 图面转录 |\n| entry_en | 文本 | 单条英文词语或完整短句 | 保留省略形式；不补句子 | 图面转录 |\n| entry_vi | 文本 | 对应完整越文释义 | 保留原文内部逗号；CSV双引号转义 | 图面转录 |\n| numeric_value | 数值或缺失标记 | 明确标注且与词条关联的量值 | 本图全部图面未提供，不用0替代 | 缺失 |\n| unit_text | 文本 | 直接可见的单位记号 | Account for为%；其余图面未提供；不据此补百分比数值 | 图面转录／缺失 |\n| symbol_text | 文本 | 非单位附加字符 | 保留>、<、=、vs、≈、1+、1−；没有则图面未提供 | 图面转录／缺失 |\n\n\n## 五行示例与正式ID\n\n前轮五行样例是技术示意ID。本次正式ID按全图阅读序重编，原文与缺失口径不变；映射如下，避免把样例编号误当图面事实。\n\n| 前轮样例ID | 词条 | 本次正式ID |\n|---|---|---|\n| R001 | Grow | 02-CASE-0003-R003 |\n| R002 | The majority | 02-CASE-0003-R032 |\n| R003 | Account for | 02-CASE-0003-R034 |\n| R004 | Just over | 02-CASE-0003-R043 |\n| R005 | Just under | 02-CASE-0003-R044 |\n\n\n## 全部词条、中文翻译与图形对应\n\n中文属于前轮确认的翻译，不冒充图面原文；主CSV只保存英语与越南语原文。图形观察独立保存于[观察CSV](./02-图形观察.csv)，通过entry_record_id关联主表。所有小图都引用同一原图，没有独立图标资源文件，不虚构资源路径。\n\n| 主键 | 板块 | 英文 | 越南文 | 中文翻译 | 图形观察 |\n|---|---|---|---|---|---|\n| 02-CASE-0003-R001 | 1 | Increase | Tăng | 增加 | 绿色折线向右上方延伸，末端带箭头 |\n| 02-CASE-0003-R002 | 1 | Rise | Tăng lên | 上升 | 绿色向右上方弯曲的箭头 |\n| 02-CASE-0003-R003 | 1 | Grow | Tăng trưởng | 增长 | 四根逐渐增高的绿色柱，上方有上弯箭头 |\n| 02-CASE-0003-R004 | 1 | Go up | Tăng | 上升、增加 | 绿色向右上方弯曲的箭头 |\n| 02-CASE-0003-R005 | 1 | Climb | Tăng nhanh | 攀升；越文为快速增加 | 绿色折曲线向右上方延伸，末端有箭头 |\n| 02-CASE-0003-R006 | 1 | Decrease | Giảm | 减少 | 红色折线向右下方延伸，末端带箭头 |\n| 02-CASE-0003-R007 | 1 | Fall | Giảm xuống | 下降 | 红色向右下方弯曲的箭头 |\n| 02-CASE-0003-R008 | 1 | Decline | Suy giảm | 下降、衰减 | 四根逐渐降低的红色柱，上方有向右下方的箭头 |\n| 02-CASE-0003-R009 | 1 | Go down | Giảm | 下降、减少 | 红色斜直箭头指向右下方 |\n| 02-CASE-0003-R010 | 1 | Drop | Giảm mạnh | 下跌；越文为大幅下降 | 红色折曲线向下延伸，末段接近水平 |\n| 02-CASE-0003-R011 | 1 | Stabilize | Ổn định | 稳定下来／稳定 | 深蓝色水平线，上有四个蓝色圆点 |\n| 02-CASE-0003-R012 | 1 | Remain stable | Giữ ổn định | 保持稳定 | 深蓝色水平线，上有四个蓝色圆点 |\n| 02-CASE-0003-R013 | 1 | Fluctuate | Dao động | 波动 | 深蓝色上下起伏的曲线 |\n| 02-CASE-0003-R014 | 1 | Vary | Thay đổi | 变化 | 深蓝色上下起伏的折曲线，末端带箭头 |\n| 02-CASE-0003-R015 | 1 | Level off | Ổn định ở mức | 趋于平稳／稳定在某一水平 | 深蓝色线先起伏、上升，右端变为水平线，线上有圆形标记 |\n| 02-CASE-0003-R016 | 2 | Higher than | Cao hơn | 高于、更高 | 左侧橙色柱、右侧蓝色柱，中间为>；橙柱较高 |\n| 02-CASE-0003-R017 | 2 | Lower than | Thấp hơn | 低于、更低 | 左侧蓝色柱、右侧橙色柱，中间为<；蓝柱较低 |\n| 02-CASE-0003-R018 | 2 | The same as | Bằng với | 与……相同、等于 | 左右各两根绿色柱，中间为= |\n| 02-CASE-0003-R019 | 2 | Similar to | Tương tự | 与……相似 | 两个黑色轮廓圆相交，重叠处为浅紫蓝色 |\n| 02-CASE-0003-R020 | 2 | Different from | Khác với | 与……不同 | 两个分开的圆，左黄、右浅蓝 |\n| 02-CASE-0003-R021 | 2 | More than | Nhiều hơn | 多于 | 六个橙色小圆点、>、一个蓝色小圆点 |\n| 02-CASE-0003-R022 | 2 | Less than | Ít hơn | 少于 | 两个蓝色小圆点、<、六个橙色小圆点 |\n| 02-CASE-0003-R023 | 2 | Equal to | Bằng | 等于 | 两个橙色矩形，中间为= |\n| 02-CASE-0003-R024 | 2 | A ... compared to B | A ... so với B | A……与B相比 | 橙色柱上标A，蓝色柱上标B，中间写vs（对比） |\n| 02-CASE-0003-R025 | 2 | Compared with | So với | 与……相比 | 标A的橙色柱与标B的蓝色柱；蓝柱较高 |\n| 02-CASE-0003-R026 | 3 | The highest | Cao nhất | 最高 | 三个相邻方框依次写2、1、3；中间1较高且填黄色 |\n| 02-CASE-0003-R027 | 3 | The lowest | Thấp nhất | 最低 | 三个相邻方框依次写2、1、3；右侧3填蓝色 |\n| 02-CASE-0003-R028 | 3 | The largest | Lớn nhất | 最大 | 三个大小递增的圆，依次为白色、浅蓝色、蓝色 |\n| 02-CASE-0003-R029 | 3 | The smallest | Nhỏ nhất | 最小 | 三个大小递增的圆，前两个白色，右侧蓝色 |\n| 02-CASE-0003-R030 | 3 | The most | Nhiều nhất | 最多 | 五个人形从左至右逐渐增高，最右侧填蓝色 |\n| 02-CASE-0003-R031 | 3 | The least | Ít nhất | 最少 | 五个人形，前四个白底黑线，最右侧填蓝色 |\n| 02-CASE-0003-R032 | 3 | The majority | Phần lớn | 大多数／大部分 | 黑色轮廓圆，右侧有蓝色扇形，其余为白色 |\n| 02-CASE-0003-R033 | 3 | A majority of | Phần lớn | ……中的大多数／大部分 | 五个人形，前四个填蓝色，最后一个白底黑线 |\n| 02-CASE-0003-R034 | 3 | Account for | Chiếm, chiếm tỷ lệ | 占、占比 | 浅蓝与深蓝扇形组成的圆，右侧有% |\n| 02-CASE-0003-R035 | 3 | Make up | Chiếm, tạo thành | 占、构成 | 蓝色与白色、相互嵌合的拼图形状 |\n| 02-CASE-0003-R036 | 4 | Slightly | Một chút | 稍微、一点点 | 黑色水平基线上有四根高低不同的细柱 |\n| 02-CASE-0003-R037 | 4 | Gradually | Dần dần | 逐渐地 | 黑色横纵轴，内部折线总体向右上方延伸，末端带箭头 |\n| 02-CASE-0003-R038 | 4 | Steadily | Ổn định, đều đặn | 稳定地、持续地 | 黑色横纵轴，内部折线总体向右上方延伸，末端带箭头 |\n| 02-CASE-0003-R039 | 4 | Significantly | Đáng kể | 显著地 | 五根逐渐增高的紫色柱，上方有紫色上弯箭头 |\n| 02-CASE-0003-R040 | 4 | Sharply | Tăng/giảm mạnh | 急剧地；越文为大幅上升／下降 | 紫色曲线向右上方弯起，末端带箭头 |\n| 02-CASE-0003-R041 | 4 | Nearly | Gần như | 接近、几乎 | 黑色≈ |\n| 02-CASE-0003-R042 | 4 | Almost | Gần như | 几乎 | 黑色≈ |\n| 02-CASE-0003-R043 | 4 | Just over | Hơn một chút | 略高于、多一点 | 深色1+ |\n| 02-CASE-0003-R044 | 4 | Just under | Dưới một chút | 略低于、少一点 | 深色1− |\n| 02-CASE-0003-R045 | 4 | Around | Khoảng | 大约 | 黑色圆形、十字短线及中心细小曲线；中心具体符号不能确认 |\n| 02-CASE-0003-R046 | 5 | It can be seen that... | Có thể thấy rằng... | 可以看出…… | 黑色眼睛轮廓，内部为蓝色 |\n| 02-CASE-0003-R047 | 5 | It is clear that... | Rõ ràng là... | 很明显…… | 灯泡轮廓，外侧有短线 |\n| 02-CASE-0003-R048 | 5 | Overall,... | Nhìn chung,... | 总体而言…… | 带夹子的清单板，上有勾号和横线 |\n| 02-CASE-0003-R049 | 5 | In general,... | Nhìn chung,... | 一般来说……／总体而言…… | 带经纬线的浅蓝色球形图标 |\n| 02-CASE-0003-R050 | 5 | As can be seen... | Như có thể thấy... | 正如可以看到的…… | 浅蓝色放大镜 |\n| 02-CASE-0003-R051 | 5 | This chart shows... | Biểu đồ này cho thấy... | 这张图表显示…… | 黑色坐标轴和蓝色上升折线箭头 |\n| 02-CASE-0003-R052 | 5 | The graph illustrates... | Biểu đồ minh họa... | 该图说明……／图表说明…… | 黑色坐标轴和上升折线箭头 |\n| 02-CASE-0003-R053 | 5 | There is a clear trend of... | Có xu hướng rõ ràng về... | 有明显的……趋势 | 黑色坐标轴和上升折线箭头 |\n| 02-CASE-0003-R054 | 5 | Figure(s) show(s) that... | Số liệu cho thấy rằng... | 图示／数字表明……；越文为数据表明…… | 折角纸张，纸上有小折线和横线 |\n| 02-CASE-0003-R055 | 5 | Over the period shown,... | Trong giai đoạn được hiển thị,... | 在所示期间…… | 蓝色日历图标，上有小方格 |\n| 02-CASE-0003-R056 | 6 | Line graph | Biểu đồ đường | 折线图 | 黑色横纵轴、折线及蓝色圆点 |\n| 02-CASE-0003-R057 | 6 | Bar chart | Biểu đồ cột | 柱状图 | 黑色横纵轴和四根高低不同的紫色柱 |\n| 02-CASE-0003-R058 | 6 | Pie chart | Biểu đồ tròn | 饼图 | 一个圆分成紫色、橙色、绿色三块扇形 |\n| 02-CASE-0003-R059 | 6 | Table | Bảng biểu | 表格 | 黑色网格，顶部为蓝色横栏，下方部分格子浅蓝 |\n| 02-CASE-0003-R060 | 6 | Map | Bản đồ | 地图 | 折叠纸形状，内部为蓝、绿色不规则色块与线条 |\n| 02-CASE-0003-R061 | 6 | Process | Quy trình | 流程 | 浅蓝色矩形框、连接线和箭头 |\n| 02-CASE-0003-R062 | 6 | Diagram | Sơ đồ | 示意图 | 三个相互交叠的黑边圆，部分填浅蓝色 |\n| 02-CASE-0003-R063 | 6 | Mixed chart | Biểu đồ kết hợp | 组合图 | 蓝色柱与带圆点的折线叠放在同一组坐标轴内 |\n| 02-CASE-0003-R064 | 6 | Area chart | Biểu đồ miền | 面积图 | 黑色坐标轴，内部有蓝色和紫色填充区域 |\n| 02-CASE-0003-R065 | 6 | Scatter plot | Biểu đồ phân tán | 散点图 | 黑色横纵轴、多个蓝色圆点及一段斜向线 |\n\n\n## 辅助CSV字段字典\n\n| 文件 | 字段 | 含义与单位 |\n|---|---|---|\n| 02-图形观察.csv | record_id／entry_record_id | 观察技术键／主表外键，分别为独立列 |\n| 02-图形观察.csv | section_no／graphic_description／evidence_type | 板块定位、单条形态描述、观察性质，分别为独立列 |\n| 02-色彩采样.csv | record_id／role／hex | 采样键、职能、#RRGGBB文本，分别独立列 |\n| 02-色彩采样.csv | r／g／b | 三个分列通道，0—255；不是业务值 |\n| 02-色彩采样.csv | sample_x／sample_y | 已记录采样中心的原图坐标，px；ROI采样不虚构中心，写图面未提供 |\n| 02-色彩采样.csv | method／precision | 方法说明与像素近似边界，分别独立列 |\n| 02-视觉测量.csv | record_id／location／metric | 技术键、位置、参数名，分别独立列 |\n| 02-视觉测量.csv | value／unit／method | 数值、单位、方法分别存列；比值不在value内拼接:1 |\n| 08-人工轮盘结果.csv | record_id／axis_no／side／endpoint | 技术键、轴号、左右端和端点名称分别存列 |\n| 08-人工轮盘结果.csv | score／scale_min／scale_max | 用户分值与尺度上下限，各自独立数值列 |\n| 08-人工轮盘结果.csv | source_type／source_text／confirmed_date／human_comment | 人工来源、确认原话、确认日期、备注分别存列；备注用户未提供 |\n\n\n色彩采样另有独立列roi_x、roi_y、roi_width、roi_height，分别保存窗口左上坐标和宽高；coordinate_unit保存px；threshold_rule保存单个筛选谓词，不把窗口的多个坐标数值混装在method中。\n\n## 不可推断项\n\n作者、来源日期、统计对象、样本量、分母、具体占比、柱高量值、散点坐标数值均为图面未提供。L3的px、色值与对比度不是这些缺失统计量的替代品。\n\n[主CSV](./02-基础数据集.csv)｜[颜色CSV](./02-色彩采样.csv)｜[测量CSV](./02-视觉测量.csv)｜[人工评分CSV](./08-人工轮盘结果.csv)。\n\n[返回案例概览](./00-案例概览与原图来源.md)\n",
+        "03-统计图形分析.md": "# 02-CASE-0003｜统计图形与定量边界\n\n## 判定\n\n**无可核验的定量统计图形，但借用了多种图表形式。**没有可追溯的观测对象、量值与比例尺，不能从圆、线、柱外形强行套成真实统计图。可记录形式借用，不登记为已核验实战统计变体。\n\n| 位置 | 借用形式 | 缺失与边界 |\n|---|---|---|\n| Grow／Decline／Significantly／Bar chart | 柱状图barchart外形 | 类别、量值、单位、零基线换算均图面未提供 |\n| 趋势区／Gradually／Steadily／Line graph | 折线图linechart或趋势曲线语汇 | 轴变量、时间序列、刻度均图面未提供 |\n| The majority／Account for／Pie chart | 饼图piechart扇区结构 | 分母、互斥分类口径与具体占比图面未提供 |\n| Scatter plot | bubblechart的二维散点位置形式 | 两轴变量、单位、点坐标值图面未提供 |\n| Mixed chart | 柱形与折线叠放 | 无可核验两组数据或共同量纲 |\n| Area chart | 面积图／层叠面积结构 | 不直接归为河流图或地平线图 |\n| Similar to／Diagram | 集合交叠／维恩式结构 | 交叠面积无已标数量意义 |\n| 点阵与重复人形 | 点阵计数／象形排列形式 | 只能数图面标记，未声明现实单位 |\n| The highest／The lowest | 领奖台／序位结构 | 没有实际对象或评定依据 |\n| Table／Map／Process | 表格、地图、流程结构图标 | 图标出现不证明存在统计数据 |\n\n\n## 视觉属性与量值映射\n\n| 通道 | 图面事实 | 量值映射边界 |\n|---|---|---|\n| 高度／长度 | 柱高不同，The most的人形逐渐变大 | 具体数值、零基线与比例图面未提供 |\n| 圆面积 | The largest／The smallest有不同大小圆 | 未声明面积或半径映射的量 |\n| 扇角／面积 | 圆被分成不同颜色扇区 | 具体占比与分母未提供 |\n| 二维位置 | 折线节点、散点有不同横纵位置 | 变量、刻度与时间跨度未提供 |\n| 重复次数 | 人形和圆点可逐枚数出 | 图符枚数不直接等于人数、样本量或业务量 |\n| 颜色 | 绿配上升、红配下降，蓝用于多种局部区分 | 没有全图统一统计状态图例 |\n\n\n## 已确认的误读风险\n\n- 柱高与圆大小可能诱发倍数估计，但不能反算量值。\n- The most改变人形尺寸，容易混淆个体大小与数量；不符合固定单位重复的定量前提。\n- The majority蓝色扇区小于白色部分，缺少颜色所指说明，不能将蓝色自动认作多数，更不能补百分比。\n- The smallest右侧蓝圆最大；若蓝色代表目标高亮，会与词义冲突，但图上没有说明高亮规则，不能替其确定所指。\n- 无轴刻度、无时间跨度，线条更陡不等于可计算的变化率。\n\n上述是可能的误读，不证明存在某个已计算错误的百分比、截断轴或真实数据比例失真。没有L2业务计算，没有从像素反推统计值。\n\n规范：[31图形目录](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/04-统计图形分析/02-31种统计图形全目录与选型映射表.md)｜[实战变体](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/04-统计图形分析/03-统计图形实战应用与变体汇编.md)。\n\n[返回案例概览](./00-案例概览与原图来源.md)\n",
+        "04-视觉编码分析.md": "# 02-CASE-0003｜视觉编码与设计系统\n\n## 上篇：数据→视觉变量矩阵\n\n| 字段／关系 | 类型 | 主要通道 | 正交与冲突边界 |\n|---|---|---|---|\n| 内容类别 | 名义 | 空间分区＋侧栏色相 | 同字段双重提示，类名仍可独立识别 |\n| 板块定位 | 导航标识 | 数字＋左侧固定位置 | 不当时间或排名 |\n| 语言角色 | 名义 | 上下位置＋字重＋斜体 | 英文粗，越文轻；第5区图标旁左对齐 |\n| 词义概念 | 名义／关系 | 图标轮廓、线形、组合 | 释义，不等于现实统计 |\n| 升降 | 定性方向 | 线条方向＋红绿 | 方向冗余，不完全依赖色相 |\n| 局部对象区分 | 名义 | 蓝橙、填色与空心 | 只在各图有效，缺全图统一状态图例 |\n| 连续量值 | 未提供 | 不能确认 | 柱高、面积、扇角没有已验证函数映射 |\n\n\n## 下篇A：字体系统\n\n具体字库未取得；候选接近Arial／Helvetica系新无衬线：笔画反差小、字宽中等偏紧、小写字面较高，a接近双层结构。以下字重是视觉估计；以常见英词墨迹字高约10px作1×，不是CSS字号或印刷磅值。含重音和下伸高度不能直接推断字号更大。没有真实统计KPI，也没有可核实来源脚注字族。\n\n| 职责 | 近似参考家族 | 字形判据 | 字重与大小写 | 字高与比例 | 对齐 |\n|---|---|---|---|---|---|\n| T1主标题 | Arial Bold／Helvetica Neue Bold | 无衬线、低笔画反差，O近圆、G内横笔、字宽饱满 | 约700；全大写 | 36px，约3.6× | 居中，右端另置图标 |\n| T2副标题 | Arial Bold或同家族Semibold | 较高小写字面、紧凑字宽 | 约600—700；句首大写 | 19px，约1.9× | 页面居中 |\n| T3英文分区 | Arial Bold／Helvetica Neue Bold，局部接近紧缩排版 | 字身紧、直立、无装饰末端 | 约700；全大写 | 16—18px，约1.6—1.8× | 左对齐，长标题换行 |\n| T3越文分区 | Arial Regular／Helvetica Neue Regular | 常规笔画、含变音符、直立 | 约400；混合大小写 | 含重音下伸约16—18px | 左对齐 |\n| 导航编号（非T4 KPI） | Arial Bold一类 | 粗笔画，1有斜向顶端；等宽数字未核实 | 约700；白色数字 | 1约25px，约2.5× | 徽章内居中 |\n| T5／条目英文 | Arial Bold／Helvetica Neue Bold | 较厚笔画、紧凑字宽 | 约600—700；首词大写 | 9—11px，约1× | 第1—4、6区多居中 |\n| 条目越文 | Arial Italic一类 | 右倾、较轻、保留重音 | 约400 Italic | 主字身较小；含重音下伸11—13px | 英文下方多居中 |\n| 第5区短句 | 同一无衬线家族Bold＋Regular/Italic | 同字形语言，压小容纳长句 | 英文较粗，越文较轻偏斜 | 约8—12px | 图标右侧左对齐 |\n| 页底提示（非来源脚注） | Arial Regular一类 | 常规无衬线，字形与正文接近 | 正文约400，Tip／Mẹo较粗 | 单行约12px，约1.2× | 各文本块左对齐 |\n\n\n## 下篇B：完整色彩体系\n\nHEX与RGB见[采样CSV](./02-色彩采样.csv)。局部5×5中位数、单点与ROI中位数分别标明；不是作者精确色卡。面积按版面区域与色相掩膜估算，不是单HEX净像素比例，也不是数据／油墨比。\n\n| 职能 | 参考HEX | 面积估算 | 职责 |\n|---|---|---|---|\n| L1画布与浅中性剩余 | #FBF8F3 | 约79.6% | 含浅灰过渡、部分白字和边缘，不等于负空间 |\n| 分类色面 | 见下表 | 约11.4% | 六区名义分类 |\n| 标题强调 | #194164 | 约2.9% | 主标题锚点，非统计量 |\n| L2墨色文字与轮廓 | #13120E | 约3.5% | 文字与黑轮廓未拆开 |\n| 编号强调 | 见下表 | 约0.7% | 导航 |\n| 局部图示色 | 见后表 | 约1.9% | 释义与对象区分 |\n| L5分隔结构 | #BCBBB6附近 | 计入浅中性组 | 弱结构参照 |\n| 标题反白 | #F5FAFC | 未单独分离 | 与深蓝对比 |\n\n\n| 区 | 浅色HEX | 浅面面积 | 徽章HEX | 徽章面积 |\n|---|---|---|---|---|\n| 1 | #EEF1DC | 约2.9% | #4A9331 | 约0.13% |\n| 2 | #FEE9CC | 约2.0% | #E28908 | 约0.14% |\n| 3 | #D3E3F0 | 约1.9% | #11538C | 约0.13% |\n| 4 | #EEE1EA | 约1.6% | #865892 | 约0.12% |\n| 5 | #CDDDDD | 约1.2% | #0F9291 | 约0.09% |\n| 6 | #FADBE1 | 约1.8% | #E56178 | 约0.13% |\n\n\n| 图示色族 | 参考HEX | 图示面积估算 | 用途 |\n|---|---|---|---|\n| 绿 | #5FA347 | 约0.26% | 上升线、增长柱 |\n| 红 | #DA4B3E | 约0.19% | 下降线柱 |\n| 橙／黄 | #FAA93D；台阶#FDD67E；星形#FAD678 | 合计约0.55% | 对照、台阶、提示 |\n| 蓝 | 填色#6DA8D9；深线#253B5F | 合计约0.79% | 对象、人形、扇区、节点 |\n| 紫 | #8275AD | 约0.09% | 柱、箭头、扇区 |\n| 其他青粉 | 邻近色变化；未另指定精确参考 | 合计不足0.1% | 零散图示 |\n\n\n相对亮度：暖白约0.941，深蓝约0.049，墨色约0.006，标题浅白约0.948。参考对比：标题浅白／深蓝10.1:1，正文／暖白17.7:1，正文／六浅彩13.4—16.3:1，分隔线／暖白1.8:1；白字／绿橙蓝紫青粉徽章依次约3.6、2.6、7.6、5.2、3.6、3.2:1。徽章统一借标题浅白作前景参考，非逐字认证；橙徽章为该组最低，低于所引用规范的大字3:1参考线。\n\n六组侧栏与编号色是名义分类编码；绿升红降是局部语义编码；蓝色多处复用，不能推广统一状态。暖白与浅彩兼有承托和高明度氛围职能；结构灰不作量值。趋势还用方向区别，未开展色觉模拟或受众验证。\n\n## 下篇C：版式、点线面与逆向隐喻\n\n2:3竖版；顶部横条、六个横向模块、底部提示。左约16%为分类栏，右约84%为近似五列内容阵列。第1区三行，其余两行；第5区改为图左文右。属于分类参考页／模块矩阵式布局；前轮未按其他五大版式原型进一步命名，本档不新增该猜测。\n\n外框与分隔约1px上下，图标轮廓约1—2px，趋势与箭头约2—3px，均为原图尺度目测范围，不是源矢量参数。箭头常为开放折角形；没有一套跨区外置标注引线系统。趋势箭头、Process内部连线与全图阅读路径分开。点是节点或示意单元；面区分栏目、强调和扇区，不默认面积为量值。\n\n| 物象与位置 | 可支持的解释 | 边界 |\n|---|---|---|\n| 拼图／Make up | 拼片互嵌对应部分构成整体，结构同构较明确 | 无组成比例 |\n| 领奖台／最高最低 | 高度与名次对应等级或极值 | 无实际参赛对象 |\n| 灯泡／It is clear that | 可理解为发亮关联清晰、理解 | 常规联想，不确认作者意图 |\n| 眼睛、放大镜／可见类短句 | 观察动作转为从信息中看出 | 认知动作图符替代 |\n| 日历／期间 | 时间工具指代期间 | 功能指代 |\n| 纸笔、文档 | 工具与载体指代活动和信息 | 不必升级复杂异质同构 |\n\n\n## 下篇D：01—16风格字段\n\n| 编号 | 词典字段 | 图面特征 | 可迁移约束 |\n|---|---|---|---|\n| 01 | 风格本体与立场 | 扁平图解式参考页，文字小图承担内容；软件、年代工艺未核 | 工具型解释型组织，不改为情节插画 |\n| 02 | 色彩语法 | 暖白大底、深蓝标题、浅彩分类、少量饱和图示 | 浅底大面积，深色集中标题墨迹，彩色按模块分工 |\n| 03 | 光线逻辑 | 无明确统一场景光源、投影方向，局部轻微色面起伏 | 近乎平光，避免塑料高光与场景投影 |\n| 04 | 构图规则 | 竖版、顶横条、六模块，窄左栏与右侧五列 | 窄栏＋宽矩阵，模块随内容调整，不强制等高 |\n| 05 | 尺度关系 | 主标题最大，小图重复，无中央主角 | 保留大标题与微型图释的体量差 |\n| 06 | 造型与线质 | 简化几何、细描边、少量填色，曲直并存 | 稳定细线，避免粗黑漫画线 |\n| 07 | 三级边缘控制 | 边界总体明确，栅格抗锯齿略软，无显著丢失边 | 硬边为主，只保留轻微栅格柔化 |\n| 08 | 完成度分配 | 各区均完整，差别主要为尺寸和复杂度 | 全局完成度均匀，不改成中心精绘外围草稿 |\n| 09 | 材质与肌理 | 暖白底轻微像素起伏，无可辨纤维网点套印证据 | 数字哑光低噪，不指定棉纸、丝网或污渍 |\n| 10 | 主体与场景规则 | 孤立小图标，多为正向；地图保留少量折面 | 不补真实环境、景深和人物情节 |\n| 11 | 信息密度 | 高频小图双层标签，第1区三行，其余两行 | 高密目录阵列，保持单元间隔和分隔线 |\n| 12 | 视觉锚点 | 深蓝反白大标题，其次左侧重复编号 | 顶部总锚点＋左侧导航，不加中央放射焦点 |\n| 13 | 视觉张力 | 深浅、大小、规则网格与曲线、淡面与饱和小块对照 | 靠明暗尺度曲直，不靠强光影透视粗纹 |\n| 14 | 版式与字体规范 | 粗直立英文配轻斜体释义，左类名对齐，小图标签多居中 | 同字族的字重大小写斜体变化；允许长短句异对齐 |\n| 15 | 图形符号几何约束 | 圆角板块徽章，开放箭头，轮廓与填色混合，图符尺度非全等 | 保持线宽边角关系；真实数据几何另校准 |\n| 16 | 负向防跑偏禁令 | 无写实渲染、霓虹、浓纸纹、巨大中心插画、放射版式 | 排除以上，并禁止乱码、虚构量值和风格扭曲图表 |\n\n\n识别组合是彩色窄栏配五列微型图释矩阵，以及粗直立标签与轻斜体释义上下叠放。六模块、五列是本参考图特征，不是通用默认值。\n\n## 去内容化提示词\n\n英文核心：\n\n```text\nPortrait modular reference poster, warm off-white ground #FBF8F3, deep navy rounded title banner #194164, oversized pale-white bold grotesque headline, compact centered subtitle, six horizontal rounded modules, narrow pastel category sidebars occupying roughly one-sixth of the content width, small saturated rounded-square index badges, wide five-column icon-and-label grids, variable module heights, neutral high-x-height Arial/Helvetica-like sans serif, bold upright primary labels above lighter italic secondary labels, mostly frontal simplified outline glyphs with sparse flat color fills, thin dark contours, fine warm-gray separators, smooth curves and open arrowheads, high-key matte digital finish with minimal tonal variation, dense micro-content with consistent cell spacing, strong header-to-label scale contrast, no central hero illustration, use only supplied content and values.\n```\n\n中文核心：\n\n```text\n竖版模块化参考图解，采用暖白底#FBF8F3与深蓝圆角标题横条#194164；浅白粗无衬线大标题，下接紧凑居中副标题。六个横向圆角模块以约六分之一宽的浅彩分类侧栏配合彩色编号徽章，右侧采用五列小图标与双层标签矩阵，模块高度随内容调整。字体接近Arial／Helvetica，以粗直立主标签搭配较轻斜体次标签；小图使用正向简化轮廓、稳定细描边与少量平涂色，搭配细暖灰分隔线、平滑曲线及开放箭头。整体保持高明度、哑光数字表面、极轻色面变化和密集但有间隔的目录节奏，突出大标题与微型图释的尺度差，只使用另行提供的内容与数值。\n```\n\n负向禁令：\n\n```text\nNo photorealism, no 3D rendering, no glossy plastic, no dramatic lighting, no cast shadows, no neon glow, no dark canvas, no heavy paper fibers, no grunge stains, no watercolor bleeding, no distressed print misregistration, no ornate serif display type, no calligraphy, no word cloud, no radial layout, no giant central hero illustration, no inconsistent stroke weights, no glossy volumetric gradients, no excessive decorative flourishes, no fabricated values, no invented units, no garbled or illegible text, no distorted chart geometry.\n```\n\n没有生图，没有实际复刻验收；程序或文档校验不代表精准还原。\n\n规范：[编码矩阵](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/08-视觉编码与设计系统/00-视觉编码总纲与通道决策矩阵.md)｜[色彩](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/08-视觉编码与设计系统/01-色彩体系与职能配色规范.md)｜[字体](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/08-视觉编码与设计系统/02-字体系统与数据排版规范.md)｜[01—16词典](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/06-通用视觉风格克隆系统/04-字段参数词典.md)。\n\n[返回案例概览](./00-案例概览与原图来源.md)\n",
+        "05-视觉叙事分析.md": "# 02-CASE-0003｜视觉叙事与图文协同\n\n## 骨架：NAR-05用户主导的非线性跳读导航\n\n核心是分类定位→查词→图文核对。图面建立用途和分类目录，没有待证明的统计结论，也不强制读完一类才能理解下一类。编号提供顺读入口，但不是事件、步骤或事实因果。作者实际意图未取得，本档记录图面提供的路径。\n\n## 宏观／中观／微观三层\n\n| 层次 | 可见内容 | 支持的阅读 | 证据边界 |\n|---|---|---|---|\n| 宏观入口（约0.5—3秒为分析框架） | 深蓝反白主标题、副标题 | 识别主题和用途，发现左侧分类导航 | 最先看标题只是基于对比尺度的预测，不是眼动实测 |\n| 中观展开 | 六区标题与词条阵列 | 选择类别，横向扫描，比较升降高低多少等 | 主内容是表达资源，不是统计证据链；没有全图事实反转 |\n| 微观深挖与结尾 | 图形、英文、越文配对；末尾图表名称与提示语 | 逐项核对词义，页底导向使用建议 | 没有实证发现总结，没有学习效果证明 |\n\n\n## 按四阶段对应\n\n| 阶段 | 实际元素 | 功能 |\n|---|---|---|\n| 第一眼入口 | 写作任务与词汇主标题；描述图表数据的副标题 | 确定参考页能做什么 |\n| 主内容展开 | 趋势、比较、特征、程度数量、实用短语、图表类型 | 按类提供可查找资源 |\n| 局部对比／转折 | 上升下降、高低、多少、最高最低、略高略低 | 词义并置；不是未知边界揭示或数据反转 |\n| 收束 | 第6区图表名称；页底改写题目与多样词汇建议 | 补齐查阅资源，结束于使用建议，不是统计结论 |\n\n\n## 两种阅读路径\n\n顺读：主标题与用途→沿左侧编号向下→各模块横扫→页底提示。\n\n查找：主标题确认用途→直接选类目→找词条→图形、英文、越文往返核对→返回类目或跳至另一模块。后者更贴合结构功能；未测试读者实际顺序与速度。\n\n## 图文七层分工\n\n| 文案层 | 本图对应 | 边界 |\n|---|---|---|\n| 主标题 | 命名写作任务与词汇主题 | 不是定量判断或悬念问句 |\n| 副标题 | 说明图表数据描述用途 | 没有统计期间或样本范围 |\n| 机制示范图例 | 未见统计单位或非常规编码的独立图例 | 不能补一图符代表多少人 |\n| 直接标签 | 英文词条和越文释义紧邻图形 | 没有真实量值标数 |\n| 拐点异常批注 | 未见数据事件批注 | The graph illustrates等不是批注 |\n| 分区短评／收束 | 类名负责导航，页底提示负责建议 | 没有跨模块因果论述 |\n| 口径／来源脚注 | 未见明确作者、来源、统计口径 | Tip／Mẹo不是来源脚注 |\n\n\nOverall...是被收录的句式，不是本图总结；There is a clear trend of...是模板，不是数据趋势判断。叙事终点是让读者带走表达方式，不能补出已改善写作表现的结论。\n\n## 图文协同边界与隐喻\n\n图标给升降、比较、整体部分和对象轮廓等形态线索；英文确定被解释表达，越文提供释义。遮图／遮文检验没有实际执行，不报告理解百分比。常规物象与结构隐喻见[04](./04-视觉编码分析.md)，不能将全部图标视为新颖异质同构。\n\n规范：[NAR模式库](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/09-视觉叙事与隐喻架构/01-经典信息图叙事骨架模式库.md)｜[七类图文分工](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/09-视觉叙事与隐喻架构/03-图文协同与编辑文案分工规范.md)。\n\n[返回案例概览](./00-案例概览与原图来源.md)\n",
+        "06-ISOTYPE分析.md": "# 02-CASE-0003｜ISOTYPE-inspired图符分析\n\n## 层级判定\n\n最多归为**ISOTYPE-inspired形式借鉴**，不认定历史原作或规范方法级统计应用；形式相似不证明作者的影响来源。人形未声明每枚代表多少单位，无统计对象、来源与取整规则，The most还改变尺寸。\n\n本表“原型”是依据成图可辨认对象填写；“剥离”仅指成图未呈现的写实细节，不声称作者真实画过再删。抽象几何不强配现实原型。\n\n## 重复图符逐项转化\n\n| 信息概念 | 可辨现实原型 | 未呈现的写实细节 | 保留的轮廓 | 造型／朝向 | 颜色变体 | 排列规则 |\n|---|---|---|---|---|---|---|\n| The most／最多 | 人 | 五官、发型、服装纹理、立体明暗 | 圆头、躯干、双臂、分开双腿 | 正面站立轮廓式人形，非全组实心剪影 | 前四浅底黑线，最右蓝 | 单行五个，从左至右增高 |\n| The least／最少 | 人 | 五官、发型、服装纹理、立体明暗 | 头、躯干、双臂、双腿 | 正面站立、尺寸接近 | 前四浅底黑线，最右蓝 | 单行五个，脚部大致对齐 |\n| A majority of／大多数 | 人 | 五官、发型、服装纹理、立体明暗 | 头、躯干、双臂、双腿 | 正面站立、尺寸接近 | 前四蓝，最右浅底黑线 | 单行五个，脚部大致对齐 |\n| More than／多于 | 图面未提供；抽象圆点 | 不适用，无写实对象 | 圆形外轮廓 | 填色小圆，无朝向 | 左橙右蓝 | 左六个，两行三列；右一个；中间> |\n| Less than／少于 | 图面未提供；抽象圆点 | 不适用，无写实对象 | 圆形外轮廓 | 填色小圆，无朝向 | 左蓝右橙 | 左两个横排；右六个两行三列；中间< |\n\n\n五个人形、六个圆点等是图面标记计数，不是现实人数或统计值。蓝色不能自动解释为男性、受影响者、合格者。折线节点不能仅因重复出现就当成单位计数。\n\n## 其他具象图符逐项转化\n\n| 概念／位置 | 可辨现实原型 | 未呈现细节 | 保留特征 | 造型／方向／状态与组合 |\n|---|---|---|---|---|\n| It can be seen that | 眼睛 | 面部、睫毛、皮肤细节 | 眼睑、虹膜、瞳孔 | 正向眼形，内部蓝，单枚在短句左侧 |\n| It is clear that／页底提示 | 灯泡 | 玻璃反光、材质和接线细节 | 外形、底座、周围短线 | 竖直灯泡；短句旁线描，页底版本填黄 |\n| Overall | 夹板与清单 | 材质、纸张质感、真实正文 | 夹子、纸面边框、勾号横线 | 正向竖置，单枚线描 |\n| In general | 带经纬线球体 | 地表、材质细节 | 圆轮廓与经纬网格 | 浅蓝球形，单枚 |\n| As can be seen | 放大镜 | 折射、材质反光 | 圆镜框与短柄 | 蓝镜框，柄斜向右下，单枚 |\n| Figure(s) show(s) that | 文档纸张 | 纸纤维、真实正文 | 矩形纸面、折角、小图线横线 | 竖置折角文档，黑线配浅蓝 |\n| Over the period shown | 日历 | 真实年月日和纸张质感 | 顶部装订、矩形页面、内部格点 | 正向，顶部蓝，单枚 |\n| Make up | 拼图片 | 材质、图案、立体厚度 | 凸榫、凹口、嵌合边缘 | 蓝白拼片横向连接 |\n| Map | 折叠纸地图 | 可辨地名、比例尺、坐标和纸张质感 | 折痕、纸面轮廓、不规则区域线 | 横向折叠，蓝绿填色 |\n| The highest／The lowest | 领奖台式台阶 | 材质、场景、参赛者 | 中高侧低台阶、1／2／3 | 正向相邻框；最高图1填黄，最低图3填蓝 |\n| 标题写作图标 | 纸张与铅笔 | 纸笔材质、反光 | 纸面横线、笔杆与笔尖 | 竖纸与斜笔组合，标题右端 |\n\n\n趋势线、柱、扇形、交叠圆及≈、1+、1−是抽象形态或字符，不为了填原型栏编造现实对象。其他非具象图形逐项观察见[02](./02-基础数据集.md)。\n\n## 单位与跨视图复用边界\n\n单位代表量、余数／半图符规则均为图面未提供；不应用value/symbol_unit计算人数，不把四个蓝人形换算成已公布的人群比例。不跨图比较人形大小或跨形着墨面积作为量值。人形重复与填色语法可作形式研究，但不升级为规范ISOTYPE统计图。\n\n规范：[ISOTYPE概念与方法](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/03-ISOTYPE信息图/00-ISOTYPE概念与方法.md)。本地03专题与18方法标签只互链本案，不复制原图或新增一件历史ISOTYPE案例。\n\n[返回案例概览](./00-案例概览与原图来源.md)\n",
+        "07-Gestalt分析.md": "# 02-CASE-0003｜Gestalt、布局与知觉边界\n\n## 画幅、网格与负空间\n\n1024×1536px、2:3竖幅，顶部总标题＋六横向模块＋页底提示。模块间约8—11px；左右外边距十余px。窄左栏约16%，宽右栏约84%；右侧近似五列，不宣称像素全等。第1区三行，其余两行，第5区图左文右。高度随内容变化。\n\n留白主要分布在单元间、图标周围与图文之间；模块间和外边距较窄。左栏尤其第1区下方空白较多。浅中性像素约八成不等于八成留白，很多像素位于密集文字和细线之间。\n\n## 图形＋色彩的视觉重量\n\n| 区域 | 图形重量 | 色彩重量 | 关系 |\n|---|---|---|---|\n| 顶部 | 大字长横条 | 深蓝反白强对比 | 小面积建立强入口 |\n| 左栏 | 内容少、空白多 | 连续浅彩面与饱和编号 | 补足窄栏的存在感 |\n| 右侧 | 小图文字数量多、范围宽 | 浅底上零散彩色填充 | 以数量分布承接左侧色面 |\n| 页底 | 窄横栏与两段文字 | 小面积黄色图标 | 较轻的结束节点 |\n\n\n这是非镜像的重量分配解释，没有进行视觉重量定量测定。\n\n## 初级锚点\n\n整图观看时，顶部深蓝横条与反白大标题是最可能的首要锚点：大字号、连续色面、明暗对比、上缘位置共同作用；第二候选为左侧彩色编号与色带。0.5秒是所用分析框架，不是眼动实测；不能写成读者已在该时限理解六类内容。\n\n## 原则与具体作用\n\n| 机制 | 可见证据 | 组织作用 | 边界 |\n|---|---|---|---|\n| 接近律 | 英文和越文紧邻，整组靠近图标；第5区为左右配对 | 图、词、释义形成局部单元 | 组内距离与组间距离共同起作用，不证明数据因果 |\n| 相似律 | 编号、圆角模块、小图尺度、粗英文与轻斜体释义反复出现 | 构成同一参考页系统 | 跨图蓝色相似不代表同一统计状态 |\n| 良好连续律 | 趋势曲线、折线与Process内部路径连贯 | 支持小图内部方向与连接 | 页面对齐提供扫描线索，不证明六区连续叙事 |\n| 闭合律 | 大多数模块和图标边界已经完整 | 主要依靠现成边界识别 | 未见强烈依赖残缺轮廓补全的核心设计 |\n| 闭合开口方向 | 六区无用于串联正文的明确方向性缺口 | 未见以开口组织全图动线的证据 | 箭头方向来自箭头，不是容器缺口 |\n| 共同区域 | 每类处于完整圆角框，内部横线分行 | 类别边界最明确的线索 | 边框与色面协作，不是统计包含关系 |\n| 元素连接 | 折线连接节点，流程小图连接矩形 | 建立小图内部关系 | 无跨词条和六区流程连线 |\n| 一致连接 | 标题深蓝底、侧栏浅彩各自形成连通色面 | 色面自身形成单位 | 分离同色人形属于相似，不因同色即一致连接 |\n| 图底分离 | 深字细图在浅底，白标题在深蓝，灰线较弱 | 文字图标成为前景，结构线退后 | 微型标签仍需进一步注视，未做可读性实验 |\n\n\n本地十三研究条目不等于学术固定总数；本案特别将元素连接与一致连接分开。静态图不能验证同步或实际共同运动；不为填全原则而增加无证据结论。\n\n## 分组竞争与串读候选\n\n| 位置 | 可见原因 | 潜在风险 |\n|---|---|---|\n| 第5区下排前几组 | 相似上升折线图标、长短句、无竖向边界 | 整行连续感可能压过单元独立性 |\n| 第5区最右组 | 越文多一行，下部位置延伸 | 各组底部基线不齐，缩小时边界较难定位 |\n| 模块上下同列 | 近似同列位置重复 | 可能误认为固定对象纵向对照，图面并未声明全图所有列均对应 |\n| 跨小图蓝色 | 圆、人形、扇区复用蓝色 | 可能诱发同类状态联想，实际需逐图核对 |\n\n\n这些是版面风险候选，不是已发生的读者错误。第1区三行同时有绿／红／蓝、线形和横分隔的多重线索。未执行删除、移位、缩放后的受众对照实验。\n\n规范：[Gestalt框架](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/05-Gestalt视觉组织原则/00-Gestalt概念与分类框架.md)｜[感知与视觉重量](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/05-Gestalt视觉组织原则/05-视觉感知机制与错觉同构.md)。\n\n[返回案例概览](./00-案例概览与原图来源.md)\n",
+        "08-信息轮盘测定.md": "# 02-CASE-0003｜信息轮盘测定与人工结果\n\n采用老师[诊断模板](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/07-信息轮盘测定/01-信息轮盘测定表与诊断模板.md)的章节。十二端点评分由用户人工给出；模型仅整理前轮图面证据，没有代打分。\n\n## 一、选题与受众匹配校验（原则I—III）\n\n- 目标与背景：图面命名IELTS写作任务1词汇，提供英语／越南语；未取得实际受众名单、熟练度或课堂反馈。\n- 原则I内容—形式：按六类组织表达，列表、双语和图释直接对应内容；不强作统计图。\n- 原则II读者—机制：常规图形与双语提供识别线索，但实际理解度未测。\n- 原则III专业度：专业背景与熟练度未核实，不写已匹配结论。\n\n## 二、六轴双侧独立人工测定\n\n### 人工输入与来源\n\n用户先答“3分”，经澄清后明确答复：**“是，十二个端点全部各3分”**。确认日期2026-12-08。因此以下十二格均为人工3分，而不是模型推断或均分。人工逐项备注用户未提供；不能据相同分值自动宣称整体平衡或质量中等。\n\n| 轴 | 端点 | 人工分值 | 来源 | 人工备注 |\n|---|---|---|---|---|\n| 1 | 左端：抽象 | 3 | 用户人工明确确认 | 用户未提供 |\n| 1 | 右端：模拟 | 3 | 用户人工明确确认 | 用户未提供 |\n| 2 | 左端：实用 | 3 | 用户人工明确确认 | 用户未提供 |\n| 2 | 右端：修饰 | 3 | 用户人工明确确认 | 用户未提供 |\n| 3 | 左端：致密 | 3 | 用户人工明确确认 | 用户未提供 |\n| 3 | 右端：稀疏 | 3 | 用户人工明确确认 | 用户未提供 |\n| 4 | 左端：多维 | 3 | 用户人工明确确认 | 用户未提供 |\n| 4 | 右端：一维 | 3 | 用户人工明确确认 | 用户未提供 |\n| 5 | 左端：创新 | 3 | 用户人工明确确认 | 用户未提供 |\n| 5 | 右端：通用 | 3 | 用户人工明确确认 | 用户未提供 |\n| 6 | 左端：简洁 | 3 | 用户人工明确确认 | 用户未提供 |\n| 6 | 右端：冗余 | 3 | 用户人工明确确认 | 用户未提供 |\n\n\n[十二条原子评分CSV](./08-人工轮盘结果.csv)：左右端独立记录，尺度最小值和最大值分列，不做互补、不计算雷达面积排名。\n\n### 六组双侧图面证据（前轮原口径）\n\n| 左端 | 右端 | 左端证据 | 右端证据 | 判断边界 |\n|---|---|---|---|---|\n| 抽象 | 模拟 | 箭头、折线、圆点、扇区、柱形及>、<、=、≈ | 人形、眼睛、灯泡、日历、放大镜、拼图和地图保留物象轮廓 | 具象图标明显简化；抽象图形没有可核验统计比例尺 |\n| 实用 | 修饰 | 类名、编号、双语词条、图文配对、分隔线对应定位和内容 | 纸笔、星形、灯泡、彩色徽章和浅彩底面增加视觉表现 | 色块边框同时参与导航；未测试学习效率 |\n| 致密 | 稀疏 | 六区65组词条，第1区15组、其余各10组；第5区短句紧凑 | 图标周围有间隔，模块间有窄留白，左栏尤其第1区下部较空 | 浅底像素多不等于稀疏；条目多不等于统计信息深 |\n| 多维 | 一维 | 条目对应类别、英文、越南文与图形释义，局部并用颜色形状大小方向 | 多数为单词或短句配一个示意，各区并列，没有复杂联合分析 | 双语版本和内容类别不能直接计为多个统计变量 |\n| 创新 | 通用 | 六类表达、双语标签、逐项图释形成面向当前用途的具体组合 | 圆角模块、编号、五列阵列、常规柱折饼和生活图标 | 没有跨作品比较，不能从图面证实原创或新颖程度 |\n| 简洁 | 冗余 | 短词短句、简化图标、统一模板，没有大段解释正文 | 图形英文越文重复表达；部分同义词图形近似；页底提示双语 | 同义表达属于收录内容，不自动无效，也不等于深入解释 |\n\n\n整体轮盘画像与价值判定：用户未提供，本档不代填。\n\n## 三、受众认知检验\n\n### 理解度四必问：图面可回答内容\n\n| 问题 | 图面可回答内容 | 缺失／歧义 |\n|---|---|---|\n| 主题是什么 | 雅思写作任务1的图表描述词汇与短语 | 主题可由标题读出，不等于实测理解率 |\n| 现象与参数有哪些 | 六类表达与图表类型名录；没有已验证现实统计参数 | 量值、样本、分母、时期图面未提供 |\n| 强调部分怎样变化 | 升降线、对象颜色、人形与圆大小、局部蓝色高亮等 | 蓝色含义不统一，The smallest／The majority等有释义风险 |\n| 客观信息还是主观评论 | 词条原文、图形、布局是可观察材料；分类、隐喻和风险分析是本稿解释；页底为建议 | 不把模板句或页底建议当统计发现 |\n\n\n### 阅读与记忆状态\n\n- 眼动、真人走查：**未开展受众测试**。前轮阅读路径为版面推断，不冒称实际第一落点。\n- 理解答卷与正确率：**未开展受众测试**。\n- 5分钟与2周记忆：**未开展受众测试**。\n- 人工轮盘评分已经取得，不等于上述测试已经执行。\n\n## 四、信息效率、防退化与结构检查\n\n### 数据／油墨比线索\n\n本图是词条名录，不报告数值化数据／油墨比，也不因缺少统计数字就写0。未对必要内容、结构辅助和可删装饰做逐像素标注；前轮颜色面积不换算为油墨比。\n\n| 用途 | 图面证据 | 效率线索与边界 |\n|---|---|---|\n| 直接内容 | 英文词条、越文释义、类名 | 双语属于实质内容，未经受众判断不能算无效 |\n| 图形释义 | 升降线、比较柱、人形、扇形、图表小图 | 与词条有对应，但高亮歧义使其不能全部认作有效编码 |\n| 导航分组 | 编号、色面、外框、行分隔 | 结构油墨有组织对应，不直接表达词义 |\n| 重复辅助 | 同义表达的相近图形、双语 | 是否必要依赖任务，不由图面独自裁定 |\n| 外围装饰 | 纸笔、星形等 | 与主题／提示有关，不增加具体词条或量值，属非核心候选 |\n| 背景色面 | 暖白大底和浅彩栏 | 面积不直接充当油墨比；数字底色不等于实际印刷耗墨 |\n\n\n### 图表垃圾候选与反证\n\n| 候选 | 可见疑点 | 保留判断的反证／边界 |\n|---|---|---|\n| 纸笔、页底星形 | 不增加具体词条或释义 | 仍提示写作与提示栏位置 |\n| 色面、外框、分隔、编号叠加 | 同一分类多线索重复 | 分别支持定位和边界，不因重复即垃圾 |\n| 近似图示的同义词 | 多图形给相近视觉信息 | 不同英文表达属于收录任务 |\n| The most人形增大 | 混淆个体大小与数量 | 未声明真实单位，不证明扭曲某组真实人数 |\n| The smallest蓝圆最大 | 若蓝色高亮目标则词义冲突 | 高亮规则未说明，所指不能替定 |\n| The majority蓝扇形较小 | 若蓝色对应多数则可能冲突 | 白色较大，无图例不能断定蓝为多数 |\n| 统计外观小图 | 诱发比例倍数变化率估计 | 在词汇与类型介绍中，外观不证明冒充真实数据 |\n\n\n未见三维统计柱、透视饼图、浓重装饰纹理或遮盖图形的高密度背景网格，不套用这些问题。候选不等于已定性垃圾。\n\n### 其他结构检查\n\n| 检查项 | 已确认材料与限制 |\n|---|---|\n| 内容与风格顺序 | 类名、双语与图释有对应；不从成图倒推作者实际工作流程 |\n| 太复杂／太抽象／无美感／内容多 | 65条已分类；小字密集、图标抽象与词图歧义可记录；不能据此断言设计者没懂数据或没有美感 |\n| 三层组织 | 标题用途切入，类目与条目展开，支持自主导航；无深度统计挖掘 |\n| 新奇性—冗余 | 常见图形配双语图释，重复有功能可能；原创性和阅读门槛未实测 |\n\n\n## 五、诊断、可复刻方法与回写\n\n### 已有有效线索\n\n类目与成员对应；图文紧邻；六区及行分隔明确；标题与分类导航有尺度和对比差。这里只记录支持线索，不写学习效率已提高。\n\n### 已确认问题与风险\n\n第5区长短句、相似小图和末列换行形成串读候选；小图缺量值尺度；The most尺寸、The smallest高亮、The majority扇区含义需保留歧义；作者来源未核。橙徽章参考反白对比最低。所有影响均未开展受众验证。\n\n### 可复刻配方\n\n窄分类栏＋宽词条矩阵、主次标签字阶、稳定细线与浅底、局部色相分类；适用于前轮所述参考页形式，不作为所有信息图默认。真实统计几何、未知量值和署名不因复刻而补造。未生图，未通过图像还原验收。\n\n### 跨库回写清单\n\n01编目定义补词汇名录判例；02主标签唯一存档并在06辅助索引；03补ISOTYPE-inspired边界而不冒充历史原作；04区分共同区域、元素连接、一致连接和缺口；05区分图表外形与可核验统计；08记录颜色作用域与测量边界；09记录NAR-05与模板句边界；10登记人工输入和未测试状态。回写是本案结论索引，不新增普适规律。\n\n[返回案例概览](./00-案例概览与原图来源.md)\n"
+      },
+      "relatedStudies": {
+        "isotype": {
+          "kind": "inspired",
+          "analysisFile": "06-ISOTYPE分析.md",
+          "countsAsHistoricalStudy": false
+        },
+        "gestalt": {
+          "analysisFile": "07-Gestalt分析.md",
+          "rules": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            12
+          ]
+        },
+        "style": {
+          "id": "SC-0001",
+          "archive": "07-通用视觉风格克隆系统/style_library/SC-0001-pastel-modular-outline",
+          "maturity": "初提未测",
+          "visualValidation": "not_run"
+        }
       }
     }
   ]

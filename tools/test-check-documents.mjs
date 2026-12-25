@@ -27,7 +27,7 @@ async function fixture() {
     await write(root, `03-ISOTYPE信息图/${path}`, '# ISOTYPE\n');
   }
   for (let i = 1; i <= 13; i++) await write(root, `04-Gestalt视觉组织原则/01-规则定义/G${i}.md`, '# 规则\n');
-  for (let i = 1; i <= 8; i++) await write(root, `06-XXX主题信息图形设计/${i}/README.md`, '# 阶段\n');
+  for (let i = 1; i <= 8; i++) await write(root, `06-雨落江城信息图形设计/${i}/README.md`, '# 阶段\n');
   await write(root, 'notes.md', '# 文献笔记\n\n## 重复标题\n\n## 重复标题\n\n[本页](#重复标题-1)\n');
   await write(root, 'README.md', '# 入口\n\n[跨页](./notes.md#%E9%87%8D%E5%A4%8D%E6%A0%87%E9%A2%98)\n');
   return root;

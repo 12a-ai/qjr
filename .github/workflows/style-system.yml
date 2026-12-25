@@ -23,3 +23,6 @@ jobs:
       - name: Test case evidence and quota failures
         shell: pwsh
         run: node --test tools/test-check-cases.mjs tools/test-unit-symbols.mjs
+      - name: Recompute Wuhu precipitation and verify poster geometry
+        shell: pwsh
+        run: node tools/rain/check.cjs

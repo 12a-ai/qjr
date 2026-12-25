@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-0001",
+  "name": {
+    "zh": "浅彩分区细线参考图解",
+    "en": "Pastel modular thin-outline reference graphics"
+  },
+  "status": "reviewed",
+  "sources": [
+    {
+      "id": "02-CASE-0003",
+      "location": "../../../02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0003-writing-task-1-vocabulary-ielts/WRITING-TASK-1-VOCABULARY-IELTS.png",
+      "viewed": true,
+      "sha256": "77cd0a8afb326336cefff5b07aaf272b2845227bf55d61be88ead4665da1c6c8"
+    }
+  ],
+  "excluded_source_elements": [
+    {
+      "zh": "雅思",
+      "en": "IELTS"
+    },
+    {
+      "zh": "写作任务1词汇",
+      "en": "WRITING TASK 1 VOCABULARY"
+    }
+  ],
+  "style": {
+    "rules": {
+      "A1": {
+        "state": "active",
+        "kind": "inference",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "扁平图解式参考页，以标题、分类和微型图释组织信息；不推定物理媒介、年代、软件或作者立场。",
+        "en": "A flat diagrammatic reference page organized by headings, categories and miniature explanations; do not infer physical medium, period, software or authorial intent."
+      },
+      "B1": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "暖白底#FBF8F3、深蓝标题#194164，浅彩面承担分类，少量较饱和色用于编号和局部图示；净色占比未测定。",
+        "en": "Warm off-white ground #FBF8F3 and a deep navy header #194164, with pale category panels and small saturated index or glyph accents; net color shares are unmeasured."
+      },
+      "B2": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "近乎平光，无明确统一的场景光源或投影方向，局部色面只有轻微明暗起伏。",
+        "en": "Nearly flat lighting, without a clear unified scene light or cast-shadow direction, with only slight tonal variation within color fields."
+      },
+      "B3": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "窄分类侧栏配宽内容矩阵；参考图为六个横模块和五列小图标签，换题时行列数由独立版式内容决定。",
+        "en": "Narrow category sidebars beside wide content matrices; the reference uses six horizontal modules and five glyph-label columns, while adapted row and column counts belong to the separate content layout."
+      },
+      "B4": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "主标题与微型图释形成显著尺度差，没有中央主角插画；不把图形大小自动当作量值。",
+        "en": "A strong scale difference separates the headline from miniature explanations, without a central hero illustration; glyph size is not automatically a quantitative value."
+      },
+      "C1": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "几何简化轮廓、细描边与少量平涂，直线、折线和平滑曲线并用，箭头常为开放折角形；字体接近Arial／Helvetica，粗直立主标签配轻斜体次标签，确切字库未鉴定。",
+        "en": "Simplified geometric contours, thin outlines and sparse flat fills combine straight, angular and smoothly curved lines with open angled arrowheads; Arial/Helvetica-like sans serif pairs bold upright primary labels with lighter italic secondary labels, without identifying an exact font file."
+      },
+      "C2": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "形状边界总体明确，栅格抗锯齿略软，没有显著丢失边；避免水彩渗边和烟雾式消散。",
+        "en": "Mostly definite shape boundaries with mildly softened raster antialiasing and no prominent lost edges; avoid watercolor bleeding or smoky dissolution."
+      },
+      "C3": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "标题、图标和文字均完整呈现，差别主要是尺度与复杂度，不采用中心精绘、外围草稿化。",
+        "en": "Headings, glyphs and labels are consistently finished; differences concern scale and complexity rather than a polished center and sketch-like periphery."
+      },
+      "C4": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "高明度哑光数字表面，只有轻微像素与色面起伏；未见可辨纸纤维、网点或套印错位证据。",
+        "en": "A high-key matte digital surface with slight pixel and tonal variation; no identifiable paper fibers, halftone dots or print misregistration are established."
+      },
+      "D1": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "物象压缩为独立简化小图，多数正向呈现；保留识别轮廓，不补真实环境、景深或人物情节。",
+        "en": "Objects become isolated simplified glyphs, mostly shown frontally; retain identifying contours without adding realistic environments, depth of field or character narratives."
+      },
+      "E1": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "高密度目录阵列，小图与双层标签重复，单元之间保留间隔和细分隔线；浅底面积不等于负空间。",
+        "en": "A dense reference grid repeats glyphs and paired label tiers, preserving cell gaps and thin separators; light-ground area is not equivalent to negative space."
+      },
+      "E2": {
+        "state": "active",
+        "kind": "inference",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "深蓝反白大标题是首眼锚点候选，其次为左侧彩色编号；这是版面推断，不是眼动实测。",
+        "en": "The reversed headline on navy is the candidate first anchor, followed by colored sidebar indices; this is a layout inference, not an eye-tracking result."
+      },
+      "E3": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "zh": "深色横条对浅色大底，大标题对微型标签，规则网格对弯曲箭头，淡色面对饱和小色块。",
+        "en": "Dark header versus light ground, large headline versus micro labels, rigid grid versus curved arrows, and pale panels versus small saturated accents."
+      }
+    },
+    "parameters": {
+      "palette": [
+        {
+          "role": "dominant",
+          "hex": "#FBF8F3",
+          "ratio": null
+        },
+        {
+          "role": "secondary",
+          "hex": "#194164",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#EEF1DC",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#FEE9CC",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#D3E3F0",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#EEE1EA",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#CDDDDD",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#FADBE1",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#4A9331",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#E28908",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#11538C",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#865892",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#0F9291",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#E56178",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#5FA347",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#DA4B3E",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#FAA93D",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#6DA8D9",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#8275AD",
+          "ratio": null
+        },
+        {
+          "role": "secondary",
+          "hex": "#BCBBB6",
+          "ratio": null
+        },
+        {
+          "role": "secondary",
+          "hex": "#13120E",
+          "ratio": null
+        },
+        {
+          "role": "secondary",
+          "hex": "#F5FAFC",
+          "ratio": null
+        },
+        {
+          "role": "secondary",
+          "hex": "#253B5F",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#FDD67E",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#FAD678",
+          "ratio": null
+        }
+      ],
+      "negative_space": null,
+      "subject_area": null,
+      "light_temperature_k": null
+    },
+    "anchors": [
+      "B1",
+      "B3",
+      "C1",
+      "E1",
+      "E3"
+    ],
+    "negative": [
+      {
+        "zh": "写实摄影、3D渲染、塑料光泽、强戏剧照明、投影、霓虹",
+        "en": "photorealism, 3D rendering, glossy plastic, dramatic lighting, cast shadows, neon glow"
+      },
+      {
+        "zh": "厚重纸纤维、旧纸污渍、水彩渗边、套印错位",
+        "en": "heavy paper fibers, grunge stains, watercolor bleeding, print misregistration"
+      },
+      {
+        "zh": "装饰衬线、书法、词云、放射版式、巨大中心插画",
+        "en": "ornate serif lettering, calligraphy, word clouds, radial layouts, giant central illustrations"
+      },
+      {
+        "zh": "不一致线宽、立体渐变、过量装饰、虚构数值单位、乱码与扭曲图表",
+        "en": "inconsistent stroke weights, volumetric gradients, excessive decoration, invented values or units, garbled text, distorted charts"
+      }
+    ],
+    "concise_zh": "暖白底深蓝反白大标题，浅彩窄侧栏配宽列阵，编号徽章重复导航，粗直立主标签配轻斜体次标签，细描边小图少量平涂，灰细线分行，密集单元保持间隔，近乎平光哑光表面，标题与微型图释形成尺度差。"
+  },
+  "bridge": {
+    "color": {
+      "zh": "按给定类别与状态分配颜色；参考色提供形式约束，不把局部强调色强制为全图统一数据语义。",
+      "en": "Assign colors using supplied categories and states; reference colors constrain form without forcing local accents into a universal data meaning."
+    },
+    "material": {
+      "zh": "新内容仍用细描边和简化平涂表示，不因主体材质添加照片反光或厚重纹理。",
+      "en": "Render supplied content with thin outlines and simplified flat fills rather than adding photographic reflections or heavy textures for its material."
+    },
+    "space": {
+      "zh": "保留窄侧栏和宽矩阵的关系；密度受准确文案与可读性约束，不补未知量值。",
+      "en": "Preserve the narrow-sidebar and wide-matrix relationship; exact wording and legibility constrain density, without filling unknown values."
+    },
+    "focus": {
+      "character": {
+        "zh": "突出给定内容的辨识轮廓和准确标签，保持细线与简化填色；不声称跨题材迁移已经验证。",
+        "en": "Prioritize the supplied content’s identifying contours and exact labels using thin outlines and simplified fills; do not claim that cross-topic transfer has been verified."
+      },
+      "product": {
+        "zh": "突出给定内容的辨识轮廓和准确标签，保持细线与简化填色；不声称跨题材迁移已经验证。",
+        "en": "Prioritize the supplied content’s identifying contours and exact labels using thin outlines and simplified fills; do not claim that cross-topic transfer has been verified."
+      },
+      "space": {
+        "zh": "突出给定内容的辨识轮廓和准确标签，保持细线与简化填色；不声称跨题材迁移已经验证。",
+        "en": "Prioritize the supplied content’s identifying contours and exact labels using thin outlines and simplified fills; do not claim that cross-topic transfer has been verified."
+      },
+      "poster": {
+        "zh": "突出给定内容的辨识轮廓和准确标签，保持细线与简化填色；不声称跨题材迁移已经验证。",
+        "en": "Prioritize the supplied content’s identifying contours and exact labels using thin outlines and simplified fills; do not claim that cross-topic transfer has been verified."
+      },
+      "typography": {
+        "zh": "突出给定内容的辨识轮廓和准确标签，保持细线与简化填色；不声称跨题材迁移已经验证。",
+        "en": "Prioritize the supplied content’s identifying contours and exact labels using thin outlines and simplified fills; do not claim that cross-topic transfer has been verified."
+      }
+    }
+  }
+}

@@ -18,6 +18,23 @@ test('13 systems and five distinct anchors are explicit', () => {
   assert.equal(Object.keys(SYSTEMS).length, 13);
   assert.equal(validateProfile(base).style.anchors.length, 5);
 });
+
+test('unquantified confidence and net color shares remain null in every output', () => {
+  const p=clone(base);for(const r of Object.values(p.style.rules))r.confidence=null;
+  for(const c of p.style.parameters.palette)c.ratio=null;
+  const r=compile(p,tp).results[0];
+  assert.ok(r.en_json.style_dna_locked.parameters.palette.every(c=>c.ratio===null));
+  assert.equal(r.en_json.style_dna_locked.rules.A1.confidence,null);
+  assert.ok(r.natural_language.en_template.includes('net color share unmeasured'));
+  assert.ok(r.natural_language.zh_template.includes('净色占比未测定'));
+  assert.doesNotMatch(r.natural_language.en_template,/(?:dominant|secondary|accent) #[0-9a-f]{6} 0%/i);
+  assert.equal((r.natural_language.en_template.match(/net color share unmeasured/g)??[]).length,p.style.parameters.palette.length);
+});
+
+test('partial missing shares cannot silently normalize the measured colors',()=>{
+  const p=clone(base);p.style.parameters.palette[0].ratio=null;
+  assert.throws(()=>validateProfile(p),/all measured or all null/);
+});
 test('four outputs compile from one source and contain all rules', () => {
   const r = compile(base, sw).results[0];
   assert.deepEqual(Object.keys(r), ['zh_json', 'en_json', 'zh_concise', 'natural_language']);

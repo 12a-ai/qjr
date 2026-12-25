@@ -1,0 +1,16 @@
+{
+  "style_id": "SC-0001",
+  "style_hash": "ccb14b2cf412e6c27f56f95084d2d5918d6bb83722a0961186bef14e3691d6b8",
+  "mode": "TEMPLATE",
+  "formats": [
+    "zh_json",
+    "en_json",
+    "zh_concise",
+    "natural_language"
+  ],
+  "warnings": [],
+  "visual_validation": "not_run",
+  "extraction_review": "用户已确认前轮提取结论",
+  "migration_maturity": "初提未测",
+  "numeric_boundary": "confidence为null；净色占比全部null；不把区域色组面积伪装单色净占比"
+}

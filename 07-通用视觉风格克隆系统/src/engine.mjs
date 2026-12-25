@@ -53,7 +53,7 @@ export function validateProfile(p) {
     pair(r, id);
     if (!['active', 'not_applicable', 'unknown'].includes(r.state)) fail(`${id}: invalid state`);
     if (!['observation', 'inference', 'user_requirement', 'design_choice'].includes(r.kind)) fail(`${id}: invalid evidence kind`);
-    if (!finiteRatio(r.confidence)) fail(`${id}: confidence out of range`);
+    if (r.confidence !== null && !finiteRatio(r.confidence)) fail(`${id}: confidence out of range`);
     if (!Array.isArray(r.source_ids) || r.source_ids.some(s => !p.sources.some(v => v.id === s))) fail(`${id}: unknown source id`);
     if (r.kind === 'observation' && (!r.source_ids.length || r.source_ids.some(s => !p.sources.find(v => v.id === s).viewed))) fail(`${id}: observation requires viewed source`);
     if (p.status === 'reviewed' && r.state === 'unknown') fail(`${id}: unresolved rule in reviewed profile`);
@@ -63,9 +63,11 @@ export function validateProfile(p) {
   if (!Array.isArray(q.palette) || !q.palette.length) fail('palette required');
   for (const c of q.palette) {
     exactKeys(c, ['role', 'hex', 'ratio'], 'palette color');
-    if (!['dominant', 'secondary', 'accent'].includes(c.role) || !/^#[a-f0-9]{6}$/i.test(c.hex) || !finiteRatio(c.ratio)) fail('invalid palette color');
+    if (!['dominant', 'secondary', 'accent'].includes(c.role) || !/^#[a-f0-9]{6}$/i.test(c.hex) || (c.ratio !== null && !finiteRatio(c.ratio))) fail('invalid palette color');
   }
-  if (Math.abs(q.palette.reduce((s, c) => s + c.ratio, 0) - 1) > 1e-6) fail('palette ratios must sum to 1');
+  const unknownRatios=q.palette.filter(c=>c.ratio===null).length;
+  if (unknownRatios && unknownRatios!==q.palette.length) fail('palette ratios must be all measured or all null');
+  if (!unknownRatios && Math.abs(q.palette.reduce((s, c) => s + c.ratio, 0) - 1) > 1e-6) fail('palette ratios must sum to 1');
   if (new Set(q.palette.map(c => c.hex.toUpperCase())).size !== q.palette.length) fail('duplicate palette color');
   for (const k of ['negative_space', 'subject_area']) {
     const v = q[k];
@@ -128,7 +130,7 @@ function project(x, lang) {
   return Object.fromEntries(Object.entries(x).map(([k, v]) => [lang === 'zh' ? (ZH_KEYS[k] || k) : k, project(v, lang)]));
 }
 function parameterText(q, lang) {
-  const palette = q.palette.map(c => `${c.role} ${c.hex} ${+(c.ratio * 100).toFixed(4)}%`).join(', ');
+  const palette = q.palette.map(c => `${c.role} ${c.hex} ${c.ratio===null?(lang==='zh'?'净色占比未测定':'net color share unmeasured'):+(c.ratio * 100).toFixed(4)+'%'}`).join(', ');
   const range = v => v === null ? (lang === 'zh' ? '未测定，不推测' : 'unmeasured; do not invent') : v.map(x => +(x * 100).toFixed(4)).join('–') + '%';
   return lang === 'zh'
     ? `调色板：${palette}。留白面积：${range(q.negative_space)}；主体面积：${range(q.subject_area)}；色温：${q.light_temperature_k?.join('–') ?? '未测定'} K。`

@@ -11,7 +11,7 @@ const table=(heads,rows)=>'| '+heads.map(md).join(' | ')+' |\n|'+heads.map(()=>'
 const link=(from,to)=>{let p=relative(dirname(resolve(root,from)),resolve(root,to)).replaceAll('\\','/');return p.startsWith('.')?p:'./'+p;};
 const put=async(p,t)=>{await mkdir(dirname(resolve(root,p)),{recursive:true});await writeFile(resolve(root,p),t.trimEnd()+'\n');};
 const csv=(headers,rows)=>headers.join(',')+'\n'+rows.map(r=>headers.map(h=>'"'+String(r[h]??'').replaceAll('"','""')+'"').join(',')).join('\n')+'\n';
-const overview=c=>`${caseRoot}/${tags[c.tag-1]}/CASE-${String(c.number).padStart(4,'0')}-${c.slug}/00-案例概览与原图来源.md`;
+const overview=c=>`${c.caseDirectory??`${caseRoot}/${tags[c.tag-1]}/CASE-${String(c.number).padStart(4,'0')}-${c.slug}`}/00-案例概览与原图来源.md`;
 for(const c of catalog.cases){
  const base=dirname(overview(c)).replaceAll('\\','/');
  const keys=[...new Set(c.data.flatMap(Object.keys))];

@@ -1,0 +1,37 @@
+{
+  "mode": "TEMPLATE",
+  "category": "poster",
+  "aspect_ratio": "2:3",
+  "series_anchor": {
+    "zh": "当前只生成通用母版，没有指定新的主题或系列身份",
+    "en": "A reusable template only; no new theme or series identity is specified"
+  },
+  "frames": [
+    {
+      "subject": {
+        "zh": "由后续独立主题输入提供",
+        "en": "To be supplied by a separate content input"
+      },
+      "action": {
+        "zh": "由后续独立主题输入提供",
+        "en": "To be supplied by a separate content input"
+      },
+      "environment": {
+        "zh": "由后续独立主题输入提供",
+        "en": "To be supplied by a separate content input"
+      },
+      "detail": {
+        "zh": "由后续独立主题输入提供",
+        "en": "To be supplied by a separate content input"
+      },
+      "text": {
+        "zh": "由后续独立主题输入提供",
+        "en": "To be supplied by a separate content input"
+      },
+      "layout": {
+        "zh": "由后续独立主题输入提供",
+        "en": "To be supplied by a separate content input"
+      }
+    }
+  ]
+}

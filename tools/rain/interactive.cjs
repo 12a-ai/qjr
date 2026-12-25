@@ -1,0 +1,11 @@
+const fs=require('node:fs'), path=require('node:path')
+const {folder}=require('./layout.cjs')
+const {calculate,terms,root}=require('./data.cjs')
+const {summary,blocks,tables}=calculate()
+const hero=fs.readFileSync(path.join(folder(4),'画风轨资产/江岸.svg'),'utf8')
+const rain=tables.基础数据集.slice(1).map(row=>Number(row[1]))
+let index=0
+const rows=blocks.map(b=>[b.start,b.total/10,rain.slice(index,index+=b.n)])
+const html=fs.readFileSync(path.join(__dirname,'explorer.html'),'utf8').replace('<!--panel-->',hero)
+  .replace('/*values*/null',JSON.stringify({terms,rows,means:summary.map(s=>s.avg),counts:summary.map(s=>s.peaks)}))
+fs.writeFileSync(path.join(root,'../../06-雨落江城信息图形设计/08-设计实施/03-最终交付/雨落江城.html'),html)

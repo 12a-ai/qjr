@@ -59,7 +59,7 @@ $nestedLogicFiles = @(Get-ChildItem -LiteralPath $logicDirectory -Directory | Fo
 if ($nestedLogicFiles.Count -gt 0) { $problems.Add('01 must not hide extra files in subdirectories.') }
 $rules = @(Get-ChildItem -LiteralPath (Join-Path $rootPath '04-Gestalt视觉组织原则/01-规则定义') -File -Filter '*.md')
 if ($rules.Count -ne 13) { $problems.Add('Gestalt working catalogue must contain 13 entries.') }
-$stages = @(Get-ChildItem -LiteralPath (Join-Path $rootPath '06-XXX主题信息图形设计') -Directory)
+$stages = @(Get-ChildItem -LiteralPath (Join-Path $rootPath '06-雨落江城信息图形设计') -Directory)
 if ($stages.Count -ne 8) { $problems.Add('Theme workspace must contain eight stage directories.') }
 if (-not (Test-Path -LiteralPath (Join-Path $rootPath '02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/00-标签说明.md'))) { $problems.Add('ISOTYPE method tag is missing.') }
 $caseRoot = Join-Path $rootPath '02-信息图形类型案例'

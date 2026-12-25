@@ -1,0 +1,298 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "id": "SC-0001",
+    "name": "Pastel modular thin-outline reference graphics",
+    "status": "reviewed",
+    "mode": "TEMPLATE",
+    "style_hash": "ccb14b2cf412e6c27f56f95084d2d5918d6bb83722a0961186bef14e3691d6b8",
+    "series_hash": "49825bb71ada8946b7b156e70a9bebaba39053ed389878b48e58bf28cc9f1006",
+    "excluded_source_elements": [
+      "IELTS",
+      "WRITING TASK 1 VOCABULARY"
+    ]
+  },
+  "style_dna_locked": {
+    "rules": {
+      "A1": {
+        "state": "active",
+        "kind": "inference",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "A flat diagrammatic reference page organized by headings, categories and miniature explanations; do not infer physical medium, period, software or authorial intent."
+      },
+      "B1": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "Warm off-white ground #FBF8F3 and a deep navy header #194164, with pale category panels and small saturated index or glyph accents; net color shares are unmeasured."
+      },
+      "B2": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "Nearly flat lighting, without a clear unified scene light or cast-shadow direction, with only slight tonal variation within color fields."
+      },
+      "B3": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "Narrow category sidebars beside wide content matrices; the reference uses six horizontal modules and five glyph-label columns, while adapted row and column counts belong to the separate content layout."
+      },
+      "B4": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "A strong scale difference separates the headline from miniature explanations, without a central hero illustration; glyph size is not automatically a quantitative value."
+      },
+      "C1": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "Simplified geometric contours, thin outlines and sparse flat fills combine straight, angular and smoothly curved lines with open angled arrowheads; Arial/Helvetica-like sans serif pairs bold upright primary labels with lighter italic secondary labels, without identifying an exact font file."
+      },
+      "C2": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "Mostly definite shape boundaries with mildly softened raster antialiasing and no prominent lost edges; avoid watercolor bleeding or smoky dissolution."
+      },
+      "C3": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "Headings, glyphs and labels are consistently finished; differences concern scale and complexity rather than a polished center and sketch-like periphery."
+      },
+      "C4": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "A high-key matte digital surface with slight pixel and tonal variation; no identifiable paper fibers, halftone dots or print misregistration are established."
+      },
+      "D1": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "Objects become isolated simplified glyphs, mostly shown frontally; retain identifying contours without adding realistic environments, depth of field or character narratives."
+      },
+      "E1": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "A dense reference grid repeats glyphs and paired label tiers, preserving cell gaps and thin separators; light-ground area is not equivalent to negative space."
+      },
+      "E2": {
+        "state": "active",
+        "kind": "inference",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "The reversed headline on navy is the candidate first anchor, followed by colored sidebar indices; this is a layout inference, not an eye-tracking result."
+      },
+      "E3": {
+        "state": "active",
+        "kind": "observation",
+        "confidence": null,
+        "source_ids": [
+          "02-CASE-0003"
+        ],
+        "description": "Dark header versus light ground, large headline versus micro labels, rigid grid versus curved arrows, and pale panels versus small saturated accents."
+      }
+    },
+    "parameters": {
+      "palette": [
+        {
+          "role": "dominant",
+          "hex": "#FBF8F3",
+          "ratio": null
+        },
+        {
+          "role": "secondary",
+          "hex": "#194164",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#EEF1DC",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#FEE9CC",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#D3E3F0",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#EEE1EA",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#CDDDDD",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#FADBE1",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#4A9331",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#E28908",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#11538C",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#865892",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#0F9291",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#E56178",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#5FA347",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#DA4B3E",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#FAA93D",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#6DA8D9",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#8275AD",
+          "ratio": null
+        },
+        {
+          "role": "secondary",
+          "hex": "#BCBBB6",
+          "ratio": null
+        },
+        {
+          "role": "secondary",
+          "hex": "#13120E",
+          "ratio": null
+        },
+        {
+          "role": "secondary",
+          "hex": "#F5FAFC",
+          "ratio": null
+        },
+        {
+          "role": "secondary",
+          "hex": "#253B5F",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#FDD67E",
+          "ratio": null
+        },
+        {
+          "role": "accent",
+          "hex": "#FAD678",
+          "ratio": null
+        }
+      ],
+      "negative_space": null,
+      "subject_area": null,
+      "light_temperature_k": null
+    },
+    "anchors": [
+      "B1",
+      "B3",
+      "C1",
+      "E1",
+      "E3"
+    ],
+    "negative": [
+      "photorealism, 3D rendering, glossy plastic, dramatic lighting, cast shadows, neon glow",
+      "heavy paper fibers, grunge stains, watercolor bleeding, print misregistration",
+      "ornate serif lettering, calligraphy, word clouds, radial layouts, giant central illustrations",
+      "inconsistent stroke weights, volumetric gradients, excessive decoration, invented values or units, garbled text, distorted charts"
+    ]
+  },
+  "adaptation_bridge": {
+    "category": "poster",
+    "color": "Assign colors using supplied categories and states; reference colors constrain form without forcing local accents into a universal data meaning.",
+    "material": "Render supplied content with thin outlines and simplified flat fills rather than adding photographic reflections or heavy textures for its material.",
+    "space": "Preserve the narrow-sidebar and wide-matrix relationship; exact wording and legibility constrain density, without filling unknown values.",
+    "focus": "Prioritize the supplied content’s identifying contours and exact labels using thin outlines and simplified fills; do not claim that cross-topic transfer has been verified."
+  },
+  "theme_slot": {
+    "subject": "To be supplied by a separate content input",
+    "action": "To be supplied by a separate content input",
+    "environment": "To be supplied by a separate content input",
+    "detail": "To be supplied by a separate content input",
+    "text": "To be supplied by a separate content input",
+    "layout": "To be supplied by a separate content input",
+    "aspect_ratio": "2:3",
+    "series_anchor": "A reusable template only; no new theme or series identity is specified"
+  }
+}
