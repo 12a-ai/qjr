@@ -2,6 +2,8 @@ const path=require('node:path'),{pathToFileURL}=require('node:url'),assert=requi
 const {chromium}=require('playwright')
 const {root,calculate}=require('./data.cjs')
 const {blocks}=calculate()
+const {city,districts,byBlock}=require('./statistics.cjs')
+require('node:fs').mkdirSync('tools/.work/qjr',{recursive:true})
 ;(async()=>{
 const browser=await chromium.launch({channel:process.env.RAIN_BROWSER||'msedge',headless:true,timeout:20000})
 try{
@@ -17,6 +19,19 @@ try{
     assert.equal(await page.locator('#chart button').count(),24)
     assert.equal(await page.locator('#years button').count(),10)
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),width)
+    for(const poster of await page.locator('#works button').all()){
+      await poster.click()
+      const full=page.locator('#viewer img')
+      assert(await full.isVisible())
+      assert.equal(await full.evaluate(async img=>{await img.decode();return img.naturalWidth}),1250)
+      await page.click('#close')
+    }
+    for(const [i,row] of [city,...districts].entries()){
+      await page.selectOption('#district',String(i))
+      assert.deepEqual(await page.locator('#months b').allTextContents(),row.slice(5))
+      assert((await page.innerText('#annual')).includes(row[1]))
+    }
+    await page.selectOption('#district','0')
     await page.selectOption('#cycle','6')
     await page.click('#chart button:nth-child(6)')
     assert.match(await page.innerText('#sum'),/155.9/)
@@ -30,13 +45,13 @@ try{
         for(let t=0;t<24;t++){
           document.getElementById('chart').children[t].click()
           const row=[...document.querySelectorAll('#daily em')].map(el=>Number(el.textContent))
-          result.push([row.length,Math.round(row.reduce((a,b)=>a+b,0)*10)])
+          result.push([row.length,document.getElementById("sum").textContent,Math.round(row.reduce((a,b)=>a+b,0)*10)])
         }
       }
       return result
     })
-    assert.deepEqual(rendered,blocks.map(b=>[b.n,b.total]))
-    console.log(width,'240 intervals and 3653 day totals OK')
+    assert.deepEqual(rendered,blocks.map((b,i)=>[b.n,b.n+' 天，湿日 '+byBlock[i].w+' 天，共 '+(b.total/10).toFixed(1)+' 毫米',b.total]))
+    console.log(width,'both posters, 96 monthly values, 240 wet-day counts and 3653 day totals OK')
   }
   assert.deepEqual(errors,[])
 }finally{await browser.close()}

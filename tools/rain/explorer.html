@@ -4,11 +4,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>雨落江城 · 芜湖的节气雨历 | 钱佳蕊</title>
 <style>
-:root{--ink:#103849;--blue:#157883;--red:#b03e27;--paper:#f9f7ef;--pale:#d4e5df}
+:root{--ink:#0D3541;--blue:#166963;--red:#ac3926;--paper:#faf4e5;--pale:#d4e5df}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;color:var(--ink)}
 main,footer,header article{max-width:1180px;width:91%;margin:auto}header{position:relative;overflow:hidden;border-bottom:1px solid #abc4c1}
-header article{position:relative;padding:32px 0 35px}header svg{position:absolute;right:0;bottom:0;width:auto;height:100%}
-h1,h2,h3,p{margin:0}h1,h2,h3{font-family:"Noto Serif SC",SimSun,serif}h1{font-size:clamp(40px,6vw,82px);letter-spacing:.075em;line-height:1.35;margin:9px 0}h1 small{border:2px solid var(--red);padding:3px 5px;font-size:14px;letter-spacing:.08em;vertical-align:middle;color:var(--red);writing-mode:vertical-rl}
+header article{position:relative;padding:20px 0;text-align:center}header{border-top:5px solid #0D3541}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:"Noto Serif SC",SimSun,serif}h1{font-size:clamp(39px,5vw,66px);letter-spacing:.075em;line-height:1.35;margin:9px 0}h1 small{border:2px solid var(--red);padding:3px 5px;font-size:14px;letter-spacing:.08em;vertical-align:middle;color:var(--red);writing-mode:vertical-rl}
 header p,label{color:var(--blue);font-weight:600}header p{letter-spacing:.15em}section{padding:24px 0 21px;border-bottom:1px solid #abc4c1}
 h2{font-size:clamp(21px,2.2vw,30px)}h3{font-size:22px}.row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:13px}
 select,button{font:inherit;color:inherit;cursor:pointer;background:none}select{border:1px solid #85aba6;padding:6px 14px;border-radius:5px;background:var(--paper)}button:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:1px}
@@ -20,26 +20,80 @@ button.bar:hover{background:#e5eee8}button[aria-pressed=true]{color:var(--red)}b
 #stat{font-size:19px;color:var(--red);font-weight:bold}.dual{display:grid;grid-template-columns:1fr 1.2fr;gap:32px}
 #daily .bar span{font:12px Consolas,monospace}#daily .bar i{background:#527f88}.caption{margin-top:12px;font-size:15px}
 footer{padding:22px 0 34px;line-height:1.85;font-size:13px}a{color:var(--blue)}#reset{border:0;text-decoration:underline;padding:5px;color:var(--blue)}
-@media(max-width:1050px){.dual{grid-template-columns:1fr;gap:0}#chart{grid-template-columns:repeat(12,minmax(0,1fr));row-gap:13px}header svg{right:-7%;max-height:180px}#daily .bar span{font-size:14px}}
-@media(max-width:660px){header article{padding:24px 0 141px}header svg{height:128px;right:0}header p{font-size:13px}header article div{font-size:14px}#chart{grid-template-columns:repeat(6,minmax(0,1fr))}.bar span{font-size:13px}.bar em{font-size:12px}#years .bar span{font-size:11px}#daily{grid-template-columns:repeat(8,minmax(0,1fr))!important;row-gap:10px}#daily .bar span{font-size:12px}.row{gap:9px}#stat{font-size:16px}.caption{font-size:14px}}
+@media(max-width:1050px){.dual{grid-template-columns:1fr;gap:0}#chart{grid-template-columns:repeat(12,minmax(0,1fr));row-gap:13px}#daily .bar span{font-size:14px}}
+@media(max-width:660px){header article{padding:16px 0}header p{font-size:13px}header article div{font-size:14px}#chart{grid-template-columns:repeat(6,minmax(0,1fr))}.bar span{font-size:13px}.bar em{font-size:12px}#years .bar span{font-size:11px}#daily{grid-template-columns:repeat(8,minmax(0,1fr))!important;row-gap:10px}#daily .bar span{font-size:12px}.row{gap:9px}#stat{font-size:16px}.caption{font-size:14px}}
+#works{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,2vw,26px);padding:20px 0}
+#works button{padding:0;border:1px solid #b99758;background-color:#0d3541;color:var(--paper);font-size:clamp(13px,1.5vw,19px);line-height:2.6}
+#works img{display:block;width:100%;height:auto}
+#works button:hover{outline:2px solid #b99758}
+#viewer{max-width:100%;width:100%;height:100%;max-height:100%;border:0;padding:0;background:#0d3541;overflow:auto}
+#viewer img{display:block;margin:auto;width:max(100%,860px);max-width:1754px}
+#close{position:fixed;right:18px;top:17px;border-radius:20px;border:1px solid #b99758;padding:5px 18px;background:#0d3541;color:white;z-index:1}
+body:has(dialog[open]){overflow:hidden}
+#chart .bar i{border-radius:95% 5% 45% 55% / 66% 39% 61% 34%;width:48%}
+#years .bar i,#daily .bar i{border-radius:1em 1em 0 0}
+#city{background:#0d3541;color:#f6ebcf;padding:22px;margin-top:14px}
+#district{color:var(--ink)}
+#city label,#city .info,#city a{color:#e5d3a9}
+#months{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin:16px auto;text-align:center}
+#months span{font-size:14px;border-top:1px solid #638184;padding-top:8px}
+#months b{display:block;color:white;font-size:16px;line-height:2}
+#months .high b{color:#ffaf77}
+@media(max-width:780px){#months{grid-template-columns:repeat(6,1fr)}#city{padding:14px}#months b{font-size:13px}}
 </style>
-<header><!--panel--><article><p>安徽 · 芜湖　 /　2016 — 2025</p><h1>雨落江城<small>节气</small></h1><div>二十四节气视角下芜湖降水变化的信息可视化设计</div></article></header>
+<header><article><p>安徽 · 芜湖　 /　2016 — 2025　 /　钱佳蕊</p><h1>雨落江城<small>节气</small></h1><div>二十四节气视角下芜湖降水变化的信息可视化设计</div></article></header>
 <main>
+<section id="works" aria-label="双卷海报，选择可放大">
+<button type="button"><img alt="节气伞、湿日率和十年夏至对照" src="<!--upper-->">上卷 · 伞上节气　＋</button>
+<button type="button"><img alt="十年山形、逐日记录和分区月量" src="<!--lower-->">下卷 · 十年雨谱　＋</button>
+</section>
+<dialog id="viewer" aria-label="海报大图"><button id="close" type="button">关闭 ×</button><img alt=""></dialog>
 <section>
 <div class="row"><h2 id="question">哪一段的雨量最多？</h2><div><label>立春周期　<select id="cycle"><option value="-1">十年平均</option></select></label>　<button id="reset">重置</button></div></div>
-<p class="info">选一根柱，查看这个节气的十年变化。每段从交节当天算到下一节气前一天，单位为毫米。</p>
+<p class="info">选择节气和年份，查看每天的降水。日降水达到 1 毫米记为一个湿日。每段从交节当天算到下一节气前一天，单位为毫米。</p>
 <div id="chart" aria-label="节气选择"></div>
 </section>
 <div class="dual">
 <section><div class="row"><h3 id="focus"></h3><p id="stat"></p></div>
 <p class="info">选择年份查看逐日降水。各年柱高从零起算（毫米）。</p><div id="years"></div><p class="caption" id="note"></p></section>
 <section aria-live="polite"><div class="row"><h3 id="period"></h3><strong id="sum"></strong></div><p class="info" id="range"></p><div id="daily"></div><p class="caption" id="max"></p></section>
-</div></main>
+</div>
+<section id="city">
+<div class="row"><h2>2024 年各地月降水量</h2><label>行政分区　<select id="district"></select></label></div>
+<p class="info">自然年统计，单位为毫米。该组数据独立于上方的立春周期格点估算。</p>
+<div id="months"></div><p id="annual"></p>
+<p class="info"><a href="https://shuiwuju.wuhu.gov.cn/tzgg/tzgg/8836964.html">芜湖市水务局《2024 年芜湖市水资源公报》</a>表 1 与表 3</p>
+</section></main>
 <footer>钱佳蕊　3230608320　 /　2016-02-04 至 2026-02-03，北京时间。周期以当年立春起算，末段延至次年立春前。<br>
 <a href="https://open-meteo.com/en/docs/historical-weather-api">Open-Meteo · ERA5</a>（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，已按节气汇总） · <a href="https://www.hko.gov.hk/en/gts/time/conversion.htm">香港天文台历表</a>。31.25°N、118.25°E 单格点再分析，含雪水当量，不能代表全市平均或站点实测。各图使用独立纵轴。</footer>
 <script>
-const {terms,rows,means,counts}=/*values*/null
+const {terms,rows,means,counts,wetRates,cityRows}=/*values*/null
 const $=s=>document.getElementById(s)
+for (const button of document.querySelectorAll('#works button')){
+  button.onclick=()=>{
+    const full=$('viewer').querySelector('img')
+    full.alt=button.firstChild.alt
+    full.src=button.firstChild.src
+    $('viewer').showModal()
+    $('viewer').scrollTo(0,0)
+  }
+}
+$('close').onclick=()=>$('viewer').close()
+cityRows.forEach((r,i)=>$('district').add(new Option(r[0],i)))
+function showCity(){
+ const [name,total,...months]=cityRows[+$('district').value]
+ const high=Math.max(...months)
+ $('months').replaceChildren()
+ months.forEach((q,i)=>{
+   const item=document.createElement('span')
+   item.innerHTML=(i+1)+'月<b>'+q+'</b>'
+   if(+q===high)item.className='high'
+   $('months').append(item)
+ })
+ $('annual').textContent=name+'全年降水量 '+total+' 毫米，最高月份为 '+(months.findIndex(n=>+n===high)+1)+' 月。'
+}
+$('district').onchange=showCity
+showCity()
 let term=9,year=0
 for(let y=0;y<10;y++)$('cycle').add(new Option(2016+y+' 年',y))
 const dateAt=(iso,n)=>new Date(Date.parse(iso)+n*86400000).toISOString().slice(0,10)
@@ -49,7 +103,7 @@ function bars(id,labels,values,chosen,action,height){
   values.forEach((v,i)=>{
     const b=document.createElement(action?'button':'div')
     b.className='bar'
-    const txt=v.toFixed(1)
+    const txt=(Math.round((v+1e-10)*10)/10).toFixed(1)
     b.title=labels[i]+' · '+txt+' 毫米'
     b.innerHTML='<em>'+txt+'</em><i style="height:'+v/top*height+'px"></i><span>'+labels[i]+'</span>'
     if(action){
@@ -70,10 +124,10 @@ function render(){
   $('focus').textContent=terms[term]+' · 十年对照'
   $('stat').textContent='均值 '+means[term].toFixed(2)+' 毫米'
   bars('years',col.map((_,i)=>2016+i),col,year,i=>{year=i;if(idx>=0)$('cycle').value=String(i)},110)
-  $('note').textContent='十年中有 '+counts[term]+' 次位列当年第一，区间为 '+Math.min(...col).toFixed(1)+' 至 '+Math.max(...col).toFixed(1)+' 毫米。'
+  $('note').textContent='合计湿日率 '+wetRates[term]+'%。十年中有 '+counts[term]+' 次位列当年第一，区间为 '+Math.min(...col).toFixed(1)+' 至 '+Math.max(...col).toFixed(1)+' 毫米。'
   const [start,total,days]=rows[year*24+term]
   $('period').textContent=start.slice(0,4)+' 年 · '+terms[term]
-  $('sum').textContent=days.length+' 天共 '+total.toFixed(1)+' 毫米'
+  $('sum').textContent=days.length+' 天，湿日 '+days.filter(q=>q>=1).length+' 天，共 '+total.toFixed(1)+' 毫米'
   $('range').textContent=start+' 至 '+dateAt(start,days.length-1)+'，逐日降水量（毫米）'
   $('daily').style.gridTemplateColumns='repeat('+days.length+',minmax(0,1fr))'
   bars('daily',days.map((_,i)=>dateAt(start,i).slice(5).replace('-','/')),days,null,null,110)
